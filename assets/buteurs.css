@@ -1,0 +1,95 @@
+/* Taraji Archives — page « Les buteurs de la Ligue des champions » (buteurs-ldc.html). Propriétés logiques (arabe : rtl_css.py) */
+.bu section { margin-block: 56px; }
+.bu h2 { margin-block-end: 6px; }
+.bu-sub { color: var(--stone); max-width: 760px; margin-block: 0 18px; }
+.bu-hero { background: radial-gradient(120% 140% at 85% 0%, #3A0A0D 0%, #19120F 55%, #0F0B09 100%); color: #F3EBDD; margin: 0 !important; padding: 26px 0 34px; position: relative; }
+.bu-hero::after { content: ""; position: absolute; inset: auto 0 0; height: 4px; background: linear-gradient(90deg, var(--red) 50%, var(--gold) 50%); }
+.bu-hero .crumbs, .bu-hero .crumbs a, .bu-hero .crumbs [aria-current] { color: #B3A698 !important; }
+.bu-hero h1 { color: #fff; margin: 10px 0 14px; font-size: clamp(36px, 6vw, 70px) !important; }
+.bu-hero .lead { color: #D9CDBD !important; max-width: 760px; font-size: 19px; }
+.bu-kick { font: 700 13px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin: 18px 0 0; }
+.bu-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-block-start: 26px; }
+.bu-kpis > div { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); border-radius: 18px; padding: 18px; }
+.bu-kpis b { display: block; font: 900 clamp(38px, 5vw, 56px)/1 var(--display); color: #fff; }
+.bu-kpis span { display: block; margin-block-start: 8px; color: #CDBFAE; font-size: 15px; line-height: 1.35; }
+.bu-kpis .hot { background: linear-gradient(135deg, var(--red), #7E0B11); border-color: transparent; }
+.bu-kpis .hot b { color: var(--gold); }
+.bu-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-block-start: 22px; }
+.bu-nav a { color: #F3EBDD !important; text-decoration: none; border: 1px solid rgba(255, 255, 255, .25); border-radius: 30px; padding: 7px 16px; font-weight: 600; }
+.bu-nav a:hover { background: var(--gold); color: #19120F !important; border-color: var(--gold); }
+
+.bu-chips, .bu-seg { display: flex; flex-wrap: wrap; gap: 8px; margin-block-end: 14px; }
+.bu-chips button, .bu-seg button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 30px; padding: 6px 14px; font: 600 14px var(--body); cursor: pointer; }
+.bu-chips button.on, .bu-seg button.on { background: var(--night); color: var(--gold); border-color: var(--night); }
+.bu-tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.bu table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.bu th, .bu td { padding: 10px 14px; text-align: start; border-block-end: 1px solid var(--line); vertical-align: top; }
+.bu thead th { font: 700 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--stone); background: var(--wash); }
+.bu .n { text-align: end; font: 800 20px var(--display); white-space: nowrap; }
+.bu .n small { display: block; font: 400 12px var(--body); color: var(--stone); }
+.bu-ed th[scope=row] { font: 700 16px var(--body); white-space: nowrap; width: 90px; }
+.bu-p { display: inline-block; margin-inline-end: 18px; font-weight: 700; }
+.bu-p small { display: block; font-weight: 400; color: var(--stone); font-size: 14px; }
+.bu tr.est { background: linear-gradient(90deg, rgba(181, 18, 27, .10), rgba(229, 174, 11, .10)); }
+.bu tr.est th[scope=row], .bu tr.est .n { color: var(--red); }
+.bu .bu-p.e::before, .bu-rk tr.est .bu-j::before { content: ""; display: inline-block; inline-size: 10px; block-size: 10px; border-radius: 50%; background: linear-gradient(90deg, var(--red) 50%, var(--gold) 50%); margin-inline-end: 6px; }
+
+.bu-f, .bu-cmpf { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; margin-block-end: 12px; }
+.bu-f label, .bu-cmpf label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--stone); }
+.bu-f select, .bu-cmpf select { font: 15px var(--body); padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); max-inline-size: 240px; }
+.bu-f .bu-ck { flex-direction: row; align-items: center; color: var(--ink); font-size: 15px; }
+.bu-est { background: var(--red); color: #fff; border: 0; border-radius: 30px; padding: 9px 16px; font: 700 14px var(--body); cursor: pointer; }
+.bu-cov { color: var(--stone); font-size: 15px; margin-block: 0 12px; }
+.bu-rk .r { width: 44px; text-align: center; font-weight: 700; color: var(--stone); }
+.bu-rk .s { text-align: center; color: var(--stone); width: 70px; }
+.bu-rk .cl { color: var(--stone); font-size: 14px; }
+.bu-rk td small { display: block; color: var(--stone); font-size: 13px; }
+.bu-rk .vide { text-align: center; color: var(--stone); padding: 30px; }
+.bu-j { background: none; border: 0; padding: 0; font: 700 16px var(--body); color: var(--ink); cursor: pointer; text-align: start; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.bu-j:hover { color: var(--red); text-decoration-color: var(--red); }
+.bu-more { text-align: center; }
+.bu-more button { border: 1px solid var(--ink); background: none; color: var(--ink); border-radius: 30px; padding: 8px 22px; font: 700 14px var(--body); cursor: pointer; }
+
+.bu-cmpf .vs { font: 900 22px var(--display); color: var(--red); align-self: center; }
+.bu-cmpf .bu-seg { flex-basis: 100%; margin: 0; }
+.bu-cw { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.bu-cs, .bu-h2h, .bu-rc { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+.bu-h2h { margin-block-start: 16px; }
+.bu-cs h3, .bu-h2h h3, .bu-rc h3 { margin: 0 0 12px; font-size: 22px; }
+.bu-dkp { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 10px; }
+.bu-dkp > div { flex: 1 1 90px; background: var(--wash); border-radius: 12px; padding: 10px 12px; }
+.bu-dkp b { display: block; font: 900 30px/1 var(--display); color: var(--red); }
+.bu-dkp span { font-size: 13px; color: var(--stone); }
+.bu-ph { font-size: 14px; color: var(--stone); }
+.bu-top { list-style: none; padding: 0; margin: 0; counter-reset: t; }
+.bu-top li { counter-increment: t; display: flex; align-items: baseline; gap: 8px; padding-block: 7px; border-block-end: 1px solid var(--line); }
+.bu-top li::before { content: counter(t); color: var(--stone); font-weight: 700; min-inline-size: 18px; }
+.bu-top li b { margin-inline-start: auto; font: 800 18px var(--display); }
+.bu-top li small { color: var(--stone); font-size: 13px; }
+.bu-recs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.bu-rnote { color: var(--stone); font-size: 14px; }
+
+.bu-dlg { border: 0; border-radius: 20px; padding: 26px; max-inline-size: 680px; inline-size: calc(100% - 24px); max-block-size: 88vh; background: var(--card); color: var(--ink); box-shadow: 0 30px 80px rgba(0, 0, 0, .4); }
+.bu-dlg::backdrop { background: rgba(15, 11, 9, .6); }
+.bu-dlg h3 { margin: 4px 0; font-size: 32px; }
+.bu-dlg h4 { margin: 18px 0 8px; font: 700 13px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--stone); }
+.bu-dk { margin: 0; color: var(--red); font: 700 12px var(--body); letter-spacing: .12em; text-transform: uppercase; }
+.bu-dn { margin: 0; color: var(--stone); }
+.bu-dt { color: var(--gold-ink); font-weight: 700; }
+.bu-x { position: absolute; inset-block-start: 10px; inset-inline-end: 14px; border: 0; background: none; font-size: 30px; cursor: pointer; color: var(--stone); }
+.bu-bars > div { display: grid; grid-template-columns: 70px 1fr 30px; align-items: center; gap: 8px; font-size: 14px; }
+.bu-bars i { display: block; block-size: 12px; inline-size: calc(var(--w) * 8%); max-inline-size: 100%; background: linear-gradient(90deg, var(--red), var(--gold)); border-radius: 6px; }
+.bu-gl { padding: 0; list-style: none; margin: 0; font-size: 14px; }
+.bu-gl li { display: grid; grid-template-columns: 90px 1fr; gap: 2px 10px; padding-block: 7px; border-block-end: 1px solid var(--line); }
+.bu-gl .d { color: var(--stone); }
+.bu-gl .x { grid-column: 2; color: var(--stone); font-size: 13px; }
+
+@media (max-width: 760px) {
+  .bu-kpis { grid-template-columns: 1fr 1fr; }
+  .bu-cw, .bu-recs { grid-template-columns: 1fr; }
+  .bu-rk .cl, .bu-rk .s { display: none; }
+  .bu-f select, .bu-cmpf select { max-inline-size: 160px; }
+  .bu-dlg { padding: 20px 16px; }
+}
+.bu-top li b.bu-age { font-size: 14px; font-weight: 700; font-family: inherit; white-space: nowrap; }
+.bu-top li { flex-wrap: wrap; }

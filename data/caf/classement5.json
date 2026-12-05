@@ -1,0 +1,11397 @@
+{
+ "source": "https://en.wikipedia.org/wiki/CAF_5-year_ranking",
+ "lu_le": "2026-12-02",
+ "cycles": {
+  "2025-26": {
+   "saisons": [
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25"
+   ],
+   "federations": [
+    {
+     "rang": 1,
+     "prec": 1,
+     "code": "EGY",
+     "actif": false,
+     "cl": [
+      8.0,
+      7.0,
+      8.0,
+      7.0,
+      10.0
+     ],
+     "cc": [
+      3.0,
+      4.0,
+      2.5,
+      7.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 190.5,
+     "nom": "Égypte",
+     "nom_ar": "مصر",
+     "clubs": [
+      {
+       "club": "Al Ahly",
+       "pts": [
+        6.0,
+        5.0,
+        6.0,
+        6.0,
+        4.0
+       ],
+       "total": 78.0,
+       "rang": 1
+      },
+      {
+       "club": "Pyramids",
+       "pts": [
+        3.0,
+        2.0,
+        2.0,
+        1.0,
+        6.0
+       ],
+       "total": 47.0,
+       "rang": 6
+      },
+      {
+       "club": "Zamalek",
+       "pts": [
+        2.0,
+        2.0,
+        2.0,
+        5.0,
+        2.0
+       ],
+       "total": 42.0,
+       "rang": 7
+      },
+      {
+       "club": "Al-Masry",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        2.0
+       ],
+       "total": 14.0,
+       "rang": 23
+      },
+      {
+       "club": "Future",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        2.0,
+        0.0
+       ],
+       "total": 9.5,
+       "rang": 29
+      }
+     ]
+    },
+    {
+     "rang": 2,
+     "prec": 2,
+     "code": "MAR",
+     "actif": false,
+     "cl": [
+      4.0,
+      9.0,
+      8.0,
+      2.0,
+      5.0
+     ],
+     "cc": [
+      6.0,
+      5.0,
+      2.0,
+      4.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 142.0,
+     "nom": "Maroc",
+     "nom_ar": "المغرب",
+     "clubs": [
+      {
+       "club": "RS Berkane",
+       "pts": [
+        1.0,
+        5.0,
+        0.0,
+        4.0,
+        5.0
+       ],
+       "total": 52.0,
+       "rang": 4
+      },
+      {
+       "club": "Wydad AC",
+       "pts": [
+        4.0,
+        6.0,
+        5.0,
+        2.0,
+        0.0
+       ],
+       "total": 39.0,
+       "rang": 8
+      },
+      {
+       "club": "Raja CA",
+       "pts": [
+        5.0,
+        3.0,
+        3.0,
+        0.0,
+        2.0
+       ],
+       "total": 30.0,
+       "rang": 16
+      },
+      {
+       "club": "ASFAR Rabat",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        3.0
+       ],
+       "total": 21.0,
+       "rang": 18
+      }
+     ]
+    },
+    {
+     "rang": 3,
+     "prec": 4,
+     "code": "RSA",
+     "actif": false,
+     "cl": [
+      8.0,
+      5.0,
+      4.0,
+      4.0,
+      9.0
+     ],
+     "cc": [
+      2.0,
+      4.0,
+      3.0,
+      1.5,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 131.0,
+     "nom": "Afrique du Sud",
+     "nom_ar": "جنوب إفريقيا",
+     "clubs": [
+      {
+       "club": "Mamelodi Sundowns",
+       "pts": [
+        3.0,
+        3.0,
+        4.0,
+        4.0,
+        5.0
+       ],
+       "total": 62.0,
+       "rang": 2
+      },
+      {
+       "club": "Orlando Pirates",
+       "pts": [
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        4.0
+       ],
+       "total": 30.0,
+       "rang": 15
+      },
+      {
+       "club": "Stellenbosch",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0
+       ],
+       "total": 15.0,
+       "rang": 21
+      },
+      {
+       "club": "Marumo Gallants",
+       "pts": [
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+       ],
+       "total": 9.0,
+       "rang": 31
+      },
+      {
+       "club": "Kaizer Chiefs",
+       "pts": [
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 50
+      },
+      {
+       "club": "Sekhukhune United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 51
+      },
+      {
+       "club": "AmaZulu",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 55
+      },
+      {
+       "club": "SuperSport United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 63
+      }
+     ]
+    },
+    {
+     "rang": 4,
+     "prec": 3,
+     "code": "ALG",
+     "actif": false,
+     "cl": [
+      6.0,
+      7.0,
+      6.0,
+      2.0,
+      5.0
+     ],
+     "cc": [
+      5.0,
+      1.0,
+      5.0,
+      3.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 130.0,
+     "nom": "Algérie",
+     "nom_ar": "الجزائر",
+     "clubs": [
+      {
+       "club": "USM Alger",
+       "pts": [
+        0.0,
+        0.0,
+        5.0,
+        3.0,
+        2.0
+       ],
+       "total": 37.0,
+       "rang": 9
+      },
+      {
+       "club": "CR Belouizdad",
+       "pts": [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        2.0
+       ],
+       "total": 36.0,
+       "rang": 10
+      },
+      {
+       "club": "MC Alger",
+       "pts": [
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0
+       ],
+       "total": 18.0,
+       "rang": 19
+      },
+      {
+       "club": "CS Constantine",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0
+       ],
+       "total": 15.0,
+       "rang": 21
+      },
+      {
+       "club": "JS Kabylie",
+       "pts": [
+        4.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+       ],
+       "total": 13.0,
+       "rang": 25
+      },
+      {
+       "club": "ES Sétif",
+       "pts": [
+        1.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 9.0,
+       "rang": 32
+      },
+      {
+       "club": "JS Saoura",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 66
+      }
+     ]
+    },
+    {
+     "rang": 5,
+     "prec": 6,
+     "code": "TAN",
+     "actif": false,
+     "cl": [
+      3.0,
+      0.0,
+      3.0,
+      6.0,
+      2.0
+     ],
+     "cc": [
+      0.5,
+      2.0,
+      4.0,
+      0.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 82.5,
+     "nom": "Tanzanie",
+     "nom_ar": "تنزانيا",
+     "clubs": [
+      {
+       "club": "Simba",
+       "pts": [
+        3.0,
+        2.0,
+        3.0,
+        3.0,
+        4.0
+       ],
+       "total": 48.0,
+       "rang": 5
+      },
+      {
+       "club": "Young Africans",
+       "pts": [
+        0.0,
+        0.0,
+        4.0,
+        3.0,
+        2.0
+       ],
+       "total": 34.0,
+       "rang": 12
+      },
+      {
+       "club": "Namungo",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 75
+      }
+     ]
+    },
+    {
+     "rang": 6,
+     "prec": 5,
+     "code": "TUN",
+     "actif": false,
+     "cl": [
+      4.0,
+      5.0,
+      4.0,
+      6.0,
+      3.0
+     ],
+     "cc": [
+      3.0,
+      1.0,
+      2.0,
+      1.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 82.5,
+     "nom": "Tunisie",
+     "nom_ar": "تونس",
+     "clubs": [
+      {
+       "club": "Espérance de Tunis",
+       "pts": [
+        4.0,
+        3.0,
+        4.0,
+        5.0,
+        3.0
+       ],
+       "total": 57.0,
+       "rang": 3
+      },
+      {
+       "club": "Étoile du Sahel",
+       "pts": [
+        1.0,
+        2.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 9.0,
+       "rang": 30
+      },
+      {
+       "club": "CS Sfaxien",
+       "pts": [
+        2.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 6.5,
+       "rang": 38
+      },
+      {
+       "club": "US Monastir",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 40
+      },
+      {
+       "club": "Club Africain",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 51
+      }
+     ]
+    },
+    {
+     "rang": 7,
+     "prec": 8,
+     "code": "ANG",
+     "actif": false,
+     "cl": [
+      1.0,
+      5.0,
+      2.0,
+      3.0,
+      2.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      1.5,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 55.0,
+     "nom": "Angola",
+     "nom_ar": "أنغولا",
+     "clubs": [
+      {
+       "club": "Petro de Luanda",
+       "pts": [
+        1.0,
+        4.0,
+        2.0,
+        3.0,
+        0.0
+       ],
+       "total": 27.0,
+       "rang": 17
+      },
+      {
+       "club": "Sagrada Esperança",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        2.0
+       ],
+       "total": 16.0,
+       "rang": 20
+      },
+      {
+       "club": "Bravos do Maquis",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 43
+      },
+      {
+       "club": "Lunda Sul",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 43
+      },
+      {
+       "club": "Académica do Lobito",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 63
+      }
+     ]
+    },
+    {
+     "rang": 8,
+     "prec": 7,
+     "code": "COD",
+     "actif": false,
+     "cl": [
+      4.0,
+      0.0,
+      1.0,
+      4.0,
+      2.0
+     ],
+     "cc": [
+      0.0,
+      3.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 45.0,
+     "nom": "RD Congo",
+     "nom_ar": "الكونغو الديمقراطية",
+     "clubs": [
+      {
+       "club": "TP Mazembe",
+       "pts": [
+        2.0,
+        3.0,
+        0.5,
+        4.0,
+        1.0
+       ],
+       "total": 30.5,
+       "rang": 14
+      },
+      {
+       "club": "Maniema Union",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 43
+      },
+      {
+       "club": "AS Vita Club",
+       "pts": [
+        2.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 49
+      },
+      {
+       "club": "Saint-Éloi Lupopo",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 57
+      },
+      {
+       "club": "DC Motema Pembe",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 68
+      }
+     ]
+    },
+    {
+     "rang": 9,
+     "prec": 9,
+     "code": "SDN",
+     "actif": false,
+     "cl": [
+      3.0,
+      3.0,
+      3.0,
+      2.0,
+      3.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 41.0,
+     "nom": "Soudan",
+     "nom_ar": "السودان",
+     "clubs": [
+      {
+       "club": "Al-Hilal",
+       "pts": [
+        1.0,
+        2.0,
+        2.0,
+        2.0,
+        3.0
+       ],
+       "total": 34.0,
+       "rang": 11
+      },
+      {
+       "club": "Al-Merrikh",
+       "pts": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 41
+      }
+     ]
+    },
+    {
+     "rang": 10,
+     "prec": 11,
+     "code": "CIV",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      1.0,
+      3.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 38.0,
+     "nom": "Côte d'Ivoire",
+     "nom_ar": "كوت ديفوار",
+     "clubs": [
+      {
+       "club": "ASEC Mimosas",
+       "pts": [
+        0.0,
+        1.0,
+        3.0,
+        3.0,
+        2.0
+       ],
+       "total": 33.0,
+       "rang": 13
+      },
+      {
+       "club": "Stade d'Abidjan",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 43
+      }
+     ]
+    },
+    {
+     "rang": 11,
+     "prec": 10,
+     "code": "LBY",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      5.0,
+      0.5,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 24.0,
+     "nom": "Libye",
+     "nom_ar": "ليبيا",
+     "clubs": [
+      {
+       "club": "Abu Salim",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 8.0,
+       "rang": 34
+      },
+      {
+       "club": "Al-Ahli Tripoli",
+       "pts": [
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 42
+      },
+      {
+       "club": "Al Hilal Benghazi",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 51
+      },
+      {
+       "club": "Al Ittihad",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 55
+      },
+      {
+       "club": "Al Akhdar",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 68
+      },
+      {
+       "club": "Al Ahly Benghazi",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 75
+      }
+     ]
+    },
+    {
+     "rang": 12,
+     "prec": 12,
+     "code": "NGA",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      2.0,
+      0.0,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 21.0,
+     "nom": "Nigeria",
+     "nom_ar": "نيجيريا",
+     "clubs": [
+      {
+       "club": "Rivers United",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        0.0
+       ],
+       "total": 14.0,
+       "rang": 24
+      },
+      {
+       "club": "Enyimba",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 7.0,
+       "rang": 35
+      }
+     ]
+    },
+    {
+     "rang": 13,
+     "prec": 15,
+     "code": "MLI",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      1.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 18.5,
+     "nom": "Mali",
+     "nom_ar": "مالي",
+     "clubs": [
+      {
+       "club": "Stade Malien",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.5
+       ],
+       "total": 10.5,
+       "rang": 27
+      },
+      {
+       "club": "Djoliba",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 43
+      },
+      {
+       "club": "Real Bamako",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 57
+      }
+     ]
+    },
+    {
+     "rang": 14,
+     "prec": 14,
+     "code": "GHA",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 16.0,
+     "nom": "Ghana",
+     "nom_ar": "غانا",
+     "clubs": [
+      {
+       "club": "Dreams FC",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0
+       ],
+       "total": 12.0,
+       "rang": 26
+      },
+      {
+       "club": "Medeama",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 51
+      }
+     ]
+    },
+    {
+     "rang": 15,
+     "prec": 13,
+     "code": "GUI",
+     "actif": false,
+     "cl": [
+      2.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0,
+     "nom": "Guinée",
+     "nom_ar": "غينيا",
+     "clubs": [
+      {
+       "club": "Horoya",
+       "pts": [
+        2.0,
+        1.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 10.0,
+       "rang": 28
+      },
+      {
+       "club": "Académie SOAR",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 63
+      }
+     ]
+    },
+    {
+     "rang": 16,
+     "prec": 19,
+     "code": "BOT",
+     "actif": false,
+     "cl": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 8.5,
+     "nom": "Botswana",
+     "nom_ar": "بوتسوانا",
+     "clubs": [
+      {
+       "club": "Jwaneng Galaxy",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 39
+      },
+      {
+       "club": "Orapa United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 61
+      }
+     ]
+    },
+    {
+     "rang": 17,
+     "prec": 21,
+     "code": "SEN",
+     "actif": false,
+     "cl": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 8.0,
+     "nom": "Sénégal",
+     "nom_ar": "السنغال",
+     "clubs": [
+      {
+       "club": "ASC Jaraaf",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 7.0,
+       "rang": 35
+      },
+      {
+       "club": "Teungueth",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      }
+     ]
+    },
+    {
+     "rang": 18,
+     "prec": 17,
+     "code": "MTN",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0,
+     "nom": "Mauritanie",
+     "nom_ar": "موريتانيا",
+     "clubs": [
+      {
+       "club": "FC Nouadhibou",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 8.0,
+       "rang": 33
+      }
+     ]
+    },
+    {
+     "rang": 19,
+     "prec": 18,
+     "code": "CGO",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      1.0,
+      1.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0,
+     "nom": "Congo",
+     "nom_ar": "الكونغو",
+     "clubs": [
+      {
+       "club": "Diables Noirs",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 48
+      },
+      {
+       "club": "AS Otôho",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 66
+      }
+     ]
+    },
+    {
+     "rang": 20,
+     "prec": 16,
+     "code": "CMR",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      3.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0,
+     "nom": "Cameroun",
+     "nom_ar": "الكاميرون",
+     "clubs": [
+      {
+       "club": "Coton Sport",
+       "pts": [
+        3.0,
+        0.5,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 7.0,
+       "rang": 37
+      }
+     ]
+    },
+    {
+     "rang": 21,
+     "prec": 22,
+     "code": "TOG",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0,
+     "nom": "Togo",
+     "nom_ar": "توغو",
+     "clubs": [
+      {
+       "club": "ASKO Kara",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 57
+      }
+     ]
+    },
+    {
+     "rang": 22,
+     "prec": 22,
+     "code": "UGA",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0,
+     "nom": "Ouganda",
+     "nom_ar": "أوغندا",
+     "clubs": [
+      {
+       "club": "Vipers",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 57
+      }
+     ]
+    },
+    {
+     "rang": 23,
+     "prec": null,
+     "code": "MOZ",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5,
+     "nom": "Mozambique",
+     "nom_ar": "الموزمبيق",
+     "clubs": [
+      {
+       "club": "Black Bulls",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 61
+      }
+     ]
+    },
+    {
+     "rang": 24,
+     "prec": 20,
+     "code": "ZAM",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      1.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.5,
+     "nom": "Zambie",
+     "nom_ar": "زامبيا",
+     "clubs": [
+      {
+       "club": "Zanaco",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 70
+      },
+      {
+       "club": "Nkana",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      },
+      {
+       "club": "NAPSA Stars",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 75
+      }
+     ]
+    },
+    {
+     "rang": 25,
+     "prec": 24,
+     "code": "SWZ",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0,
+     "nom": "Eswatini",
+     "nom_ar": "إسواتيني",
+     "clubs": []
+    },
+    {
+     "rang": 25,
+     "prec": 24,
+     "code": "NIG",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0,
+     "nom": "Niger",
+     "nom_ar": "النيجر",
+     "clubs": [
+      {
+       "club": "USGN",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 70
+      }
+     ]
+    },
+    {
+     "rang": 27,
+     "prec": 26,
+     "code": "BFA",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5,
+     "nom": "Burkina Faso",
+     "nom_ar": "بوركينا فاسو",
+     "clubs": [
+      {
+       "club": "Salitas",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 75
+      }
+     ]
+    }
+   ],
+   "clubs": [
+    {
+     "rang": 1,
+     "code": "EGY",
+     "club": "Al Ahly",
+     "pts": [
+      6.0,
+      5.0,
+      6.0,
+      6.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 78.0
+    },
+    {
+     "rang": 2,
+     "code": "RSA",
+     "club": "Mamelodi Sundowns",
+     "pts": [
+      3.0,
+      3.0,
+      4.0,
+      4.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 62.0
+    },
+    {
+     "rang": 3,
+     "code": "TUN",
+     "club": "Espérance de Tunis",
+     "pts": [
+      4.0,
+      3.0,
+      4.0,
+      5.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 57.0
+    },
+    {
+     "rang": 4,
+     "code": "MAR",
+     "club": "RS Berkane",
+     "pts": [
+      1.0,
+      5.0,
+      0.0,
+      4.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 52.0
+    },
+    {
+     "rang": 5,
+     "code": "TAN",
+     "club": "Simba",
+     "pts": [
+      3.0,
+      2.0,
+      3.0,
+      3.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 48.0
+    },
+    {
+     "rang": 6,
+     "code": "EGY",
+     "club": "Pyramids",
+     "pts": [
+      3.0,
+      2.0,
+      2.0,
+      1.0,
+      6.0
+     ],
+     "en_cours": false,
+     "total": 47.0
+    },
+    {
+     "rang": 7,
+     "code": "EGY",
+     "club": "Zamalek",
+     "pts": [
+      2.0,
+      2.0,
+      2.0,
+      5.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 42.0
+    },
+    {
+     "rang": 8,
+     "code": "MAR",
+     "club": "Wydad AC",
+     "pts": [
+      4.0,
+      6.0,
+      5.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 39.0
+    },
+    {
+     "rang": 9,
+     "code": "ALG",
+     "club": "USM Alger",
+     "pts": [
+      0.0,
+      0.0,
+      5.0,
+      3.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 37.0
+    },
+    {
+     "rang": 10,
+     "code": "ALG",
+     "club": "CR Belouizdad",
+     "pts": [
+      3.0,
+      3.0,
+      3.0,
+      2.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 36.0
+    },
+    {
+     "rang": 11,
+     "code": "SDN",
+     "club": "Al-Hilal",
+     "pts": [
+      1.0,
+      2.0,
+      2.0,
+      2.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 34.0
+    },
+    {
+     "rang": 12,
+     "code": "TAN",
+     "club": "Young Africans",
+     "pts": [
+      0.0,
+      0.0,
+      4.0,
+      3.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 34.0
+    },
+    {
+     "rang": 13,
+     "code": "CIV",
+     "club": "ASEC Mimosas",
+     "pts": [
+      0.0,
+      1.0,
+      3.0,
+      3.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 33.0
+    },
+    {
+     "rang": 14,
+     "code": "COD",
+     "club": "TP Mazembe",
+     "pts": [
+      2.0,
+      3.0,
+      0.5,
+      4.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 30.5
+    },
+    {
+     "rang": 15,
+     "code": "RSA",
+     "club": "Orlando Pirates",
+     "pts": [
+      2.0,
+      4.0,
+      0.0,
+      0.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 30.0
+    },
+    {
+     "rang": 16,
+     "code": "MAR",
+     "club": "Raja CA",
+     "pts": [
+      5.0,
+      3.0,
+      3.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 30.0
+    },
+    {
+     "rang": 17,
+     "code": "ANG",
+     "club": "Petro de Luanda",
+     "pts": [
+      1.0,
+      4.0,
+      2.0,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 27.0
+    },
+    {
+     "rang": 18,
+     "code": "MAR",
+     "club": "ASFAR Rabat",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 21.0
+    },
+    {
+     "rang": 19,
+     "code": "ALG",
+     "club": "MC Alger",
+     "pts": [
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 18.0
+    },
+    {
+     "rang": 20,
+     "code": "ANG",
+     "club": "Sagrada Esperança",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 16.0
+    },
+    {
+     "rang": 21,
+     "code": "ALG",
+     "club": "CS Constantine",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 15.0
+    },
+    {
+     "rang": 21,
+     "code": "RSA",
+     "club": "Stellenbosch",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 15.0
+    },
+    {
+     "rang": 23,
+     "code": "EGY",
+     "club": "Al-Masry",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 14.0
+    },
+    {
+     "rang": 24,
+     "code": "NGA",
+     "club": "Rivers United",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 14.0
+    },
+    {
+     "rang": 25,
+     "code": "ALG",
+     "club": "JS Kabylie",
+     "pts": [
+      4.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 13.0
+    },
+    {
+     "rang": 26,
+     "code": "GHA",
+     "club": "Dreams FC",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0
+    },
+    {
+     "rang": 27,
+     "code": "MLI",
+     "club": "Stade Malien",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 10.5
+    },
+    {
+     "rang": 28,
+     "code": "GUI",
+     "club": "Horoya",
+     "pts": [
+      2.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 10.0
+    },
+    {
+     "rang": 29,
+     "code": "EGY",
+     "club": "Future",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.5
+    },
+    {
+     "rang": 30,
+     "code": "TUN",
+     "club": "Étoile du Sahel",
+     "pts": [
+      1.0,
+      2.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 31,
+     "code": "RSA",
+     "club": "Marumo Gallants",
+     "pts": [
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 32,
+     "code": "ALG",
+     "club": "ES Sétif",
+     "pts": [
+      1.0,
+      4.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 33,
+     "code": "MTN",
+     "club": "FC Nouadhibou",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0
+    },
+    {
+     "rang": 34,
+     "code": "LBY",
+     "club": "Abu Salim",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0
+    },
+    {
+     "rang": 35,
+     "code": "NGA",
+     "club": "Enyimba",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 35,
+     "code": "SEN",
+     "club": "ASC Jaraaf",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 37,
+     "code": "CMR",
+     "club": "Coton Sport",
+     "pts": [
+      3.0,
+      0.5,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 38,
+     "code": "TUN",
+     "club": "CS Sfaxien",
+     "pts": [
+      2.0,
+      1.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 6.5
+    },
+    {
+     "rang": 39,
+     "code": "BOT",
+     "club": "Jwaneng Galaxy",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 40,
+     "code": "TUN",
+     "club": "US Monastir",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 41,
+     "code": "SDN",
+     "club": "Al-Merrikh",
+     "pts": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 42,
+     "code": "LBY",
+     "club": "Al-Ahli Tripoli",
+     "pts": [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 43,
+     "code": "COD",
+     "club": "Maniema Union",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 43,
+     "code": "CIV",
+     "club": "Stade d'Abidjan",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 43,
+     "code": "MLI",
+     "club": "Djoliba",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 43,
+     "code": "ANG",
+     "club": "Bravos do Maquis",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 43,
+     "code": "ANG",
+     "club": "Lunda Sul",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 48,
+     "code": "CGO",
+     "club": "Diables Noirs",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 49,
+     "code": "COD",
+     "club": "AS Vita Club",
+     "pts": [
+      2.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 50,
+     "code": "RSA",
+     "club": "Kaizer Chiefs",
+     "pts": [
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 51,
+     "code": "GHA",
+     "club": "Medeama",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 51,
+     "code": "TUN",
+     "club": "Club Africain",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 51,
+     "code": "RSA",
+     "club": "Sekhukhune United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 51,
+     "code": "LBY",
+     "club": "Al Hilal Benghazi",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 55,
+     "code": "LBY",
+     "club": "Al Ittihad",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 55,
+     "code": "RSA",
+     "club": "AmaZulu",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 57,
+     "code": "COD",
+     "club": "Saint-Éloi Lupopo",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 57,
+     "code": "MLI",
+     "club": "Real Bamako",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 57,
+     "code": "TOG",
+     "club": "ASKO Kara",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 57,
+     "code": "UGA",
+     "club": "Vipers",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 61,
+     "code": "BOT",
+     "club": "Orapa United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 61,
+     "code": "MOZ",
+     "club": "Black Bulls",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 63,
+     "code": "ANG",
+     "club": "Académica do Lobito",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 63,
+     "code": "GUI",
+     "club": "Académie SOAR",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 63,
+     "code": "RSA",
+     "club": "SuperSport United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 66,
+     "code": "ALG",
+     "club": "JS Saoura",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 66,
+     "code": "CGO",
+     "club": "AS Otôho",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 68,
+     "code": "COD",
+     "club": "DC Motema Pembe",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 68,
+     "code": "LBY",
+     "club": "Al Akhdar",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 70,
+     "code": "ZAM",
+     "club": "Zanaco",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 70,
+     "code": "NIG",
+     "club": "USGN",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 70,
+     "code": "ESW",
+     "club": "Royal Leopards",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "ZAM",
+     "club": "Nkana",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "SEN",
+     "club": "Teungueth",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 75,
+     "code": "LBY",
+     "club": "Al Ahly Benghazi",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 75,
+     "code": "BFA",
+     "club": "Salitas",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 75,
+     "code": "TAN",
+     "club": "Namungo",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 75,
+     "code": "ZAM",
+     "club": "NAPSA Stars",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    }
+   ],
+   "ecarts": {
+    "SDN": 1.0,
+    "SWZ": 1.0
+   }
+  },
+  "2026-27": {
+   "saisons": [
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "federations": [
+    {
+     "rang": 1,
+     "prec": 1,
+     "code": "EGY",
+     "actif": true,
+     "cl": [
+      7.0,
+      8.0,
+      7.0,
+      10.0,
+      6.0
+     ],
+     "cc": [
+      4.0,
+      2.5,
+      7.0,
+      4.0,
+      6.0
+     ],
+     "en_cours": false,
+     "total": 190.0,
+     "nom": "Égypte",
+     "nom_ar": "مصر",
+     "clubs": [
+      {
+       "club": "Al Ahly",
+       "pts": [
+        5.0,
+        6.0,
+        6.0,
+        4.0,
+        3.0
+       ],
+       "total": 66.0,
+       "rang": 2
+      },
+      {
+       "club": "Zamalek",
+       "pts": [
+        2.0,
+        2.0,
+        5.0,
+        2.0,
+        4.0
+       ],
+       "total": 49.0,
+       "rang": 6
+      },
+      {
+       "club": "Pyramids",
+       "pts": [
+        2.0,
+        2.0,
+        1.0,
+        6.0,
+        3.0
+       ],
+       "total": 48.0,
+       "rang": 7
+      },
+      {
+       "club": "Al-Masry",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0
+       ],
+       "total": 20.0,
+       "rang": 18
+      },
+      {
+       "club": "Future",
+       "pts": [
+        0.0,
+        0.5,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 7.0,
+       "rang": 34
+      }
+     ]
+    },
+    {
+     "rang": 2,
+     "prec": 2,
+     "code": "MAR",
+     "actif": true,
+     "cl": [
+      9.0,
+      8.0,
+      2.0,
+      5.0,
+      9.0
+     ],
+     "cc": [
+      5.0,
+      2.0,
+      4.0,
+      5.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 162.0,
+     "nom": "Maroc",
+     "nom_ar": "المغرب",
+     "clubs": [
+      {
+       "club": "RS Berkane",
+       "pts": [
+        5.0,
+        0.0,
+        4.0,
+        5.0,
+        4.0
+       ],
+       "total": 57.0,
+       "rang": 4
+      },
+      {
+       "club": "ASFAR Rabat",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        3.0,
+        5.0
+       ],
+       "total": 41.0,
+       "rang": 8
+      },
+      {
+       "club": "Wydad AC",
+       "pts": [
+        6.0,
+        5.0,
+        2.0,
+        0.0,
+        2.0
+       ],
+       "total": 32.0,
+       "rang": 13
+      },
+      {
+       "club": "Raja CA",
+       "pts": [
+        3.0,
+        3.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 17.0,
+       "rang": 21
+      },
+      {
+       "club": "Olympic Safi",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0
+       ],
+       "total": 15.0,
+       "rang": 22
+      }
+     ]
+    },
+    {
+     "rang": 3,
+     "prec": 4,
+     "code": "ALG",
+     "actif": true,
+     "cl": [
+      7.0,
+      6.0,
+      2.0,
+      5.0,
+      3.0
+     ],
+     "cc": [
+      1.0,
+      5.0,
+      3.0,
+      5.0,
+      8.0
+     ],
+     "en_cours": false,
+     "total": 140.0,
+     "nom": "Algérie",
+     "nom_ar": "الجزائر",
+     "clubs": [
+      {
+       "club": "USM Alger",
+       "pts": [
+        0.0,
+        5.0,
+        3.0,
+        2.0,
+        5.0
+       ],
+       "total": 52.0,
+       "rang": 5
+      },
+      {
+       "club": "CR Belouizdad",
+       "pts": [
+        3.0,
+        3.0,
+        2.0,
+        2.0,
+        3.0
+       ],
+       "total": 38.0,
+       "rang": 10
+      },
+      {
+       "club": "MC Alger",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        2.0
+       ],
+       "total": 22.0,
+       "rang": 17
+      },
+      {
+       "club": "CS Constantine",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0
+       ],
+       "total": 12.0,
+       "rang": 26
+      },
+      {
+       "club": "JS Kabylie",
+       "pts": [
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 11.0,
+       "rang": 29
+      },
+      {
+       "club": "ES Sétif",
+       "pts": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 49
+      },
+      {
+       "club": "JS Saoura",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 76
+      }
+     ]
+    },
+    {
+     "rang": 4,
+     "prec": 3,
+     "code": "RSA",
+     "actif": true,
+     "cl": [
+      5.0,
+      4.0,
+      4.0,
+      9.0,
+      6.0
+     ],
+     "cc": [
+      4.0,
+      3.0,
+      1.5,
+      3.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 127.5,
+     "nom": "Afrique du Sud",
+     "nom_ar": "جنوب إفريقيا",
+     "clubs": [
+      {
+       "club": "Mamelodi Sundowns",
+       "pts": [
+        3.0,
+        4.0,
+        4.0,
+        5.0,
+        6.0
+       ],
+       "total": 73.0,
+       "rang": 1
+      },
+      {
+       "club": "Orlando Pirates",
+       "pts": [
+        4.0,
+        0.0,
+        0.0,
+        4.0,
+        0.0
+       ],
+       "total": 20.0,
+       "rang": 19
+      },
+      {
+       "club": "Stellenbosch",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.5
+       ],
+       "total": 14.5,
+       "rang": 24
+      },
+      {
+       "club": "Marumo Gallants",
+       "pts": [
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 37
+      },
+      {
+       "club": "Kaizer Chiefs",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 38
+      },
+      {
+       "club": "Sekhukhune United",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 52
+      },
+      {
+       "club": "AmaZulu",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 69
+      },
+      {
+       "club": "SuperSport United",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 71
+      }
+     ]
+    },
+    {
+     "rang": 5,
+     "prec": 5,
+     "code": "TAN",
+     "actif": true,
+     "cl": [
+      0.0,
+      3.0,
+      6.0,
+      2.0,
+      3.0
+     ],
+     "cc": [
+      2.0,
+      4.0,
+      0.0,
+      4.0,
+      1.5
+     ],
+     "en_cours": false,
+     "total": 80.5,
+     "nom": "Tanzanie",
+     "nom_ar": "تنزانيا",
+     "clubs": [
+      {
+       "club": "Simba",
+       "pts": [
+        2.0,
+        3.0,
+        3.0,
+        4.0,
+        1.0
+       ],
+       "total": 38.0,
+       "rang": 11
+      },
+      {
+       "club": "Young Africans",
+       "pts": [
+        0.0,
+        4.0,
+        3.0,
+        2.0,
+        2.0
+       ],
+       "total": 35.0,
+       "rang": 12
+      },
+      {
+       "club": "Azam",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 38
+      },
+      {
+       "club": "Singida Black Stars",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 58
+      }
+     ]
+    },
+    {
+     "rang": 6,
+     "prec": 6,
+     "code": "TUN",
+     "actif": true,
+     "cl": [
+      5.0,
+      4.0,
+      6.0,
+      3.0,
+      4.0
+     ],
+     "cc": [
+      1.0,
+      2.0,
+      1.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 73.0,
+     "nom": "Tunisie",
+     "nom_ar": "تونس",
+     "clubs": [
+      {
+       "club": "Espérance de Tunis",
+       "pts": [
+        3.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0
+       ],
+       "total": 58.0,
+       "rang": 3
+      },
+      {
+       "club": "Étoile du Sahel",
+       "pts": [
+        2.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 40
+      },
+      {
+       "club": "US Monastir",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 48
+      },
+      {
+       "club": "CS Sfaxien",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 51
+      },
+      {
+       "club": "Club Africain",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 52
+      }
+     ]
+    },
+    {
+     "rang": 7,
+     "prec": 7,
+     "code": "ANG",
+     "actif": true,
+     "cl": [
+      5.0,
+      2.0,
+      3.0,
+      2.0,
+      2.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      1.5,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 48.5,
+     "nom": "Angola",
+     "nom_ar": "أنغولا",
+     "clubs": [
+      {
+       "club": "Petro de Luanda",
+       "pts": [
+        4.0,
+        2.0,
+        3.0,
+        0.0,
+        2.0
+       ],
+       "total": 27.0,
+       "rang": 14
+      },
+      {
+       "club": "Sagrada Esperança",
+       "pts": [
+        1.0,
+        0.0,
+        1.0,
+        2.0,
+        0.0
+       ],
+       "total": 12.0,
+       "rang": 27
+      },
+      {
+       "club": "Bravos do Maquis",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 42
+      },
+      {
+       "club": "Lunda Sul",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 42
+      },
+      {
+       "club": "Académica do Lobito",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 71
+      }
+     ]
+    },
+    {
+     "rang": 8,
+     "prec": 8,
+     "code": "COD",
+     "actif": true,
+     "cl": [
+      0.0,
+      1.0,
+      4.0,
+      2.0,
+      1.0
+     ],
+     "cc": [
+      3.0,
+      2.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 44.0,
+     "nom": "RD Congo",
+     "nom_ar": "الكونغو الديمقراطية",
+     "clubs": [
+      {
+       "club": "TP Mazembe",
+       "pts": [
+        3.0,
+        0.5,
+        4.0,
+        1.0,
+        0.0
+       ],
+       "total": 20.0,
+       "rang": 20
+      },
+      {
+       "club": "Maniema Union",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0
+       ],
+       "total": 14.0,
+       "rang": 25
+      },
+      {
+       "club": "Saint-Éloi Lupopo",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 7.0,
+       "rang": 33
+      },
+      {
+       "club": "AS Vita Club",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 65
+      },
+      {
+       "club": "DC Motema Pembe",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 74
+      }
+     ]
+    },
+    {
+     "rang": 9,
+     "prec": 9,
+     "code": "SDN",
+     "actif": true,
+     "cl": [
+      3.0,
+      3.0,
+      2.0,
+      3.0,
+      3.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 42.0,
+     "nom": "Soudan",
+     "nom_ar": "السودان",
+     "clubs": [
+      {
+       "club": "Al-Hilal",
+       "pts": [
+        2.0,
+        2.0,
+        2.0,
+        3.0,
+        3.0
+       ],
+       "total": 39.0,
+       "rang": 9
+      },
+      {
+       "club": "Al-Merrikh",
+       "pts": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 56
+      }
+     ]
+    },
+    {
+     "rang": 10,
+     "prec": 13,
+     "code": "MLI",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      3.0
+     ],
+     "cc": [
+      0.0,
+      1.0,
+      2.0,
+      0.5,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 34.0,
+     "nom": "Mali",
+     "nom_ar": "مالي",
+     "clubs": [
+      {
+       "club": "Stade Malien",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        0.5,
+        3.0
+       ],
+       "total": 23.0,
+       "rang": 16
+      },
+      {
+       "club": "Djoliba",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ],
+       "total": 9.0,
+       "rang": 31
+      },
+      {
+       "club": "Real Bamako",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 65
+      }
+     ]
+    },
+    {
+     "rang": 11,
+     "prec": 10,
+     "code": "CIV",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      3.0,
+      1.0,
+      0.0
+     ],
+     "cc": [
+      1.0,
+      3.0,
+      0.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 30.5,
+     "nom": "Côte d'Ivoire",
+     "nom_ar": "كوت ديفوار",
+     "clubs": [
+      {
+       "club": "ASEC Mimosas",
+       "pts": [
+        1.0,
+        3.0,
+        3.0,
+        2.0,
+        0.0
+       ],
+       "total": 24.0,
+       "rang": 15
+      },
+      {
+       "club": "Stade d'Abidjan",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 42
+      },
+      {
+       "club": "San Pédro",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 58
+      }
+     ]
+    },
+    {
+     "rang": 12,
+     "prec": 12,
+     "code": "NGA",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      2.0,
+      2.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 19.0,
+     "nom": "Nigeria",
+     "nom_ar": "نيجيريا",
+     "clubs": [
+      {
+       "club": "Rivers United",
+       "pts": [
+        0.0,
+        2.0,
+        2.0,
+        0.0,
+        1.0
+       ],
+       "total": 15.0,
+       "rang": 23
+      },
+      {
+       "club": "Enyimba",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 42
+      }
+     ]
+    },
+    {
+     "rang": 13,
+     "prec": 11,
+     "code": "LBY",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      5.0,
+      0.5,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 15.0,
+     "nom": "Libye",
+     "nom_ar": "ليبيا",
+     "clubs": [
+      {
+       "club": "Abu Salim",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 35
+      },
+      {
+       "club": "Al Hilal Benghazi",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 52
+      },
+      {
+       "club": "Al-Ahli Tripoli",
+       "pts": [
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 57
+      },
+      {
+       "club": "Al Ittihad",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 69
+      },
+      {
+       "club": "Al Akhdar",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 74
+      }
+     ]
+    },
+    {
+     "rang": 14,
+     "prec": 19,
+     "code": "CGO",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      1.0,
+      1.0,
+      0.5,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 14.5,
+     "nom": "Congo",
+     "nom_ar": "الكونغو",
+     "clubs": [
+      {
+       "club": "AS Otôho",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+       ],
+       "total": 11.0,
+       "rang": 28
+      },
+      {
+       "club": "Diables Noirs",
+       "pts": [
+        0.0,
+        1.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 3.5,
+       "rang": 50
+      }
+     ]
+    },
+    {
+     "rang": 15,
+     "prec": 24,
+     "code": "ZAM",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     "cc": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 13.0,
+     "nom": "Zambie",
+     "nom_ar": "زامبيا",
+     "clubs": [
+      {
+       "club": "Power Dynamos",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+       ],
+       "total": 10.0,
+       "rang": 30
+      },
+      {
+       "club": "ZESCO United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 58
+      },
+      {
+       "club": "Zanaco",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 77
+      }
+     ]
+    },
+    {
+     "rang": 16,
+     "prec": 14,
+     "code": "GHA",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0,
+     "nom": "Ghana",
+     "nom_ar": "غانا",
+     "clubs": [
+      {
+       "club": "Dreams FC",
+       "pts": [
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+       ],
+       "total": 9.0,
+       "rang": 32
+      },
+      {
+       "club": "Medeama",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 52
+      }
+     ]
+    },
+    {
+     "rang": 17,
+     "prec": 15,
+     "code": "GUI",
+     "actif": false,
+     "cl": [
+      1.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.5,
+     "nom": "Guinée",
+     "nom_ar": "غينيا",
+     "clubs": [
+      {
+       "club": "Horoya",
+       "pts": [
+        1.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 41
+      },
+      {
+       "club": "Académie SOAR",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 71
+      }
+     ]
+    },
+    {
+     "rang": 18,
+     "prec": 16,
+     "code": "BOT",
+     "actif": false,
+     "cl": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0,
+     "nom": "Botswana",
+     "nom_ar": "بوتسوانا",
+     "clubs": [
+      {
+       "club": "Jwaneng Galaxy",
+       "pts": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 47
+      },
+      {
+       "club": "Orapa United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 63
+      }
+     ]
+    },
+    {
+     "rang": 18,
+     "prec": 18,
+     "code": "MTN",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0,
+     "nom": "Mauritanie",
+     "nom_ar": "موريتانيا",
+     "clubs": [
+      {
+       "club": "FC Nouadhibou",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 35
+      }
+     ]
+    },
+    {
+     "rang": 20,
+     "prec": 17,
+     "code": "SEN",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0,
+     "nom": "Sénégal",
+     "nom_ar": "السنغال",
+     "clubs": [
+      {
+       "club": "ASC Jaraaf",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 42
+      }
+     ]
+    },
+    {
+     "rang": 21,
+     "prec": null,
+     "code": "KEN",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5,
+     "nom": "Kenya",
+     "nom_ar": "كينيا",
+     "clubs": [
+      {
+       "club": "Nairobi United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 58
+      }
+     ]
+    },
+    {
+     "rang": 21,
+     "prec": 20,
+     "code": "CMR",
+     "actif": false,
+     "cl": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.5,
+     "nom": "Cameroun",
+     "nom_ar": "الكاميرون",
+     "clubs": [
+      {
+       "club": "Coton Sport",
+       "pts": [
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.5,
+       "rang": 62
+      }
+     ]
+    },
+    {
+     "rang": 23,
+     "prec": 23,
+     "code": "MOZ",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0,
+     "nom": "Mozambique",
+     "nom_ar": "الموزمبيق",
+     "clubs": [
+      {
+       "club": "Black Bulls",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 63
+      }
+     ]
+    },
+    {
+     "rang": 23,
+     "prec": 21,
+     "code": "TOG",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0,
+     "nom": "Togo",
+     "nom_ar": "توغو",
+     "clubs": [
+      {
+       "club": "ASKO Kara",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 65
+      }
+     ]
+    },
+    {
+     "rang": 23,
+     "prec": 22,
+     "code": "UGA",
+     "actif": false,
+     "cl": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0,
+     "nom": "Ouganda",
+     "nom_ar": "أوغندا",
+     "clubs": [
+      {
+       "club": "Vipers",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 65
+      }
+     ]
+    },
+    {
+     "rang": 26,
+     "prec": 25,
+     "code": "SWZ",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5,
+     "nom": "Eswatini",
+     "nom_ar": "إسواتيني",
+     "clubs": []
+    },
+    {
+     "rang": 26,
+     "prec": 25,
+     "code": "NIG",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5,
+     "nom": "Niger",
+     "nom_ar": "النيجر",
+     "clubs": [
+      {
+       "club": "USGN",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 77
+      }
+     ]
+    }
+   ],
+   "clubs": [
+    {
+     "rang": 1,
+     "code": "RSA",
+     "club": "Mamelodi Sundowns",
+     "pts": [
+      3.0,
+      4.0,
+      4.0,
+      5.0,
+      6.0
+     ],
+     "en_cours": false,
+     "total": 73.0
+    },
+    {
+     "rang": 2,
+     "code": "EGY",
+     "club": "Al Ahly",
+     "pts": [
+      5.0,
+      6.0,
+      6.0,
+      4.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 66.0
+    },
+    {
+     "rang": 3,
+     "code": "TUN",
+     "club": "Espérance de Tunis",
+     "pts": [
+      3.0,
+      4.0,
+      5.0,
+      3.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 58.0
+    },
+    {
+     "rang": 4,
+     "code": "MAR",
+     "club": "RS Berkane",
+     "pts": [
+      5.0,
+      0.0,
+      4.0,
+      5.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 57.0
+    },
+    {
+     "rang": 5,
+     "code": "ALG",
+     "club": "USM Alger",
+     "pts": [
+      0.0,
+      5.0,
+      3.0,
+      2.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 52.0
+    },
+    {
+     "rang": 6,
+     "code": "EGY",
+     "club": "Zamalek",
+     "pts": [
+      2.0,
+      2.0,
+      5.0,
+      2.0,
+      4.0
+     ],
+     "en_cours": false,
+     "total": 49.0
+    },
+    {
+     "rang": 7,
+     "code": "EGY",
+     "club": "Pyramids",
+     "pts": [
+      2.0,
+      2.0,
+      1.0,
+      6.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 48.0
+    },
+    {
+     "rang": 8,
+     "code": "MAR",
+     "club": "ASFAR Rabat",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      3.0,
+      5.0
+     ],
+     "en_cours": false,
+     "total": 41.0
+    },
+    {
+     "rang": 9,
+     "code": "SDN",
+     "club": "Al-Hilal",
+     "pts": [
+      2.0,
+      2.0,
+      2.0,
+      3.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 39.0
+    },
+    {
+     "rang": 10,
+     "code": "ALG",
+     "club": "CR Belouizdad",
+     "pts": [
+      3.0,
+      3.0,
+      2.0,
+      2.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 38.0
+    },
+    {
+     "rang": 11,
+     "code": "TAN",
+     "club": "Simba",
+     "pts": [
+      2.0,
+      3.0,
+      3.0,
+      4.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 38.0
+    },
+    {
+     "rang": 12,
+     "code": "TAN",
+     "club": "Young Africans",
+     "pts": [
+      0.0,
+      4.0,
+      3.0,
+      2.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 35.0
+    },
+    {
+     "rang": 13,
+     "code": "MAR",
+     "club": "Wydad AC",
+     "pts": [
+      6.0,
+      5.0,
+      2.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 32.0
+    },
+    {
+     "rang": 14,
+     "code": "ANG",
+     "club": "Petro de Luanda",
+     "pts": [
+      4.0,
+      2.0,
+      3.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 27.0
+    },
+    {
+     "rang": 15,
+     "code": "CIV",
+     "club": "ASEC Mimosas",
+     "pts": [
+      1.0,
+      3.0,
+      3.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 24.0
+    },
+    {
+     "rang": 16,
+     "code": "MLI",
+     "club": "Stade Malien",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      0.5,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 23.0
+    },
+    {
+     "rang": 17,
+     "code": "ALG",
+     "club": "MC Alger",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 22.0
+    },
+    {
+     "rang": 18,
+     "code": "EGY",
+     "club": "Al-Masry",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      2.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 20.0
+    },
+    {
+     "rang": 19,
+     "code": "RSA",
+     "club": "Orlando Pirates",
+     "pts": [
+      4.0,
+      0.0,
+      0.0,
+      4.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 20.0
+    },
+    {
+     "rang": 20,
+     "code": "COD",
+     "club": "TP Mazembe",
+     "pts": [
+      3.0,
+      0.5,
+      4.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 20.0
+    },
+    {
+     "rang": 21,
+     "code": "MAR",
+     "club": "Raja CA",
+     "pts": [
+      3.0,
+      3.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 17.0
+    },
+    {
+     "rang": 22,
+     "code": "MAR",
+     "club": "Olympic Safi",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0
+     ],
+     "en_cours": false,
+     "total": 15.0
+    },
+    {
+     "rang": 23,
+     "code": "NGA",
+     "club": "Rivers United",
+     "pts": [
+      0.0,
+      2.0,
+      2.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 15.0
+    },
+    {
+     "rang": 24,
+     "code": "RSA",
+     "club": "Stellenbosch",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 14.5
+    },
+    {
+     "rang": 25,
+     "code": "COD",
+     "club": "Maniema Union",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 14.0
+    },
+    {
+     "rang": 26,
+     "code": "ALG",
+     "club": "CS Constantine",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0
+    },
+    {
+     "rang": 27,
+     "code": "ANG",
+     "club": "Sagrada Esperança",
+     "pts": [
+      1.0,
+      0.0,
+      1.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0
+    },
+    {
+     "rang": 28,
+     "code": "CGO",
+     "club": "AS Otôho",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 11.0
+    },
+    {
+     "rang": 29,
+     "code": "ALG",
+     "club": "JS Kabylie",
+     "pts": [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 11.0
+    },
+    {
+     "rang": 30,
+     "code": "ZAM",
+     "club": "Power Dynamos",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0
+     ],
+     "en_cours": false,
+     "total": 10.0
+    },
+    {
+     "rang": 31,
+     "code": "MLI",
+     "club": "Djoliba",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 32,
+     "code": "GHA",
+     "club": "Dreams FC",
+     "pts": [
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 33,
+     "code": "COD",
+     "club": "Saint-Éloi Lupopo",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 34,
+     "code": "EGY",
+     "club": "Future",
+     "pts": [
+      0.0,
+      0.5,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 35,
+     "code": "LBY",
+     "club": "Abu Salim",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 35,
+     "code": "MTN",
+     "club": "FC Nouadhibou",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 37,
+     "code": "RSA",
+     "club": "Marumo Gallants",
+     "pts": [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 38,
+     "code": "TAN",
+     "club": "Azam",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 38,
+     "code": "RSA",
+     "club": "Kaizer Chiefs",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 40,
+     "code": "TUN",
+     "club": "Étoile du Sahel",
+     "pts": [
+      2.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 41,
+     "code": "GUI",
+     "club": "Horoya",
+     "pts": [
+      1.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 42,
+     "code": "ANG",
+     "club": "Bravos do Maquis",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 42,
+     "code": "NGA",
+     "club": "Enyimba",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 42,
+     "code": "SEN",
+     "club": "ASC Jaraaf",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 42,
+     "code": "ANG",
+     "club": "Lunda Sul",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 42,
+     "code": "CIV",
+     "club": "Stade d'Abidjan",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 47,
+     "code": "BOT",
+     "club": "Jwaneng Galaxy",
+     "pts": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 48,
+     "code": "TUN",
+     "club": "US Monastir",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 49,
+     "code": "ALG",
+     "club": "ES Sétif",
+     "pts": [
+      4.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 50,
+     "code": "CGO",
+     "club": "Diables Noirs",
+     "pts": [
+      0.0,
+      1.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.5
+    },
+    {
+     "rang": 51,
+     "code": "TUN",
+     "club": "CS Sfaxien",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 52,
+     "code": "LBY",
+     "club": "Al Hilal Benghazi",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 52,
+     "code": "TUN",
+     "club": "Club Africain",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 52,
+     "code": "GHA",
+     "club": "Medeama",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 52,
+     "code": "RSA",
+     "club": "Sekhukhune United",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 56,
+     "code": "SDN",
+     "club": "Al-Merrikh",
+     "pts": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 57,
+     "code": "LBY",
+     "club": "Al-Ahli Tripoli",
+     "pts": [
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 58,
+     "code": "KEN",
+     "club": "Nairobi United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 58,
+     "code": "CIV",
+     "club": "San Pédro",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 58,
+     "code": "ZAM",
+     "club": "ZESCO United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 58,
+     "code": "TAN",
+     "club": "Singida Black Stars",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 62,
+     "code": "CMR",
+     "club": "Coton Sport",
+     "pts": [
+      0.5,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.5
+    },
+    {
+     "rang": 63,
+     "code": "BOT",
+     "club": "Orapa United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 63,
+     "code": "MOZ",
+     "club": "Black Bulls",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 65,
+     "code": "MLI",
+     "club": "Real Bamako",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 65,
+     "code": "TOG",
+     "club": "ASKO Kara",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 65,
+     "code": "UGA",
+     "club": "Vipers",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 65,
+     "code": "COD",
+     "club": "AS Vita Club",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 69,
+     "code": "LBY",
+     "club": "Al Ittihad",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 69,
+     "code": "RSA",
+     "club": "AmaZulu",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 71,
+     "code": "ANG",
+     "club": "Académica do Lobito",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 71,
+     "code": "GUI",
+     "club": "Académie SOAR",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 71,
+     "code": "RSA",
+     "club": "SuperSport United",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 74,
+     "code": "COD",
+     "club": "DC Motema Pembe",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 74,
+     "code": "LBY",
+     "club": "Al Akhdar",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 76,
+     "code": "ALG",
+     "club": "JS Saoura",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 77,
+     "code": "ZAM",
+     "club": "Zanaco",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 77,
+     "code": "NIG",
+     "club": "USGN",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 77,
+     "code": "ESW",
+     "club": "Royal Leopards",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    }
+   ],
+   "ecarts": {
+    "RSA": 2.5,
+    "SWZ": 0.5
+   }
+  },
+  "2027-28": {
+   "saisons": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26",
+    "2026-27"
+   ],
+   "federations": [
+    {
+     "rang": 1,
+     "prec": 1,
+     "code": "EGY",
+     "actif": true,
+     "cl": [
+      8.0,
+      7.0,
+      10.0,
+      6.0,
+      2.0
+     ],
+     "cc": [
+      2.5,
+      7.0,
+      4.0,
+      6.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 141.0,
+     "nom": "Égypte",
+     "nom_ar": "مصر",
+     "clubs": [
+      {
+       "club": "Al Ahly",
+       "pts": [
+        6.0,
+        6.0,
+        4.0,
+        3.0,
+        0.5
+       ],
+       "total": 44.5,
+       "rang": 2
+      },
+      {
+       "club": "Zamalek",
+       "pts": [
+        2.0,
+        5.0,
+        2.0,
+        4.0,
+        1.0
+       ],
+       "total": 39.0,
+       "rang": 6
+      },
+      {
+       "club": "Pyramids",
+       "pts": [
+        2.0,
+        1.0,
+        6.0,
+        3.0,
+        1.0
+       ],
+       "total": 39.0,
+       "rang": 7
+      },
+      {
+       "club": "Al-Masry",
+       "pts": [
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        0.0
+       ],
+       "total": 14.0,
+       "rang": 19
+      },
+      {
+       "club": "Future",
+       "pts": [
+        0.5,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.5,
+       "rang": 42
+      }
+     ]
+    },
+    {
+     "rang": 2,
+     "prec": 2,
+     "code": "MAR",
+     "actif": true,
+     "cl": [
+      8.0,
+      2.0,
+      5.0,
+      9.0,
+      2.0
+     ],
+     "cc": [
+      2.0,
+      4.0,
+      5.0,
+      5.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 123.0,
+     "nom": "Maroc",
+     "nom_ar": "المغرب",
+     "clubs": [
+      {
+       "club": "RS Berkane",
+       "pts": [
+        0.0,
+        4.0,
+        5.0,
+        4.0,
+        1.0
+       ],
+       "total": 44.0,
+       "rang": 3
+      },
+      {
+       "club": "AS FAR Rabat",
+       "pts": [
+        2.0,
+        0.0,
+        3.0,
+        5.0,
+        0.5
+       ],
+       "total": 33.5,
+       "rang": 8
+      },
+      {
+       "club": "Wydad AC",
+       "pts": [
+        5.0,
+        2.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 17.0,
+       "rang": 17
+      },
+      {
+       "club": "Olympic Safi",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0
+       ],
+       "total": 12.0,
+       "rang": 21
+      },
+      {
+       "club": "Raja CA",
+       "pts": [
+        3.0,
+        0.0,
+        2.0,
+        0.0,
+        0.5
+       ],
+       "total": 11.5,
+       "rang": 22
+      },
+      {
+       "club": "Maghreb Fez",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 37
+      }
+     ]
+    },
+    {
+     "rang": 3,
+     "prec": 3,
+     "code": "ALG",
+     "actif": true,
+     "cl": [
+      6.0,
+      2.0,
+      5.0,
+      3.0,
+      1.0
+     ],
+     "cc": [
+      5.0,
+      3.0,
+      5.0,
+      8.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 105.0,
+     "nom": "Algérie",
+     "nom_ar": "الجزائر",
+     "clubs": [
+      {
+       "club": "USM Alger",
+       "pts": [
+        5.0,
+        3.0,
+        2.0,
+        5.0,
+        0.5
+       ],
+       "total": 39.5,
+       "rang": 5
+      },
+      {
+       "club": "CR Belouizdad",
+       "pts": [
+        3.0,
+        2.0,
+        2.0,
+        3.0,
+        0.5
+       ],
+       "total": 27.5,
+       "rang": 12
+      },
+      {
+       "club": "MC Alger",
+       "pts": [
+        0.0,
+        0.0,
+        3.0,
+        2.0,
+        1.0
+       ],
+       "total": 22.0,
+       "rang": 13
+      },
+      {
+       "club": "CS Constantine",
+       "pts": [
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+       ],
+       "total": 9.0,
+       "rang": 27
+      },
+      {
+       "club": "JS Kabylie",
+       "pts": [
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 7.0,
+       "rang": 34
+      }
+     ]
+    },
+    {
+     "rang": 4,
+     "prec": 4,
+     "code": "RSA",
+     "actif": true,
+     "cl": [
+      4.0,
+      4.0,
+      9.0,
+      6.0,
+      1.0
+     ],
+     "cc": [
+      3.0,
+      1.5,
+      3.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 93.5,
+     "nom": "Afrique du Sud",
+     "nom_ar": "جنوب إفريقيا",
+     "clubs": [
+      {
+       "club": "Mamelodi Sundowns",
+       "pts": [
+        4.0,
+        4.0,
+        5.0,
+        6.0,
+        0.0
+       ],
+       "total": 51.0,
+       "rang": 1
+      },
+      {
+       "club": "Orlando Pirates",
+       "pts": [
+        0.0,
+        0.0,
+        4.0,
+        0.0,
+        1.0
+       ],
+       "total": 17.0,
+       "rang": 16
+      },
+      {
+       "club": "Stellenbosch",
+       "pts": [
+        0.0,
+        0.0,
+        3.0,
+        0.5,
+        0.0
+       ],
+       "total": 11.0,
+       "rang": 24
+      },
+      {
+       "club": "Kaizer Chiefs",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 45
+      },
+      {
+       "club": "Marumo Gallants",
+       "pts": [
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 54
+      },
+      {
+       "club": "Durban City",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 55
+      },
+      {
+       "club": "Sekhukhune United",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 62
+      },
+      {
+       "club": "SuperSport United",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 70
+      }
+     ]
+    },
+    {
+     "rang": 5,
+     "prec": 5,
+     "code": "TAN",
+     "actif": true,
+     "cl": [
+      3.0,
+      6.0,
+      2.0,
+      3.0,
+      2.0
+     ],
+     "cc": [
+      4.0,
+      0.0,
+      4.0,
+      1.5,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 70.0,
+     "nom": "Tanzanie",
+     "nom_ar": "تنزانيا",
+     "clubs": [
+      {
+       "club": "Simba",
+       "pts": [
+        3.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0
+       ],
+       "total": 30.0,
+       "rang": 10
+      },
+      {
+       "club": "Young Africans",
+       "pts": [
+        4.0,
+        3.0,
+        2.0,
+        2.0,
+        1.0
+       ],
+       "total": 29.0,
+       "rang": 11
+      },
+      {
+       "club": "Azam",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5
+       ],
+       "total": 6.5,
+       "rang": 35
+      },
+      {
+       "club": "Singida Black Stars",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5
+       ],
+       "total": 4.5,
+       "rang": 41
+      }
+     ]
+    },
+    {
+     "rang": 6,
+     "prec": 6,
+     "code": "TUN",
+     "actif": true,
+     "cl": [
+      4.0,
+      6.0,
+      3.0,
+      4.0,
+      2.0
+     ],
+     "cc": [
+      2.0,
+      1.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 59.0,
+     "nom": "Tunisie",
+     "nom_ar": "تونس",
+     "clubs": [
+      {
+       "club": "Espérance de Tunis",
+       "pts": [
+        4.0,
+        5.0,
+        3.0,
+        4.0,
+        1.0
+       ],
+       "total": 44.0,
+       "rang": 4
+      },
+      {
+       "club": "Club Africain",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 7.0,
+       "rang": 31
+      },
+      {
+       "club": "CS Sfaxien",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+       ],
+       "total": 4.0,
+       "rang": 43
+      },
+      {
+       "club": "Étoile du Sahel",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 62
+      },
+      {
+       "club": "US Monastir",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 68
+      }
+     ]
+    },
+    {
+     "rang": 7,
+     "prec": 7,
+     "code": "ANG",
+     "actif": true,
+     "cl": [
+      2.0,
+      3.0,
+      2.0,
+      2.0,
+      2.0
+     ],
+     "cc": [
+      0.0,
+      1.5,
+      2.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 43.5,
+     "nom": "Angola",
+     "nom_ar": "أنغولا",
+     "clubs": [
+      {
+       "club": "Petro de Luanda",
+       "pts": [
+        2.0,
+        3.0,
+        0.0,
+        2.0,
+        1.0
+       ],
+       "total": 21.0,
+       "rang": 14
+      },
+      {
+       "club": "Sagrada Esperança",
+       "pts": [
+        0.0,
+        1.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 8.0,
+       "rang": 30
+      },
+      {
+       "club": "Wiliete",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 37
+      },
+      {
+       "club": "Bravos do Maquis",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 49
+      },
+      {
+       "club": "Lunda Sul",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 49
+      },
+      {
+       "club": "Primeiro de Agosto",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 55
+      },
+      {
+       "club": "Académica do Lobito",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 70
+      }
+     ]
+    },
+    {
+     "rang": 8,
+     "prec": 9,
+     "code": "SDN",
+     "actif": true,
+     "cl": [
+      3.0,
+      2.0,
+      3.0,
+      3.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": true,
+     "total": 33.0,
+     "nom": "Soudan",
+     "nom_ar": "السودان",
+     "clubs": [
+      {
+       "club": "Al-Hilal",
+       "pts": [
+        2.0,
+        2.0,
+        3.0,
+        3.0,
+        1.0
+       ],
+       "total": 32.0,
+       "rang": 9
+      },
+      {
+       "club": "Al-Merrikh",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      }
+     ]
+    },
+    {
+     "rang": 9,
+     "prec": 8,
+     "code": "COD",
+     "actif": true,
+     "cl": [
+      1.0,
+      4.0,
+      2.0,
+      1.0,
+      0.0
+     ],
+     "cc": [
+      2.0,
+      0.0,
+      0.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 31.5,
+     "nom": "RD Congo",
+     "nom_ar": "الكونغو الديمقراطية",
+     "clubs": [
+      {
+       "club": "Maniema Union",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.5
+       ],
+       "total": 13.5,
+       "rang": 20
+      },
+      {
+       "club": "TP Mazembe",
+       "pts": [
+        0.5,
+        4.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 11.5,
+       "rang": 23
+      },
+      {
+       "club": "Saint-Éloi Lupopo",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 5.0,
+       "rang": 40
+      },
+      {
+       "club": "AS Vita Club",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      },
+      {
+       "club": "DC Motema Pembe",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 77
+      }
+     ]
+    },
+    {
+     "rang": 10,
+     "prec": 10,
+     "code": "MLI",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      1.0,
+      3.0,
+      0.0
+     ],
+     "cc": [
+      1.0,
+      2.0,
+      0.5,
+      1.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 28.0,
+     "nom": "Mali",
+     "nom_ar": "مالي",
+     "clubs": [
+      {
+       "club": "Stade Malien",
+       "pts": [
+        0.0,
+        2.0,
+        0.5,
+        3.0,
+        0.0
+       ],
+       "total": 17.5,
+       "rang": 15
+      },
+      {
+       "club": "Djoliba",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+       ],
+       "total": 7.0,
+       "rang": 33
+      },
+      {
+       "club": "Real Bamako",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 3.5,
+       "rang": 47
+      }
+     ]
+    },
+    {
+     "rang": 11,
+     "prec": 11,
+     "code": "CIV",
+     "actif": true,
+     "cl": [
+      0.0,
+      3.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      3.0,
+      0.0,
+      2.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 20.0,
+     "nom": "Côte d'Ivoire",
+     "nom_ar": "كوت ديفوار",
+     "clubs": [
+      {
+       "club": "ASEC Mimosas",
+       "pts": [
+        3.0,
+        3.0,
+        2.0,
+        0.0,
+        0.0
+       ],
+       "total": 15.0,
+       "rang": 18
+      },
+      {
+       "club": "Stade d'Abidjan",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 49
+      },
+      {
+       "club": "San Pédro",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 59
+      }
+     ]
+    },
+    {
+     "rang": 12,
+     "prec": 12,
+     "code": "NGA",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "cc": [
+      2.0,
+      2.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 13.0,
+     "nom": "Nigeria",
+     "nom_ar": "نيجيريا",
+     "clubs": [
+      {
+       "club": "Rivers United",
+       "pts": [
+        2.0,
+        2.0,
+        0.0,
+        1.0,
+        0.0
+       ],
+       "total": 10.0,
+       "rang": 25
+      },
+      {
+       "club": "Enyimba",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 49
+      }
+     ]
+    },
+    {
+     "rang": 13,
+     "prec": 15,
+     "code": "ZAM",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 12.5,
+     "nom": "Zambie",
+     "nom_ar": "زامبيا",
+     "clubs": [
+      {
+       "club": "Power Dynamos",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 8.0,
+       "rang": 28
+      },
+      {
+       "club": "Red Arrows",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 55
+      },
+      {
+       "club": "ZESCO United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 59
+      }
+     ]
+    },
+    {
+     "rang": 14,
+     "prec": 14,
+     "code": "CGO",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      1.0,
+      0.5,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 10.0,
+     "nom": "Congo",
+     "nom_ar": "الكونغو",
+     "clubs": [
+      {
+       "club": "AS Otôho",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0
+       ],
+       "total": 8.0,
+       "rang": 28
+      },
+      {
+       "club": "Diables Noirs",
+       "pts": [
+        1.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 67
+      }
+     ]
+    },
+    {
+     "rang": 15,
+     "prec": 18,
+     "code": "MTN",
+     "actif": false,
+     "cl": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": true,
+     "total": 9.0,
+     "nom": "Mauritanie",
+     "nom_ar": "موريتانيا",
+     "clubs": [
+      {
+       "club": "FC Nouadhibou",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 9.0,
+       "rang": 26
+      }
+     ]
+    },
+    {
+     "rang": 16,
+     "prec": 13,
+     "code": "LBY",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.5,
+      3.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 9.0,
+     "nom": "Libye",
+     "nom_ar": "ليبيا",
+     "clubs": [
+      {
+       "club": "Abu Salim",
+       "pts": [
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 4.0,
+       "rang": 46
+      },
+      {
+       "club": "Al Ahli",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 2.5,
+       "rang": 55
+      },
+      {
+       "club": "Al Hilal Benghazi",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 62
+      },
+      {
+       "club": "Al Akhdar",
+       "pts": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 0.5,
+       "rang": 77
+      }
+     ]
+    },
+    {
+     "rang": 17,
+     "prec": 17,
+     "code": "GUI",
+     "actif": false,
+     "cl": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": true,
+     "total": 8.0,
+     "nom": "Guinée",
+     "nom_ar": "غينيا",
+     "clubs": [
+      {
+       "club": "Horoya",
+       "pts": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 7.0,
+       "rang": 32
+      },
+      {
+       "club": "Académie SOAR",
+       "pts": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 70
+      }
+     ]
+    },
+    {
+     "rang": 18,
+     "prec": 16,
+     "code": "GHA",
+     "actif": false,
+     "cl": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0,
+     "nom": "Ghana",
+     "nom_ar": "غانا",
+     "clubs": [
+      {
+       "club": "Dreams FC",
+       "pts": [
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 6.0,
+       "rang": 36
+      },
+      {
+       "club": "Medeama",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 62
+      }
+     ]
+    },
+    {
+     "rang": 19,
+     "prec": 21,
+     "code": "CMR",
+     "actif": false,
+     "cl": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": true,
+     "total": 6.0,
+     "nom": "Cameroun",
+     "nom_ar": "الكاميرون",
+     "clubs": [
+      {
+       "club": "Colombe Sportive",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "total": 5.0,
+       "rang": 37
+      },
+      {
+       "club": "Coton Sport",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      }
+     ]
+    },
+    {
+     "rang": 20,
+     "prec": 23,
+     "code": "MOZ",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 4.0,
+     "nom": "Mozambique",
+     "nom_ar": "الموزمبيق",
+     "clubs": [
+      {
+       "club": "Black Bulls",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+       ],
+       "total": 4.0,
+       "rang": 43
+      }
+     ]
+    },
+    {
+     "rang": 21,
+     "prec": 23,
+     "code": "TOG",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 3.5,
+     "nom": "Togo",
+     "nom_ar": "توغو",
+     "clubs": [
+      {
+       "club": "ASKO Kara",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+       ],
+       "total": 3.5,
+       "rang": 47
+      }
+     ]
+    },
+    {
+     "rang": 22,
+     "prec": 18,
+     "code": "BOT",
+     "actif": false,
+     "cl": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.5,
+     "nom": "Botswana",
+     "nom_ar": "بوتسوانا",
+     "clubs": [
+      {
+       "club": "Jwaneng Galaxy",
+       "pts": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 62
+      },
+      {
+       "club": "Orapa United",
+       "pts": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+       ],
+       "total": 1.5,
+       "rang": 69
+      }
+     ]
+    },
+    {
+     "rang": 23,
+     "prec": 20,
+     "code": "SEN",
+     "actif": false,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0,
+     "nom": "Sénégal",
+     "nom_ar": "السنغال",
+     "clubs": [
+      {
+       "club": "ASC Jaraaf",
+       "pts": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "total": 3.0,
+       "rang": 49
+      }
+     ]
+    },
+    {
+     "rang": 24,
+     "prec": 21,
+     "code": "KEN",
+     "actif": true,
+     "cl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0,
+     "nom": "Kenya",
+     "nom_ar": "كينيا",
+     "clubs": [
+      {
+       "club": "Nairobi United",
+       "pts": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+       ],
+       "total": 2.0,
+       "rang": 59
+      }
+     ]
+    },
+    {
+     "rang": 25,
+     "prec": 23,
+     "code": "UGA",
+     "actif": false,
+     "cl": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0,
+     "nom": "Ouganda",
+     "nom_ar": "أوغندا",
+     "clubs": [
+      {
+       "club": "Vipers",
+       "pts": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "total": 1.0,
+       "rang": 73
+      }
+     ]
+    }
+   ],
+   "clubs": [
+    {
+     "rang": 1,
+     "code": "RSA",
+     "club": "Mamelodi Sundowns",
+     "pts": [
+      4.0,
+      4.0,
+      5.0,
+      6.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 51.0
+    },
+    {
+     "rang": 2,
+     "code": "EGY",
+     "club": "Al Ahly",
+     "pts": [
+      6.0,
+      6.0,
+      4.0,
+      3.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 44.5
+    },
+    {
+     "rang": 3,
+     "code": "MAR",
+     "club": "RS Berkane",
+     "pts": [
+      0.0,
+      4.0,
+      5.0,
+      4.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 44.0
+    },
+    {
+     "rang": 4,
+     "code": "TUN",
+     "club": "Espérance de Tunis",
+     "pts": [
+      4.0,
+      5.0,
+      3.0,
+      4.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 44.0
+    },
+    {
+     "rang": 5,
+     "code": "ALG",
+     "club": "USM Alger",
+     "pts": [
+      5.0,
+      3.0,
+      2.0,
+      5.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 39.5
+    },
+    {
+     "rang": 6,
+     "code": "EGY",
+     "club": "Zamalek",
+     "pts": [
+      2.0,
+      5.0,
+      2.0,
+      4.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 39.0
+    },
+    {
+     "rang": 7,
+     "code": "EGY",
+     "club": "Pyramids",
+     "pts": [
+      2.0,
+      1.0,
+      6.0,
+      3.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 39.0
+    },
+    {
+     "rang": 8,
+     "code": "MAR",
+     "club": "AS FAR Rabat",
+     "pts": [
+      2.0,
+      0.0,
+      3.0,
+      5.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 33.5
+    },
+    {
+     "rang": 9,
+     "code": "SDN",
+     "club": "Al-Hilal",
+     "pts": [
+      2.0,
+      2.0,
+      3.0,
+      3.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 32.0
+    },
+    {
+     "rang": 10,
+     "code": "TAN",
+     "club": "Simba",
+     "pts": [
+      3.0,
+      3.0,
+      4.0,
+      1.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 30.0
+    },
+    {
+     "rang": 11,
+     "code": "TAN",
+     "club": "Young Africans",
+     "pts": [
+      4.0,
+      3.0,
+      2.0,
+      2.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 29.0
+    },
+    {
+     "rang": 12,
+     "code": "ALG",
+     "club": "CR Belouizdad",
+     "pts": [
+      3.0,
+      2.0,
+      2.0,
+      3.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 27.5
+    },
+    {
+     "rang": 13,
+     "code": "ALG",
+     "club": "MC Alger",
+     "pts": [
+      0.0,
+      0.0,
+      3.0,
+      2.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 22.0
+    },
+    {
+     "rang": 14,
+     "code": "ANG",
+     "club": "Petro de Luanda",
+     "pts": [
+      2.0,
+      3.0,
+      0.0,
+      2.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 21.0
+    },
+    {
+     "rang": 15,
+     "code": "MLI",
+     "club": "Stade Malien",
+     "pts": [
+      0.0,
+      2.0,
+      0.5,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 17.5
+    },
+    {
+     "rang": 16,
+     "code": "RSA",
+     "club": "Orlando Pirates",
+     "pts": [
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 17.0
+    },
+    {
+     "rang": 17,
+     "code": "MAR",
+     "club": "Wydad AC",
+     "pts": [
+      5.0,
+      2.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 17.0
+    },
+    {
+     "rang": 18,
+     "code": "CIV",
+     "club": "ASEC Mimosas",
+     "pts": [
+      3.0,
+      3.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 15.0
+    },
+    {
+     "rang": 19,
+     "code": "EGY",
+     "club": "Al-Masry",
+     "pts": [
+      0.0,
+      0.0,
+      2.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 14.0
+    },
+    {
+     "rang": 20,
+     "code": "COD",
+     "club": "Maniema Union",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      2.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 13.5
+    },
+    {
+     "rang": 21,
+     "code": "MAR",
+     "club": "Olympic Safi",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 12.0
+    },
+    {
+     "rang": 22,
+     "code": "MAR",
+     "club": "Raja CA",
+     "pts": [
+      3.0,
+      0.0,
+      2.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 11.5
+    },
+    {
+     "rang": 23,
+     "code": "COD",
+     "club": "TP Mazembe",
+     "pts": [
+      0.5,
+      4.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 11.5
+    },
+    {
+     "rang": 24,
+     "code": "RSA",
+     "club": "Stellenbosch",
+     "pts": [
+      0.0,
+      0.0,
+      3.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 11.0
+    },
+    {
+     "rang": 25,
+     "code": "NGA",
+     "club": "Rivers United",
+     "pts": [
+      2.0,
+      2.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 10.0
+    },
+    {
+     "rang": 26,
+     "code": "MTN",
+     "club": "FC Nouadhibou",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 9.0
+    },
+    {
+     "rang": 27,
+     "code": "ALG",
+     "club": "CS Constantine",
+     "pts": [
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 9.0
+    },
+    {
+     "rang": 28,
+     "code": "CGO",
+     "club": "AS Otôho",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0
+    },
+    {
+     "rang": 28,
+     "code": "ZAM",
+     "club": "Power Dynamos",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0
+    },
+    {
+     "rang": 30,
+     "code": "ANG",
+     "club": "Sagrada Esperança",
+     "pts": [
+      0.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 8.0
+    },
+    {
+     "rang": 31,
+     "code": "TUN",
+     "club": "Club Africain",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 7.0
+    },
+    {
+     "rang": 32,
+     "code": "GUI",
+     "club": "Horoya",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 7.0
+    },
+    {
+     "rang": 33,
+     "code": "MLI",
+     "club": "Djoliba",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 34,
+     "code": "ALG",
+     "club": "JS Kabylie",
+     "pts": [
+      3.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 7.0
+    },
+    {
+     "rang": 35,
+     "code": "TAN",
+     "club": "Azam",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 6.5
+    },
+    {
+     "rang": 36,
+     "code": "GHA",
+     "club": "Dreams FC",
+     "pts": [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 6.0
+    },
+    {
+     "rang": 37,
+     "code": "ANG",
+     "club": "Wiliete",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 5.0
+    },
+    {
+     "rang": 37,
+     "code": "CMR",
+     "club": "Colombe Sportive",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 5.0
+    },
+    {
+     "rang": 37,
+     "code": "MAR",
+     "club": "Maghreb Fez",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "en_cours": true,
+     "total": 5.0
+    },
+    {
+     "rang": 40,
+     "code": "COD",
+     "club": "Saint-Éloi Lupopo",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 5.0
+    },
+    {
+     "rang": 41,
+     "code": "TAN",
+     "club": "Singida Black Stars",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 4.5
+    },
+    {
+     "rang": 42,
+     "code": "EGY",
+     "club": "Future",
+     "pts": [
+      0.5,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.5
+    },
+    {
+     "rang": 43,
+     "code": "TUN",
+     "club": "CS Sfaxien",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 4.0
+    },
+    {
+     "rang": 43,
+     "code": "MOZ",
+     "club": "Black Bulls",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 4.0
+    },
+    {
+     "rang": 45,
+     "code": "RSA",
+     "club": "Kaizer Chiefs",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 46,
+     "code": "LBY",
+     "club": "Abu Salim",
+     "pts": [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 4.0
+    },
+    {
+     "rang": 47,
+     "code": "MLI",
+     "club": "Real Bamako",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 3.5
+    },
+    {
+     "rang": 47,
+     "code": "TOG",
+     "club": "ASKO Kara",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 3.5
+    },
+    {
+     "rang": 49,
+     "code": "ANG",
+     "club": "Bravos do Maquis",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 49,
+     "code": "NGA",
+     "club": "Enyimba",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 49,
+     "code": "SEN",
+     "club": "ASC Jaraaf",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 49,
+     "code": "ANG",
+     "club": "Lunda Sul",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 49,
+     "code": "CIV",
+     "club": "Stade d'Abidjan",
+     "pts": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 54,
+     "code": "RSA",
+     "club": "Marumo Gallants",
+     "pts": [
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 3.0
+    },
+    {
+     "rang": 55,
+     "code": "LBY",
+     "club": "Al Ahli",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 2.5
+    },
+    {
+     "rang": 55,
+     "code": "ZAM",
+     "club": "Red Arrows",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 2.5
+    },
+    {
+     "rang": 55,
+     "code": "ANG",
+     "club": "Primeiro de Agosto",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 2.5
+    },
+    {
+     "rang": 55,
+     "code": "RSA",
+     "club": "Durban City",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+     ],
+     "en_cours": true,
+     "total": 2.5
+    },
+    {
+     "rang": 59,
+     "code": "KEN",
+     "club": "Nairobi United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 59,
+     "code": "CIV",
+     "club": "San Pédro",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 59,
+     "code": "ZAM",
+     "club": "ZESCO United",
+     "pts": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 62,
+     "code": "TUN",
+     "club": "Étoile du Sahel",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 62,
+     "code": "BOT",
+     "club": "Jwaneng Galaxy",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 62,
+     "code": "LBY",
+     "club": "Al Hilal Benghazi",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 62,
+     "code": "GHA",
+     "club": "Medeama",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 62,
+     "code": "RSA",
+     "club": "Sekhukhune United",
+     "pts": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 67,
+     "code": "CGO",
+     "club": "Diables Noirs",
+     "pts": [
+      1.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 68,
+     "code": "TUN",
+     "club": "US Monastir",
+     "pts": [
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 2.0
+    },
+    {
+     "rang": 69,
+     "code": "BOT",
+     "club": "Orapa United",
+     "pts": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.5
+    },
+    {
+     "rang": 70,
+     "code": "ANG",
+     "club": "Académica do Lobito",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 70,
+     "code": "GUI",
+     "club": "Académie SOAR",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 70,
+     "code": "RSA",
+     "club": "SuperSport United",
+     "pts": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "SDN",
+     "club": "Al-Merrikh",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "CMR",
+     "club": "Coton Sport",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "UGA",
+     "club": "Vipers",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 73,
+     "code": "COD",
+     "club": "AS Vita Club",
+     "pts": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 1.0
+    },
+    {
+     "rang": 77,
+     "code": "COD",
+     "club": "DC Motema Pembe",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    },
+    {
+     "rang": 77,
+     "code": "LBY",
+     "club": "Al Akhdar",
+     "pts": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "en_cours": false,
+     "total": 0.5
+    }
+   ],
+   "ecarts": {
+    "RSA": 2.0
+   }
+  }
+ },
+ "historique": {
+  "saisons": [
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26",
+   "2026-27"
+  ],
+  "pays": {
+   "EGY": [
+    [
+     "2011",
+     2,
+     83.0
+    ],
+    [
+     "2012",
+     2,
+     81.0
+    ],
+    [
+     "2013",
+     3,
+     64.0
+    ],
+    [
+     "2014",
+     2,
+     70.0
+    ],
+    [
+     "2015",
+     2,
+     80.0
+    ],
+    [
+     "2016",
+     2,
+     81.0
+    ],
+    [
+     "2017",
+     2,
+     80.0
+    ],
+    [
+     "2018",
+     1,
+     85.0
+    ],
+    [
+     "2018-19",
+     2,
+     106.5
+    ],
+    [
+     "2019-20",
+     3,
+     120.5
+    ],
+    [
+     "2020-21",
+     2,
+     167.0
+    ],
+    [
+     "2021-22",
+     2,
+     173.5
+    ],
+    [
+     "2022-23",
+     2,
+     176.0
+    ],
+    [
+     "2023-24",
+     2,
+     172.5
+    ],
+    [
+     "2024-25",
+     1,
+     184.0
+    ],
+    [
+     "2025-26",
+     1,
+     190.5
+    ],
+    [
+     "2026-27",
+     1,
+     190.0
+    ]
+   ],
+   "MAR": [
+    [
+     "2011",
+     8,
+     20.0
+    ],
+    [
+     "2012",
+     7,
+     27.0
+    ],
+    [
+     "2013",
+     4,
+     62.0
+    ],
+    [
+     "2014",
+     5,
+     53.0
+    ],
+    [
+     "2015",
+     4,
+     44.0
+    ],
+    [
+     "2016",
+     7,
+     29.0
+    ],
+    [
+     "2017",
+     7,
+     24.0
+    ],
+    [
+     "2018",
+     6,
+     41.0
+    ],
+    [
+     "2018-19",
+     4,
+     84.0
+    ],
+    [
+     "2019-20",
+     2,
+     153.0
+    ],
+    [
+     "2020-21",
+     1,
+     190.0
+    ],
+    [
+     "2021-22",
+     1,
+     183.0
+    ],
+    [
+     "2022-23",
+     1,
+     194.0
+    ],
+    [
+     "2023-24",
+     1,
+     180.0
+    ],
+    [
+     "2024-25",
+     2,
+     148.0
+    ],
+    [
+     "2025-26",
+     2,
+     142.0
+    ],
+    [
+     "2026-27",
+     2,
+     162.0
+    ]
+   ],
+   "ALG": [
+    [
+     "2011",
+     6,
+     27.0
+    ],
+    [
+     "2012",
+     6,
+     45.0
+    ],
+    [
+     "2013",
+     7,
+     43.0
+    ],
+    [
+     "2014",
+     7,
+     40.0
+    ],
+    [
+     "2015",
+     7,
+     32.0
+    ],
+    [
+     "2016",
+     4,
+     44.0
+    ],
+    [
+     "2017",
+     4,
+     64.0
+    ],
+    [
+     "2018",
+     4,
+     62.0
+    ],
+    [
+     "2018-19",
+     5,
+     82.5
+    ],
+    [
+     "2019-20",
+     4,
+     92.0
+    ],
+    [
+     "2020-21",
+     5,
+     81.0
+    ],
+    [
+     "2021-22",
+     4,
+     109.0
+    ],
+    [
+     "2022-23",
+     3,
+     115.0
+    ],
+    [
+     "2023-24",
+     3,
+     134.0
+    ],
+    [
+     "2024-25",
+     3,
+     119.0
+    ],
+    [
+     "2025-26",
+     4,
+     130.0
+    ],
+    [
+     "2026-27",
+     3,
+     140.0
+    ]
+   ],
+   "RSA": [
+    [
+     "2011",
+     14,
+     10.0
+    ],
+    [
+     "2012",
+     16,
+     5.0
+    ],
+    [
+     "2013",
+     17,
+     1.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     11,
+     20.0
+    ],
+    [
+     "2016",
+     12,
+     16.0
+    ],
+    [
+     "2017",
+     6,
+     27.0
+    ],
+    [
+     "2018",
+     5,
+     45.0
+    ],
+    [
+     "2018-19",
+     6,
+     78.5
+    ],
+    [
+     "2019-20",
+     6,
+     76.5
+    ],
+    [
+     "2020-21",
+     6,
+     68.5
+    ],
+    [
+     "2021-22",
+     5,
+     93.5
+    ],
+    [
+     "2022-23",
+     5,
+     109.5
+    ],
+    [
+     "2023-24",
+     4,
+     114.0
+    ],
+    [
+     "2024-25",
+     4,
+     106.0
+    ],
+    [
+     "2025-26",
+     3,
+     131.0
+    ],
+    [
+     "2026-27",
+     4,
+     127.5
+    ]
+   ],
+   "TAN": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     16,
+     5.0
+    ],
+    [
+     "2018-19",
+     24,
+     2.0
+    ],
+    [
+     "2019-20",
+     12,
+     18.0
+    ],
+    [
+     "2020-21",
+     13,
+     14.0
+    ],
+    [
+     "2021-22",
+     12,
+     27.5
+    ],
+    [
+     "2022-23",
+     11,
+     30.5
+    ],
+    [
+     "2023-24",
+     6,
+     56.5
+    ],
+    [
+     "2024-25",
+     6,
+     71.0
+    ],
+    [
+     "2025-26",
+     5,
+     82.5
+    ],
+    [
+     "2026-27",
+     5,
+     83.0
+    ]
+   ],
+   "TUN": [
+    [
+     "2011",
+     1,
+     98.0
+    ],
+    [
+     "2012",
+     1,
+     97.0
+    ],
+    [
+     "2013",
+     1,
+     100.0
+    ],
+    [
+     "2014",
+     1,
+     85.0
+    ],
+    [
+     "2015",
+     1,
+     106.0
+    ],
+    [
+     "2016",
+     1,
+     105.0
+    ],
+    [
+     "2017",
+     1,
+     100.0
+    ],
+    [
+     "2018",
+     2,
+     76.0
+    ],
+    [
+     "2018-19",
+     1,
+     116.0
+    ],
+    [
+     "2019-20",
+     1,
+     154.0
+    ],
+    [
+     "2020-21",
+     3,
+     140.0
+    ],
+    [
+     "2021-22",
+     3,
+     131.0
+    ],
+    [
+     "2022-23",
+     4,
+     113.0
+    ],
+    [
+     "2023-24",
+     5,
+     101.0
+    ],
+    [
+     "2024-25",
+     5,
+     97.0
+    ],
+    [
+     "2025-26",
+     6,
+     82.5
+    ],
+    [
+     "2026-27",
+     6,
+     73.0
+    ]
+   ],
+   "ANG": [
+    [
+     "2011",
+     11,
+     18.0
+    ],
+    [
+     "2012",
+     12,
+     13.0
+    ],
+    [
+     "2013",
+     9,
+     18.0
+    ],
+    [
+     "2014",
+     10,
+     18.0
+    ],
+    [
+     "2015",
+     12,
+     17.0
+    ],
+    [
+     "2016",
+     13,
+     11.0
+    ],
+    [
+     "2017",
+     13,
+     7.0
+    ],
+    [
+     "2018",
+     17,
+     3.0
+    ],
+    [
+     "2018-19",
+     17,
+     6.0
+    ],
+    [
+     "2019-20",
+     11,
+     21.5
+    ],
+    [
+     "2020-21",
+     10,
+     36.0
+    ],
+    [
+     "2021-22",
+     10,
+     31.5
+    ],
+    [
+     "2022-23",
+     7,
+     46.0
+    ],
+    [
+     "2023-24",
+     8,
+     41.5
+    ],
+    [
+     "2024-25",
+     8,
+     51.5
+    ],
+    [
+     "2025-26",
+     7,
+     55.0
+    ],
+    [
+     "2026-27",
+     7,
+     48.5
+    ]
+   ],
+   "COD": [
+    [
+     "2011",
+     5,
+     46.0
+    ],
+    [
+     "2012",
+     3,
+     60.0
+    ],
+    [
+     "2013",
+     5,
+     49.0
+    ],
+    [
+     "2014",
+     6,
+     48.0
+    ],
+    [
+     "2015",
+     3,
+     46.0
+    ],
+    [
+     "2016",
+     3,
+     63.0
+    ],
+    [
+     "2017",
+     3,
+     69.0
+    ],
+    [
+     "2018",
+     3,
+     70.0
+    ],
+    [
+     "2018-19",
+     3,
+     90.0
+    ],
+    [
+     "2019-20",
+     5,
+     87.0
+    ],
+    [
+     "2020-21",
+     4,
+     83.0
+    ],
+    [
+     "2021-22",
+     6,
+     75.0
+    ],
+    [
+     "2022-23",
+     6,
+     63.0
+    ],
+    [
+     "2023-24",
+     7,
+     54.0
+    ],
+    [
+     "2024-25",
+     7,
+     54.0
+    ],
+    [
+     "2025-26",
+     8,
+     45.0
+    ],
+    [
+     "2026-27",
+     8,
+     44.0
+    ]
+   ],
+   "SDN": [
+    [
+     "2011",
+     4,
+     50.0
+    ],
+    [
+     "2012",
+     5,
+     47.0
+    ],
+    [
+     "2013",
+     6,
+     47.0
+    ],
+    [
+     "2014",
+     4,
+     54.0
+    ],
+    [
+     "2015",
+     6,
+     37.0
+    ],
+    [
+     "2016",
+     5,
+     33.0
+    ],
+    [
+     "2017",
+     5,
+     51.0
+    ],
+    [
+     "2018",
+     7,
+     35.0
+    ],
+    [
+     "2018-19",
+     7,
+     53.0
+    ],
+    [
+     "2019-20",
+     8,
+     35.0
+    ],
+    [
+     "2020-21",
+     11,
+     29.5
+    ],
+    [
+     "2021-22",
+     11,
+     30.0
+    ],
+    [
+     "2022-23",
+     8,
+     33.5
+    ],
+    [
+     "2023-24",
+     9,
+     39.0
+    ],
+    [
+     "2024-25",
+     9,
+     37.0
+    ],
+    [
+     "2025-26",
+     9,
+     40.0
+    ],
+    [
+     "2026-27",
+     9,
+     42.0
+    ]
+   ],
+   "MLI": [
+    [
+     "2011",
+     8,
+     20.0
+    ],
+    [
+     "2012",
+     8,
+     21.0
+    ],
+    [
+     "2013",
+     10,
+     16.0
+    ],
+    [
+     "2014",
+     8,
+     31.0
+    ],
+    [
+     "2015",
+     7,
+     32.0
+    ],
+    [
+     "2016",
+     8,
+     26.0
+    ],
+    [
+     "2017",
+     9,
+     23.0
+    ],
+    [
+     "2018",
+     11,
+     15.0
+    ],
+    [
+     "2018-19",
+     16,
+     8.0
+    ],
+    [
+     "2019-20",
+     26,
+     3.0
+    ],
+    [
+     "2020-21",
+     20,
+     6.5
+    ],
+    [
+     "2021-22",
+     20,
+     5.0
+    ],
+    [
+     "2022-23",
+     21,
+     3.5
+    ],
+    [
+     "2023-24",
+     18,
+     7.0
+    ],
+    [
+     "2024-25",
+     15,
+     15.0
+    ],
+    [
+     "2025-26",
+     13,
+     18.5
+    ],
+    [
+     "2026-27",
+     10,
+     34.0
+    ]
+   ],
+   "CIV": [
+    [
+     "2011",
+     7,
+     22.0
+    ],
+    [
+     "2012",
+     12,
+     13.0
+    ],
+    [
+     "2013",
+     12,
+     11.0
+    ],
+    [
+     "2014",
+     15,
+     6.0
+    ],
+    [
+     "2015",
+     13,
+     13.0
+    ],
+    [
+     "2016",
+     6,
+     30.0
+    ],
+    [
+     "2017",
+     9,
+     23.0
+    ],
+    [
+     "2018",
+     8,
+     21.0
+    ],
+    [
+     "2018-19",
+     10,
+     15.0
+    ],
+    [
+     "2019-20",
+     13,
+     15.0
+    ],
+    [
+     "2020-21",
+     14,
+     13.5
+    ],
+    [
+     "2021-22",
+     16,
+     9.0
+    ],
+    [
+     "2022-23",
+     16,
+     10.5
+    ],
+    [
+     "2023-24",
+     13,
+     21.0
+    ],
+    [
+     "2024-25",
+     11,
+     30.5
+    ],
+    [
+     "2025-26",
+     10,
+     38.0
+    ],
+    [
+     "2026-27",
+     11,
+     30.5
+    ]
+   ],
+   "NGA": [
+    [
+     "2011",
+     3,
+     75.0
+    ],
+    [
+     "2012",
+     4,
+     58.0
+    ],
+    [
+     "2013",
+     2,
+     70.0
+    ],
+    [
+     "2014",
+     3,
+     63.0
+    ],
+    [
+     "2015",
+     5,
+     41.0
+    ],
+    [
+     "2016",
+     11,
+     22.0
+    ],
+    [
+     "2017",
+     12,
+     12.0
+    ],
+    [
+     "2018",
+     12,
+     13.0
+    ],
+    [
+     "2018-19",
+     13,
+     10.5
+    ],
+    [
+     "2019-20",
+     9,
+     32.5
+    ],
+    [
+     "2020-21",
+     8,
+     39.0
+    ],
+    [
+     "2021-22",
+     8,
+     37.5
+    ],
+    [
+     "2022-23",
+     12,
+     26.0
+    ],
+    [
+     "2023-24",
+     12,
+     25.0
+    ],
+    [
+     "2024-25",
+     12,
+     25.0
+    ],
+    [
+     "2025-26",
+     12,
+     21.0
+    ],
+    [
+     "2026-27",
+     12,
+     19.0
+    ]
+   ],
+   "LBY": [
+    [
+     "2011",
+     16,
+     9.0
+    ],
+    [
+     "2012",
+     10,
+     16.0
+    ],
+    [
+     "2013",
+     12,
+     11.0
+    ],
+    [
+     "2014",
+     15,
+     6.0
+    ],
+    [
+     "2015",
+     16,
+     4.0
+    ],
+    [
+     "2016",
+     14,
+     7.0
+    ],
+    [
+     "2017",
+     14,
+     4.0
+    ],
+    [
+     "2018",
+     14,
+     8.0
+    ],
+    [
+     "2018-19",
+     9,
+     19.0
+    ],
+    [
+     "2019-20",
+     18,
+     10.0
+    ],
+    [
+     "2020-21",
+     12,
+     16.5
+    ],
+    [
+     "2021-22",
+     15,
+     13.5
+    ],
+    [
+     "2022-23",
+     9,
+     33.0
+    ],
+    [
+     "2023-24",
+     11,
+     28.0
+    ],
+    [
+     "2024-25",
+     10,
+     35.0
+    ],
+    [
+     "2025-26",
+     11,
+     24.0
+    ],
+    [
+     "2026-27",
+     13,
+     15.0
+    ]
+   ],
+   "CGO": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     9,
+     20.0
+    ],
+    [
+     "2015",
+     9,
+     21.0
+    ],
+    [
+     "2016",
+     8,
+     26.0
+    ],
+    [
+     "2017",
+     7,
+     24.0
+    ],
+    [
+     "2018",
+     10,
+     16.0
+    ],
+    [
+     "2018-19",
+     15,
+     10.0
+    ],
+    [
+     "2019-20",
+     16,
+     11.5
+    ],
+    [
+     "2020-21",
+     18,
+     8.0
+    ],
+    [
+     "2021-22",
+     19,
+     5.5
+    ],
+    [
+     "2022-23",
+     17,
+     8.0
+    ],
+    [
+     "2023-24",
+     16,
+     9.5
+    ],
+    [
+     "2024-25",
+     18,
+     9.5
+    ],
+    [
+     "2025-26",
+     19,
+     7.0
+    ],
+    [
+     "2026-27",
+     14,
+     14.5
+    ]
+   ],
+   "ZAM": [
+    [
+     "2011",
+     14,
+     10.0
+    ],
+    [
+     "2012",
+     12,
+     13.0
+    ],
+    [
+     "2013",
+     14,
+     10.0
+    ],
+    [
+     "2014",
+     14,
+     7.0
+    ],
+    [
+     "2015",
+     16,
+     4.0
+    ],
+    [
+     "2016",
+     15,
+     6.0
+    ],
+    [
+     "2017",
+     14,
+     4.0
+    ],
+    [
+     "2018",
+     9,
+     18.0
+    ],
+    [
+     "2018-19",
+     8,
+     38.0
+    ],
+    [
+     "2019-20",
+     7,
+     40.5
+    ],
+    [
+     "2020-21",
+     7,
+     43.0
+    ],
+    [
+     "2021-22",
+     9,
+     35.0
+    ],
+    [
+     "2022-23",
+     13,
+     24.5
+    ],
+    [
+     "2023-24",
+     15,
+     15.0
+    ],
+    [
+     "2024-25",
+     20,
+     7.5
+    ],
+    [
+     "2025-26",
+     24,
+     2.5
+    ],
+    [
+     "2026-27",
+     15,
+     13.0
+    ]
+   ],
+   "GHA": [
+    [
+     "2011",
+     13,
+     12.0
+    ],
+    [
+     "2012",
+     15,
+     6.0
+    ],
+    [
+     "2013",
+     16,
+     2.0
+    ],
+    [
+     "2014",
+     12,
+     11.0
+    ],
+    [
+     "2015",
+     14,
+     8.0
+    ],
+    [
+     "2016",
+     15,
+     6.0
+    ],
+    [
+     "2017",
+     14,
+     4.0
+    ],
+    [
+     "2018",
+     15,
+     7.0
+    ],
+    [
+     "2018-19",
+     22,
+     4.0
+    ],
+    [
+     "2019-20",
+     19,
+     9.0
+    ],
+    [
+     "2020-21",
+     20,
+     6.5
+    ],
+    [
+     "2021-22",
+     23,
+     4.0
+    ],
+    [
+     "2022-23",
+     24,
+     2.5
+    ],
+    [
+     "2023-24",
+     27,
+     1.0
+    ],
+    [
+     "2024-25",
+     14,
+     20.0
+    ],
+    [
+     "2025-26",
+     14,
+     16.0
+    ],
+    [
+     "2026-27",
+     16,
+     12.0
+    ]
+   ],
+   "GUI": [
+    [
+     "2011",
+     18,
+     1.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     18,
+     5.0
+    ],
+    [
+     "2019-20",
+     10,
+     30.0
+    ],
+    [
+     "2020-21",
+     9,
+     38.0
+    ],
+    [
+     "2021-22",
+     7,
+     38.0
+    ],
+    [
+     "2022-23",
+     10,
+     31.0
+    ],
+    [
+     "2023-24",
+     10,
+     29.0
+    ],
+    [
+     "2024-25",
+     13,
+     20.5
+    ],
+    [
+     "2025-26",
+     15,
+     12.0
+    ],
+    [
+     "2026-27",
+     17,
+     6.5
+    ]
+   ],
+   "BOT": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     24,
+     4.0
+    ],
+    [
+     "2020-21",
+     25,
+     3.0
+    ],
+    [
+     "2021-22",
+     27,
+     2.0
+    ],
+    [
+     "2022-23",
+     18,
+     6.0
+    ],
+    [
+     "2023-24",
+     21,
+     4.0
+    ],
+    [
+     "2024-25",
+     19,
+     8.0
+    ],
+    [
+     "2025-26",
+     16,
+     8.5
+    ],
+    [
+     "2026-27",
+     18,
+     6.0
+    ]
+   ],
+   "MTN": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     null,
+     0.0
+    ],
+    [
+     "2020-21",
+     27,
+     2.5
+    ],
+    [
+     "2021-22",
+     27,
+     2.0
+    ],
+    [
+     "2022-23",
+     28,
+     1.5
+    ],
+    [
+     "2023-24",
+     27,
+     1.0
+    ],
+    [
+     "2024-25",
+     17,
+     10.5
+    ],
+    [
+     "2025-26",
+     18,
+     8.0
+    ],
+    [
+     "2026-27",
+     18,
+     6.0
+    ]
+   ],
+   "SEN": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     null,
+     0.0
+    ],
+    [
+     "2020-21",
+     null,
+     0.0
+    ],
+    [
+     "2021-22",
+     14,
+     15.0
+    ],
+    [
+     "2022-23",
+     15,
+     12.0
+    ],
+    [
+     "2023-24",
+     17,
+     9.0
+    ],
+    [
+     "2024-25",
+     21,
+     6.0
+    ],
+    [
+     "2025-26",
+     17,
+     8.0
+    ],
+    [
+     "2026-27",
+     20,
+     4.0
+    ]
+   ],
+   "KEN": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     14,
+     14.0
+    ],
+    [
+     "2020-21",
+     15,
+     11.0
+    ],
+    [
+     "2021-22",
+     17,
+     8.0
+    ],
+    [
+     "2022-23",
+     19,
+     5.0
+    ],
+    [
+     "2023-24",
+     23,
+     2.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     21,
+     2.5
+    ]
+   ],
+   "CMR": [
+    [
+     "2011",
+     10,
+     19.0
+    ],
+    [
+     "2012",
+     11,
+     14.0
+    ],
+    [
+     "2013",
+     8,
+     19.0
+    ],
+    [
+     "2014",
+     11,
+     12.0
+    ],
+    [
+     "2015",
+     9,
+     21.0
+    ],
+    [
+     "2016",
+     8,
+     26.0
+    ],
+    [
+     "2017",
+     11,
+     19.0
+    ],
+    [
+     "2018",
+     13,
+     12.0
+    ],
+    [
+     "2018-19",
+     10,
+     15.0
+    ],
+    [
+     "2019-20",
+     26,
+     3.0
+    ],
+    [
+     "2020-21",
+     29,
+     2.0
+    ],
+    [
+     "2021-22",
+     13,
+     16.0
+    ],
+    [
+     "2022-23",
+     14,
+     14.5
+    ],
+    [
+     "2023-24",
+     14,
+     16.0
+    ],
+    [
+     "2024-25",
+     16,
+     11.5
+    ],
+    [
+     "2025-26",
+     20,
+     7.0
+    ],
+    [
+     "2026-27",
+     21,
+     2.5
+    ]
+   ],
+   "MOZ": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     10,
+     15.0
+    ],
+    [
+     "2019-20",
+     15,
+     13.0
+    ],
+    [
+     "2020-21",
+     17,
+     9.0
+    ],
+    [
+     "2021-22",
+     20,
+     5.0
+    ],
+    [
+     "2022-23",
+     30,
+     1.0
+    ],
+    [
+     "2023-24",
+     null,
+     0.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     23,
+     2.5
+    ],
+    [
+     "2026-27",
+     23,
+     2.0
+    ]
+   ],
+   "TOG": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     24,
+     4.0
+    ],
+    [
+     "2020-21",
+     25,
+     3.0
+    ],
+    [
+     "2021-22",
+     27,
+     2.0
+    ],
+    [
+     "2022-23",
+     30,
+     1.0
+    ],
+    [
+     "2023-24",
+     19,
+     5.0
+    ],
+    [
+     "2024-25",
+     22,
+     4.0
+    ],
+    [
+     "2025-26",
+     21,
+     3.0
+    ],
+    [
+     "2026-27",
+     23,
+     2.0
+    ]
+   ],
+   "UGA": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     18,
+     5.0
+    ],
+    [
+     "2019-20",
+     17,
+     11.0
+    ],
+    [
+     "2020-21",
+     18,
+     8.0
+    ],
+    [
+     "2021-22",
+     20,
+     5.0
+    ],
+    [
+     "2022-23",
+     26,
+     2.0
+    ],
+    [
+     "2023-24",
+     19,
+     5.0
+    ],
+    [
+     "2024-25",
+     22,
+     4.0
+    ],
+    [
+     "2025-26",
+     22,
+     3.0
+    ],
+    [
+     "2026-27",
+     23,
+     2.0
+    ]
+   ],
+   "SWZ": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     18,
+     5.0
+    ],
+    [
+     "2019-20",
+     22,
+     7.0
+    ],
+    [
+     "2020-21",
+     23,
+     5.0
+    ],
+    [
+     "2021-22",
+     26,
+     3.0
+    ],
+    [
+     "2022-23",
+     21,
+     3.5
+    ],
+    [
+     "2023-24",
+     23,
+     2.0
+    ],
+    [
+     "2024-25",
+     24,
+     1.5
+    ],
+    [
+     "2025-26",
+     25,
+     1.0
+    ],
+    [
+     "2026-27",
+     26,
+     0.5
+    ]
+   ],
+   "NIG": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     16,
+     5.0
+    ],
+    [
+     "2013",
+     15,
+     4.0
+    ],
+    [
+     "2014",
+     17,
+     3.0
+    ],
+    [
+     "2015",
+     19,
+     2.0
+    ],
+    [
+     "2016",
+     18,
+     1.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     null,
+     0.0
+    ],
+    [
+     "2020-21",
+     null,
+     0.0
+    ],
+    [
+     "2021-22",
+     null,
+     0.0
+    ],
+    [
+     "2022-23",
+     24,
+     2.5
+    ],
+    [
+     "2023-24",
+     23,
+     2.0
+    ],
+    [
+     "2024-25",
+     24,
+     1.5
+    ],
+    [
+     "2025-26",
+     25,
+     1.0
+    ],
+    [
+     "2026-27",
+     26,
+     0.5
+    ]
+   ],
+   "BFA": [
+    [
+     "2011",
+     18,
+     1.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     28,
+     2.5
+    ],
+    [
+     "2020-21",
+     29,
+     2.0
+    ],
+    [
+     "2021-22",
+     23,
+     4.0
+    ],
+    [
+     "2022-23",
+     23,
+     3.0
+    ],
+    [
+     "2023-24",
+     23,
+     2.0
+    ],
+    [
+     "2024-25",
+     26,
+     1.0
+    ],
+    [
+     "2025-26",
+     27,
+     0.5
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "ZIM": [
+    [
+     "2011",
+     12,
+     17.0
+    ],
+    [
+     "2012",
+     9,
+     18.0
+    ],
+    [
+     "2013",
+     11,
+     13.0
+    ],
+    [
+     "2014",
+     13,
+     8.0
+    ],
+    [
+     "2015",
+     18,
+     3.0
+    ],
+    [
+     "2016",
+     18,
+     1.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     18,
+     5.0
+    ],
+    [
+     "2019-20",
+     20,
+     8.0
+    ],
+    [
+     "2020-21",
+     15,
+     11.0
+    ],
+    [
+     "2021-22",
+     17,
+     8.0
+    ],
+    [
+     "2022-23",
+     19,
+     5.0
+    ],
+    [
+     "2023-24",
+     22,
+     3.0
+    ],
+    [
+     "2024-25",
+     26,
+     1.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "BEN": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     null,
+     0.0
+    ],
+    [
+     "2020-21",
+     27,
+     2.5
+    ],
+    [
+     "2021-22",
+     27,
+     2.0
+    ],
+    [
+     "2022-23",
+     28,
+     1.5
+    ],
+    [
+     "2023-24",
+     27,
+     1.0
+    ],
+    [
+     "2024-25",
+     28,
+     0.5
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "RWA": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     20,
+     8.0
+    ],
+    [
+     "2020-21",
+     22,
+     6.0
+    ],
+    [
+     "2021-22",
+     23,
+     4.0
+    ],
+    [
+     "2022-23",
+     26,
+     2.0
+    ],
+    [
+     "2023-24",
+     null,
+     0.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "ETH": [
+    [
+     "2011",
+     null,
+     0.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     15,
+     5.0
+    ],
+    [
+     "2016",
+     17,
+     4.0
+    ],
+    [
+     "2017",
+     17,
+     3.0
+    ],
+    [
+     "2018",
+     18,
+     2.0
+    ],
+    [
+     "2018-19",
+     13,
+     10.5
+    ],
+    [
+     "2019-20",
+     23,
+     6.0
+    ],
+    [
+     "2020-21",
+     24,
+     4.0
+    ],
+    [
+     "2021-22",
+     27,
+     2.0
+    ],
+    [
+     "2022-23",
+     null,
+     0.0
+    ],
+    [
+     "2023-24",
+     null,
+     0.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "GAB": [
+    [
+     "2011",
+     18,
+     1.0
+    ],
+    [
+     "2012",
+     null,
+     0.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     23,
+     2.5
+    ],
+    [
+     "2019-20",
+     29,
+     1.5
+    ],
+    [
+     "2020-21",
+     31,
+     1.0
+    ],
+    [
+     "2021-22",
+     32,
+     0.5
+    ],
+    [
+     "2022-23",
+     null,
+     0.0
+    ],
+    [
+     "2023-24",
+     null,
+     0.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ],
+   "EQG": [
+    [
+     "2011",
+     17,
+     2.0
+    ],
+    [
+     "2012",
+     18,
+     1.0
+    ],
+    [
+     "2013",
+     null,
+     0.0
+    ],
+    [
+     "2014",
+     null,
+     0.0
+    ],
+    [
+     "2015",
+     null,
+     0.0
+    ],
+    [
+     "2016",
+     null,
+     0.0
+    ],
+    [
+     "2017",
+     null,
+     0.0
+    ],
+    [
+     "2018",
+     null,
+     0.0
+    ],
+    [
+     "2018-19",
+     null,
+     0.0
+    ],
+    [
+     "2019-20",
+     null,
+     0.0
+    ],
+    [
+     "2020-21",
+     null,
+     0.0
+    ],
+    [
+     "2021-22",
+     null,
+     0.0
+    ],
+    [
+     "2022-23",
+     null,
+     0.0
+    ],
+    [
+     "2023-24",
+     null,
+     0.0
+    ],
+    [
+     "2024-25",
+     null,
+     0.0
+    ],
+    [
+     "2025-26",
+     null,
+     0.0
+    ],
+    [
+     "2026-27",
+     null,
+     0.0
+    ]
+   ]
+  }
+ },
+ "pays": {
+  "EGY": [
+   "Égypte",
+   "مصر"
+  ],
+  "MAR": [
+   "Maroc",
+   "المغرب"
+  ],
+  "ALG": [
+   "Algérie",
+   "الجزائر"
+  ],
+  "RSA": [
+   "Afrique du Sud",
+   "جنوب إفريقيا"
+  ],
+  "TAN": [
+   "Tanzanie",
+   "تنزانيا"
+  ],
+  "TUN": [
+   "Tunisie",
+   "تونس"
+  ],
+  "ANG": [
+   "Angola",
+   "أنغولا"
+  ],
+  "COD": [
+   "RD Congo",
+   "الكونغو الديمقراطية"
+  ],
+  "SDN": [
+   "Soudan",
+   "السودان"
+  ],
+  "MLI": [
+   "Mali",
+   "مالي"
+  ],
+  "CIV": [
+   "Côte d'Ivoire",
+   "كوت ديفوار"
+  ],
+  "NGA": [
+   "Nigeria",
+   "نيجيريا"
+  ],
+  "LBY": [
+   "Libye",
+   "ليبيا"
+  ],
+  "CGO": [
+   "Congo",
+   "الكونغو"
+  ],
+  "ZAM": [
+   "Zambie",
+   "زامبيا"
+  ],
+  "GHA": [
+   "Ghana",
+   "غانا"
+  ],
+  "GUI": [
+   "Guinée",
+   "غينيا"
+  ],
+  "BOT": [
+   "Botswana",
+   "بوتسوانا"
+  ],
+  "MTN": [
+   "Mauritanie",
+   "موريتانيا"
+  ],
+  "SEN": [
+   "Sénégal",
+   "السنغال"
+  ],
+  "KEN": [
+   "Kenya",
+   "كينيا"
+  ],
+  "CMR": [
+   "Cameroun",
+   "الكاميرون"
+  ],
+  "MOZ": [
+   "Mozambique",
+   "الموزمبيق"
+  ],
+  "TOG": [
+   "Togo",
+   "توغو"
+  ],
+  "UGA": [
+   "Ouganda",
+   "أوغندا"
+  ],
+  "SWZ": [
+   "Eswatini",
+   "إسواتيني"
+  ],
+  "NIG": [
+   "Niger",
+   "النيجر"
+  ],
+  "ZIM": [
+   "Zimbabwe",
+   "زيمبابوي"
+  ],
+  "ETH": [
+   "Éthiopie",
+   "إثيوبيا"
+  ],
+  "BFA": [
+   "Burkina Faso",
+   "بوركينا فاسو"
+  ],
+  "BEN": [
+   "Bénin",
+   "بنين"
+  ],
+  "GAB": [
+   "Gabon",
+   "الغابون"
+  ],
+  "RWA": [
+   "Rwanda",
+   "رواندا"
+  ],
+  "BDI": [
+   "Burundi",
+   "بوروندي"
+  ],
+  "MAD": [
+   "Madagascar",
+   "مدغشقر"
+  ],
+  "LBR": [
+   "Liberia",
+   "ليبيريا"
+  ],
+  "GAM": [
+   "Gambie",
+   "غامبيا"
+  ],
+  "SLE": [
+   "Sierra Leone",
+   "سيراليون"
+  ],
+  "CPV": [
+   "Cap-Vert",
+   "الرأس الأخضر"
+  ],
+  "EQG": [
+   "Guinée équatoriale",
+   "غينيا الاستوائية"
+  ],
+  "MWI": [
+   "Malawi",
+   "مالاوي"
+  ],
+  "LES": [
+   "Lesotho",
+   "ليسوتو"
+  ],
+  "NAM": [
+   "Namibie",
+   "ناميبيا"
+  ],
+  "SSD": [
+   "Soudan du Sud",
+   "جنوب السودان"
+  ],
+  "CTA": [
+   "Centrafrique",
+   "إفريقيا الوسطى"
+  ],
+  "CHA": [
+   "Tchad",
+   "تشاد"
+  ],
+  "DJI": [
+   "Djibouti",
+   "جيبوتي"
+  ],
+  "SOM": [
+   "Somalie",
+   "الصومال"
+  ],
+  "ERI": [
+   "Érythrée",
+   "إريتريا"
+  ],
+  "COM": [
+   "Comores",
+   "جزر القمر"
+  ],
+  "MRI": [
+   "Maurice",
+   "موريشيوس"
+  ],
+  "SEY": [
+   "Seychelles",
+   "سيشل"
+  ],
+  "STP": [
+   "Sao Tomé-et-Principe",
+   "ساو تومي وبرينسيب"
+  ],
+  "GNB": [
+   "Guinée-Bissau",
+   "غينيا بيساو"
+  ],
+  "ZAN": [
+   "Zanzibar",
+   "زنجبار"
+  ]
+ }
+}

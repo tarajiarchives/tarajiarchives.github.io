@@ -1,0 +1,1462 @@
+match_id;edition;date;club_id;adversaire_id;joueur_id;nom;wiki;poste;role
+M03257;1994;;esperance-tunis;zamalek;w:chokrielouaer;Chokri El Ouaer;Chokri El Ouaer;GK;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:tarekthabet;Tarek Thabet;Tarek Thabet;DF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:hediberkhissa;Hédi Berkhissa;Hédi Berkhissa;DF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:noureddinebousnina;Noureddine Bousnina;Noureddine Bousnina;DF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:hakimnouira;Hakim Nouira;Hakim Nouira;DF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:alibenneji;Ali Ben Neji;Ali Ben Neji;DF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:sirajeddinechihi;Sirajeddine Chihi;Sirajeddine Chihi;MF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:mohamedalimahjoubi;Ali Mahjoubi;Mohamed Ali Mahjoubi;MF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:ayadihamrouni;Ayadi Hamrouni;Ayadi Hamrouni;MF;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:abdelkaderbenhassen;Abdelkader Ben Hassen;Abdelkader Ben Hassen;FW;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:kennethmalitoli;Kenneth Malitoli;Kenneth Malitoli;FW;titulaire
+M03257;1994;;esperance-tunis;zamalek;w:hassengabsi;Hassen Gabsi;Hassen Gabsi;MF;entre
+M03257;1994;;zamalek;esperance-tunis;w:husseinelsayed;Hussein El-Sayed;Hussein El-Sayed;GK;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:husseinabdellatif;Hussein Abdel Latif;Hussein Abdel-Latif;DF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:heshamyakan;Hesham Yakan;Hesham Yakan;DF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:ashrafkasem;Ashraf Quasem;Ashraf Kasem;DF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:medhatabdelhady;Medhat Abdel Hady;Medhat Abdel-Hady;DF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:ashrafyoussef;Ashraf Youssef;Ashraf Youssef;MF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:ismailyoussef;Ismail Youssef;Ismail Youssef;MF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:islamfathi;Islam Fathi;Islam Fathi;MF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:mohamedsabry;Mohamed Sabry;Mohamed Sabry;MF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:khaledelghandour;Khaled El Ghandour;Khaled El Ghandour;MF;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:oscarlaud;Oscar Laud;Oscar Laud;FW;titulaire
+M03257;1994;;zamalek;esperance-tunis;w:joeokyere;Joe Okyere;Joe Okyere;FW;entre
+M03257;1994;;zamalek;esperance-tunis;w:effatnssar;Effat Nassar;Effat Nssar;MF;entre
+M03258;1994;;esperance-tunis;zamalek;w:chokrielouaer;Chokri El Ouaer;Chokri El Ouaer;GK;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:tarekthabet;Tarek Thabet;Tarek Thabet;DF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:hakimnouira;Hakim Nouira;Hakim Nouira;DF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:noureddinebousnina;Noureddine Bousnina;Noureddine Bousnina;DF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:mohamedalimahjoubi;Ali Mahjoubi;Mohamed Ali Mahjoubi;DF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:alibenneji;Ali Ben Neji;Ali Ben Neji;MF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:sirajeddinechihi;Sirajeddine Chihi;Sirajeddine Chihi;MF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:hediberkhissa;Hédi Berkhissa;Hédi Berkhissa;MF;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:kennethmalitoli;Kenneth Malitoli;Kenneth Malitoli;FW;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:abdelkaderbenhassen;Abdelkader Ben Hassen;Abdelkader Ben Hassen;FW;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:ayadihamrouni;Ayadi Hamrouni;Ayadi Hamrouni;FW;titulaire
+M03258;1994;;esperance-tunis;zamalek;w:hassengabsi;Hassen Gabsi;Hassen Gabsi;MF;entre
+M03258;1994;;esperance-tunis;zamalek;w:maroueneguezmir;Marouene Guezmir;Marouene Guezmir;MF;entre
+M03258;1994;;zamalek;esperance-tunis;w:husseinelsayed;Hussein El-Sayed;Hussein El-Sayed;GK;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:talaatmansour;Talaat Mansour;Talaat Mansour;DF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:heshamyakan;Hesham Yakan;Hesham Yakan;DF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:ashrafkasem;Ashraf Quasem;Ashraf Kasem;DF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:medhatabdelhady;Medhat Abdel Hady;Medhat Abdel-Hady;DF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:ashrafyoussef;Ashraf Youssef;Ashraf Youssef;MF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:ismailyoussef;Ismail Youssef;Ismail Youssef;MF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:islamfathi;Islam Fathi;Islam Fathi;MF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:effatnssar;Effat Nassar;Effat Nssar;MF;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:joeokyere;Joe Okyere;Joe Okyere;FW;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:oscarlaud;Oscar Laud;Oscar Laud;FW;titulaire
+M03258;1994;;zamalek;esperance-tunis;w:khaledelghandour;Khaled El Ghandour;Khaled El Ghandour;MF;entre
+M03258;1994;;zamalek;esperance-tunis;w:mohamedsabry;Mohamed Sabry;Mohamed Sabry;MF;entre
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:pombilitinda;Louis Pombi;Pombi Litinda;GK;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:lungwilandongala;Joseph Lungwila;Lungwila Ndongala;DF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:luyeyepondi;Nestor Luyeye;Luyeye Pondi;DF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:matondomatudi;Matondo Matudi;Matondo Matudi;DF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:lobiloboba;Florian Lobilo;Lobilo Boba;DF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:kondiaffaluvu;Kondi Affa Luvu;Kondi Affa Luvu;MF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:leonmungamuni;Léon Mungamuni;Léon Mungamuni;MF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:kibongemafu;Joseph Kibonge;Kibonge Mafu;MF;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:ndayemulamba;Pierre Ndaye;Ndaye Mulamba;FW;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:kemboubakembo;Jean Kembo;Kembo Uba Kembo;FW;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:mayangamaku;Adélard Mayanga;Mayanga Maku;FW;titulaire
+M01971;1973;1973-11-25;as-vita-club;asante-kotoko;w:mavubamafuila;Ricky Mavuba;Mavuba Mafuila;FW;entre
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:johnbotwe;John Botwe;John Botwe;GK;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:dadzie;Dadzie;Dadzie;DF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:danoppong;Dan Oppong;Dan Oppong;DF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:brenya;Brenya;Brenya;DF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:oliveracquah;Oliver Acquah;Oliver Acquah;DF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:samuelyaw;Samuel Yaw;Samuel Yaw;MF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:kwamenti;Kwame Nti;Kwame Nti;MF;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:josephsam;Joe Sam;Joseph Sam;FW;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:essien;Essien;Essien (footballer);FW;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:gordon;Gordon;Gordon (footballer);FW;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:malikjabir;Malik Jabir;Malik Jabir;FW;titulaire
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:lawal;Lawal;Lawal;MF;entre
+M01971;1973;1973-11-25;asante-kotoko;as-vita-club;w:oseikofi;Osei Kofi;Osei Kofi;FW;entre
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:tubilandundimbi;Albert Tubilandu;Tubilandu Ndimbi;GK;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:lungwilandongala;Joseph Lungwila;Lungwila Ndongala;DF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:luyeyepondi;Nestor Luyeye;Luyeye Pondi;DF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:musunguwamusungu;Musungu wa Musungu;Musungu wa Musungu;DF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:lobiloboba;Florian Lobilo;Lobilo Boba;DF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:kondiaffaluvu;Kondi Affa Luvu;Kondi Affa Luvu;MF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:mavubamafuila;Ricky Mavuba;Mavuba Mafuila;MF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:kibongemafu;Joseph Kibonge;Kibonge Mafu;MF;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:ndayemulamba;Pierre Ndaye;Ndaye Mulamba;FW;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:kemboubakembo;Jean Kembo;Kembo Uba Kembo;FW;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:mayangamaku;Adélard Mayanga;Mayanga Maku;FW;titulaire
+M01972;1973;1973-12-16;as-vita-club;asante-kotoko;w:garyngassebe;Gary Ngassebe;Gary Ngassebe;FW;entre
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:johnbotwe;John Botwe;John Botwe;GK;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:dadzie;Dadzie;Dadzie;DF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:danoppong;Dan Oppong;Dan Oppong;DF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:brenya;Brenya;Brenya;DF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:oliveracquah;Oliver Acquah;Oliver Acquah;DF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:samuelyaw;Samuel Yaw;Samuel Yaw;MF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:kwamenti;Kwame Nti;Kwame Nti;MF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:essien;Essien;Essien (footballer);MF;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:josephsam;Joe Sam;Joseph Sam;FW;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:gordon;Gordon;Gordon (footballer);FW;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:malikjabir;Malik Jabir;Malik Jabir;FW;titulaire
+M01972;1973;1973-12-16;asante-kotoko;as-vita-club;w:oseikofi;Osei Kofi;Osei Kofi;FW;entre
+M02823;1988;1988-11-26;es-setif;heartland;w:antarosmani;Antar Osmani;Antar Osmani;GK;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:djamelnabti;Djamel Nabti;Djamel Nabti;DF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:kameladjas;Kamel Adjas;Kamel Adjas;DF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:ammarbernaoui;Ammar Bernaoui;Ammar Bernaoui;DF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:abdelhakimserrar;Abdelhakim Serrar;Abdelhakim Serrar;DF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:dhiaeddinedjihadboulahdjilet;Dhia Eddine Djihad Boulahdjilet;Dhia Eddine Djihad Boulahdjilet;MF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:chawkirais;Chawki Raïs;Chawki Raïs;FW;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:malikzorgane;Malik Zorgane;Malik Zorgane;MF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:abderrazakrahmani;Abderrazak Rahmani;Abderrazak Rahmani;FW;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:naceradjissa;Nacer Adjissa;Nacer Adjissa;MF;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:ammardoudou;Ammar Doudou;Ammar Doudou;FW;titulaire
+M02823;1988;1988-11-26;es-setif;heartland;w:derradjibendjaballah;Derradji Bendjaballah;Derradji Bendjaballah;FW;entre
+M02823;1988;1988-11-26;es-setif;heartland;w:abderrahimbendjaballah;Abderrahim Bendjaballah;Abderrahim Bendjaballah;FW;entre
+M02823;1988;1988-11-26;heartland;es-setif;w:edwardansah;Edward Ansah;Edward Ansah;GK;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:ramsonmadu;Ramson Madu;Ramson Madu;DF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:godwineke;Godwin Eke;Godwin Eke;DF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:andrewuwe;Andrew Uwe;Andrew Uwe;DF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:uwakweeke;Uwakwe Eke;Uwakwe Eke;MF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:fridayekpo;Friday Ekpo;Friday Ekpo;MF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:thompsonoliha;Thompson Oliha;Thompson Oliha;MF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:pauluzokwe;Paul Uzokwe;Paul Uzokwe;FW;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:lawrenceukaegbu;Lawrence Ukaegbu;Lawrence Ukaegbu;MF;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:michaelobiku;Michael Obiku;Michael Obiku;FW;titulaire
+M02823;1988;1988-11-26;heartland;es-setif;w:samsonozogula;Samson Ozogula;Samson Ozogula;DF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:antarosmani;Antar Osmani;Antar Osmani;GK;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:djamelnabti;Djamel Nabti;Djamel Nabti;DF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:kameladjas;Kamel Adjas;Kamel Adjas;DF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:ammarbernaoui;Ammar Bernaoui;Ammar Bernaoui;DF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:dhiaeddinedjihadboulahdjilet;Dhia Eddine Djihad Boulahdjilet;Dhia Eddine Djihad Boulahdjilet;MF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:abderrahimbendjaballah;Abderrahim Bendjaballah;Abderrahim Bendjaballah;FW;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:malikzorgane;Malik Zorgane;Malik Zorgane;MF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:mustaphagharib;Mustapha Gharib;Mustapha Gharib;FW;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:naceradjissa;Nacer Adjissa;Nacer Adjissa;MF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:hamidrahmouni;Hamid Rahmouni;Hamid Rahmouni;FW;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:abdelhakimserrar;Abdelhakim Serrar;Abdelhakim Serrar;DF;titulaire
+M02824;1988;1988-12-09;es-setif;heartland;w:chawkirais;Chawki Raïs;Chawki Raïs;MF;entre
+M02824;1988;1988-12-09;es-setif;heartland;w:ammardoudou;Ammar Doudou;Ammar Doudou;MF;entre
+M02824;1988;1988-12-09;heartland;es-setif;w:edwardansah;Edward Ansah;Edward Ansah;GK;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:godwineke;Godwin Eke;Godwin Eke;DF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:cyrillevi;Cyril Levi;Cyril Levi;DF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:toyinayinla;Toyin Ayinla;Toyin Ayinla;DF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:andrewuwe;Andrew Uwe;Andrew Uwe;MF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:uwemekarika;Uwem Ekarika;Uwem Ekarika;FW;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:samsonozogula;Samson Ozogula;Samson Ozogula;MF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:uwakweeke;Uwakwe Eke;Uwakwe Eke;FW;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:fridayekpo;Friday Ekpo;Friday Ekpo;MF;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:lawrenceukaegbu;Lawrence Ukaegbu;Lawrence Ukaegbu;FW;titulaire
+M02824;1988;1988-12-09;heartland;es-setif;w:johnbenson;John Benson;John Benson (football);DF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:baroudiberkanekrachai;Baroudi Berkane-Krachaï;Baroudi Berkane-Krachaï;GK;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:tayebfoussi;Tayeb Foussi;Tayeb Foussi;DF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:arezkilebbah;Arezki Lebbah;Arezki Lebbah;DF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:ouanesmechkour;Ouanes Mechkour;Ouanes Mechkour;DF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:alibenhalima;Ali Benhalima;Ali Benhalima;DF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:taharcherifelouazzani;Tahar Cherif El-Ouazzani;Tahar Cherif El-Ouazzani;MF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:bachirmecheri;Bachir Mecheri;Bachir Mecheri;FW;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;n:benyagoubsebbah;Benyagoub Sebbah;;MF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:boutkhilbenyoucef;Boutkhil Benyoucef;Boutkhil Benyoucef;MF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:lakhdarbelloumi;Lakhdar Belloumi;Lakhdar Belloumi;MF;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:mouradmeziane;Mourad Meziane;Mourad Meziane;FW;titulaire
+M02892;1989;1989-12-03;mc-oran;raja-casablanca;w:larbilarbi;Larbi Larbi;Larbi Larbi;MF;entre
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:saidaitsalah;Said Ait Salah;Said Ait Salah;GK;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:abdelghanizerraf;Abdelghani Zerraf;Abdelghani Zerraf;DF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:khalidmoussalik;Khalid Moussalik;Khalid Moussalik;DF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:hassanmouahid;Hassan Mouahid;Hassan Mouahid;DF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:mohamedmadih;Mohamed Madih;Mohamed Madih;MF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:saidseddiki;Said Seddiki;Said Seddiki;MF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:mustaphakhalif;Mustapha Khalif;Mustapha Khalif;MF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:salifdiagne;Salif Diagne;Salif Diagne;FW;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:fawzikadmiri;Fawzi Kadmiri;Fawzi Kadmiri;MF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:abderrahimhamraoui;Abderrahim Hamraoui;Abderrahim Hamraoui;FW;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:mustaphasouhil;Mustapha Souhil;Mustapha Souhil;DF;titulaire
+M02892;1989;1989-12-03;raja-casablanca;mc-oran;w:bouazzaouldmou;Bouazza Ould Mou;Bouazza Ould Mou;FW;entre
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:baroudiberkanekrachai;Baroudi Berkane-Krachaï;Baroudi Berkane-Krachaï;GK;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:tayebfoussi;Tayeb Foussi;Tayeb Foussi;DF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:arezkilebbah;Arezki Lebbah;Arezki Lebbah;DF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:ouanesmechkour;Ouanes Mechkour;Ouanes Mechkour;DF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:alibenhalima;Ali Benhalima;Ali Benhalima;DF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:taharcherifelouazzani;Tahar Cherif El-Ouazzani;Tahar Cherif El-Ouazzani;MF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:bachirmecheri;Bachir Mecheri;Bachir Mecheri;FW;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;n:benyagoubsebbah;Benyagoub Sebbah;;MF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:lakhdarbelloumi;Lakhdar Belloumi;Lakhdar Belloumi;MF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:mouradmeziane;Mourad Meziane;Mourad Meziane;FW;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:karimmaroc;Karim Maroc;Karim Maroc;MF;titulaire
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:larbilarbi;Larbi Larbi;Larbi Larbi;MF;entre
+M02893;1989;1989-12-15;mc-oran;raja-casablanca;w:abdelazizbott;Abdelaziz Bott;Abdelaziz Bott;DF;entre
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:hassanmandoun;Hassan Mandoun;Hassan Mandoun;GK;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:khalidmoussalik;Khalid Moussalik;Khalid Moussalik;DF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:mohamedmadih;Mohamed Madih;Mohamed Madih;MF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:hassanmouahid;Hassan Mouahid;Hassan Mouahid;DF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:mustaphakhalif;Mustapha Khalif;Mustapha Khalif;MF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:salifdiagne;Salif Diagne;Salif Diagne;FW;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:fawzikadmiri;Fawzi Kadmiri;Fawzi Kadmiri;MF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:bouazzaouldmou;Bouazza Ould Mou;Bouazza Ould Mou;FW;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:mustaphasouhil;Mustapha Souhil;Mustapha Souhil;DF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:ahmedbartal;Ahmed Bartal;Ahmed Bartal;MF;titulaire
+M02893;1989;1989-12-15;raja-casablanca;mc-oran;w:fathijamal;Fathi Jamal;Fathi Jamal;MF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:seydoudiarra;Seydou Diarra;Seydou Diarra (footballer);GK;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:florentbaloki;Florent Baloki;Florent Baloki;DF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:ghislainakassou;Ghislain Akassou;Ghislain Akassou;DF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:basileakakouame;Basile Aka Kouamé;Basile Aka Kouamé;DF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:lassinadao;Lassina Dao;Lassina Dao;DF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:mamadoutraore;Mamadou Traoré;Mamadou Traoré (ivorian footballer);DF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:tchiressouaguel;Tchiressoua Guel;Tchiressoua Guel;MF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:aliousibybadra;Aliou Siby Badra;Aliou Siby Badra;MF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:donaldoliviersie;Donald-Olivier Sié;Donald-Olivier Sié;MF;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:abdoulayetraore;Abdoulaye Traoré;Abdoulaye Traoré (footballer, born 1967);FW;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:johnzaki;John Zaki;John Zaki;FW;titulaire
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:sekoubamba;Sékou Bamba;Sékou Bamba;FW;entre
+M03319;1995;1995-12-02;asec-mimosas;orlando-pirates;w:abdulakeemogunlade;Akeem Ogunlade;Abdul-Akeem Ogunlade;MF;entre
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:willyokpara;Williams Okpara;Willy Okpara;GK;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:edwardmotale;Edward Motale;Edward Motale;DF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:gavinlane;Gavin Lane;Gavin Lane;DF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:markfish;Mark Fish;Mark Fish;DF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:hendricktsotetsi;Phiri Tsotetsi;Hendrick Tsotetsi;DF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:innocentmncwango;Innocent Mncwango;Innocent Mncwango;MF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:johnmoeti;John Moeti;John Moeti;MF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:brandonsilent;Brandon Silent;Brandon Silent;MF;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:helmanmkhalele;Helman Mkhalele;Helman Mkhalele;FW;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:marcbatchelor;Marc Batchelor;Marc Batchelor;FW;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:jerrysikhosana;Jerry Sikhosana;Jerry Sikhosana;FW;titulaire
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:dumisangobe;Dumisa Ngobe;Dumisa Ngobe;MF;entre
+M03319;1995;1995-12-02;orlando-pirates;asec-mimosas;w:bruceramokadi;Bruce Ramokadi;Bruce Ramokadi;FW;entre
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:seydoudiarra;Seydou Diarra;Seydou Diarra (footballer);GK;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:basileakakouame;Basile Aka Kouamé;Basile Aka Kouamé;DF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:lassinadao;Lassina Dao;Lassina Dao;DF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:ghislainakassou;Ghislain Akassou;Ghislain Akassou;DF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:mamadoutraore;Mamadou Traoré;Mamadou Traoré (ivorian footballer);DF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:tchiressouaguel;Tchiressoua Guel;Tchiressoua Guel;MF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:aliousibybadra;Aliou Siby Badra;Aliou Siby Badra;MF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:sergemaguy;Serge Maguy;Serge Maguy;MF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:donaldoliviersie;Donald-Olivier Sié;Donald-Olivier Sié;MF;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:abdoulayetraore;Abdoulaye Traoré;Abdoulaye Traoré (footballer, born 1967);FW;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:johnzaki;John Zaki;John Zaki;FW;titulaire
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:sekoubamba;Sékou Bamba;Sékou Bamba;FW;entre
+M03320;1995;1995-12-16;asec-mimosas;orlando-pirates;w:noelkipre;Noel Kipre;Noel Kipre;FW;entre
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:willyokpara;Williams Okpara;Willy Okpara;GK;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:edwardmotale;Edward Motale;Edward Motale;DF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:gavinlane;Gavin Lane;Gavin Lane;DF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:markfish;Mark Fish;Mark Fish;DF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:hendricktsotetsi;Phiri Tsotetsi;Hendrick Tsotetsi;DF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:vincentsokhela;Vincent Sokhela;Vincent Sokhela;MF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:johnmoeti;John Moeti;John Moeti;MF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:brandonsilent;Brandon Silent;Brandon Silent;MF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:bruceramokadi;Bruce Ramokadi;Bruce Ramokadi;MF;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:jerrysikhosana;Jerry Sikhosana;Jerry Sikhosana;FW;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:helmanmkhalele;Helman Mkhalele;Helman Mkhalele;FW;titulaire
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:marcbatchelor;Marc Batchelor;Marc Batchelor;FW;entre
+M03320;1995;1995-12-16;orlando-pirates;asec-mimosas;w:bernardlushozi;Bernard Lushozi;Bernard Lushozi;MF;entre
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:chokrielouaer;Chokri El Ouaer;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:tarekthabet;Tarek Thabet;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:khaledbadra;Khaled Badra;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:radhijaidi;Radhi Jaidi;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:sirajeddinechihi;Sirajeddine Chihi;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:guenzari;Guenzari;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:hassengabsi;Hassen Gabsi;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:agoue;Agoué;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:zouloulou;Zouloulou;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:faycal;Fayçal;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:benhamed;Ben Hamed;;;titulaire
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:julies;Julies;;;entre
+M03579;1999;1999-11-27;esperance-tunis;raja-casablanca;n:alizitouni;Ali Zitouni;;;entre
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:chadli;Chadli;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:safri;Safri;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:elhimer;El Himer;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:mesbah;Mesbah;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:grindou;Grindou;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:abboub;Abboub;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:kharbourch;Kharbourch;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:nejjari;Nejjari;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:mbarki;MBarki;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:riahi;Riahi;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:moustaoudaa;Moustaoudaa;;;titulaire
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:lizgui;Lizgui;;;entre
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:armoumen;Armoumen;;;entre
+M03579;1999;1999-11-27;raja-casablanca;esperance-tunis;n:serraj;Serraj;;;entre
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:chokrielouaer;Chokri El Ouaer;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:sahbani;Sahbani;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:walidazaiez;Walid Azaiez;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:khaledbadra;Khaled Badra;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:radhijaidi;Radhi Jaidi;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:sirajeddinechihi;Sirajeddine Chihi;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:hassengabsi;Hassen Gabsi;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:maherkanzari;Maher Kanzari;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:benhamed;Ben Hamed;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:agoue;Agoué;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:alizitouni;Ali Zitouni;;;titulaire
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:laroussi;Laroussi;;;entre
+M03580;1999;1999-12-12;esperance-tunis;raja-casablanca;n:agahoya;Agahoya;;;entre
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:chadli;Chadli;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:rezgui;Rezgui;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:elhimer;El Himer;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:karkouri;Karkouri;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:ajoub;Ajoub;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:safri;Safri;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:riahi;Riahi;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:jrindou;Jrindou;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:khoubache;Khoubache;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:moustaoudaa;Moustaoudaa;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:nejjari;Nejjari;;;titulaire
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:siraj;Siraj;;;entre
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:armoumen;Armoumen;;;entre
+M03580;1999;1999-12-12;raja-casablanca;esperance-tunis;n:misbah;Misbah;;;entre
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:chokrielouaer;Chokri El Ouaer;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:tarekthabet;Tarek Thabet;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:faycalbenahmed;Faycal Ben Ahmed;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:radhijaidi;Radhi Jaidi;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:hakimnouira;Hakim Nouira;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:sirajeddinechihi;Sirajeddine Chihi;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:hassengabsi;Hassen Gabsi;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:maherkanzari;Maher Kanzari;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:taoufikhammami;Taoufik Hammami;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:alizitouni;Ali Zitouni;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:reinaldo;Reinaldo;;;titulaire
+M00881;2000;2000-12-02;esperance-tunis;hearts-of-oak;n:adailton;Adailton;;;entre
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:sammyadjei;Sammy Adjei;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:yawamankwahmireku;Yaw Amankwah Mireku;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:jacobnettey;Jacob Nettey;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:edwardagyemanduah;Edward Agyeman-Duah;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:stephentetteh;Stephen Tetteh;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:joeansah;Joe Ansah;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:charlesallotey;Charles Allotey;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:adjahtetteh;Adjah Tetteh;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:emmanueloseikuffour;Emmanuel Osei Kuffour;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:ishmaeladdo;Ishmael Addo;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:charlestaylor;Charles Taylor;;;titulaire
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:danielquaye;Daniel Quaye;;;entre
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:emmanueladjogu;Emmanuel Adjogu;;;entre
+M00881;2000;2000-12-02;hearts-of-oak;esperance-tunis;n:edmundcopson;Edmund Copson;;;entre
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:chokrielouaer;Chokri El Ouaer;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:tarekthabet;Tarek Thabet;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:walidazaiez;Walid Azaiez;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:radhijaidi;Radhi Jaidi;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:hakimnouira;Hakim Nouira;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:mohamedbedhiafi;Mohamed Bedhiafi;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:hassengabsi;Hassen Gabsi;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:mouradmelki;Mourad Melki;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:adailton;Adailton;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:reinaldo;Reinaldo;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:alizitouni;Ali Zitouni;;;titulaire
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:faycalbenahmed;Faycal Ben Ahmed;;;entre
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:maherkanzari;Maher Kanzari;;;entre
+M00882;2000;2000-12-17;esperance-tunis;hearts-of-oak;n:taoufikhammami;Taoufik Hammami;;;entre
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:sammyadjei;Sammy Adjei;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:danielquaye;Daniel Quaye;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:jacobnettey;Jacob Nettey;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:edwardagyemanduah;Edward Agyeman-Duah;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:stephentetteh;Stephen Tetteh;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:joeansah;Joe Ansah;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:charlesallotey;Charles Allotey;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:adjahtetteh;Adjah Tetteh;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:ishmaeladdo;Ishmael Addo;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:emmanueloseikuffour;Emmanuel Osei Kuffour;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:charlestaylor;Charles Taylor;;;titulaire
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:emmanueladjogu;Emmanuel Adjogu;;;entre
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:edmundcopson;Edmund Copson;;;entre
+M00882;2000;2000-12-17;hearts-of-oak;esperance-tunis;n:osmanuamadu;Osmanu Amadu;;;entre
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:mustaphachadli;Mustapha Chadli;Mustapha Chadli;GK;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;n:abdelouahadabdessamad;Abdelouahad Abdessamad;;CB;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:aminerbati;El-Amine Erbate;Amin Erbati;CB;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:noureddinekacemi;Noureddine Kacemi;Noureddine Kacemi;CB;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:abdellatifjrindou;Abdellatif Jrindou;Abdellatif Jrindou;RM;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:nabilmesloub;Nabil Mesloub;Nabil Mesloub;CM;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:zakariaaboub;Zakaria Aboub;Zakaria Aboub;CM;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:mohamedalidiallo;Mohamed Ali Diallo;Mohamed Ali Diallo;LM;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:hamidnater;Hamid Nater;Hamid Nater;CM;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:hichamaboucherouane;Hicham Aboucherouane;Hicham Aboucherouane;CF;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:francoisendene;François Endene;François Endene;CF;titulaire
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:samitajeddine;Sami Tajeddine;Sami Tajeddine;CM;entre
+M01016;2002;2002-11-30;raja-casablanca;zamalek;w:omarzoubit;Omar Zoubit;Omar Zoubit;FW;entre
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:abdelwahedalsayed;Abdel Wahed Al Sayed;Abdel Wahed Al Sayed;GK;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:ibrahimhassan;Ibrahim Hassan;Ibrahim Hassan;RB;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:besheereltabei;Besheer El-Tabei;Besheer El-Tabei;CB;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:waelelquabbani;Wael El-Quabbani;Wael El-Quabbani;CB;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:mehdatabdelhadi;Mehdat Abdelhadi;Mehdat Abdelhadi;CB;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:tarekelsayed;Tarek El-Sayed;Tarek El-Sayed;LB;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:walidsalahabdellatif;Walid Salah Abdel Latif;Walid Salah Abdel Latif;CF;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:tamerabdelhamid;Tamer Abdel Hamid;Tamer Abdel Hamid;CM;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:hossamabdelmoniem;Hossam Abdel Moniem;Hossam Abdel Moniem;MF;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:mohamedaboulela;Mohamed Aboul Ela;Mohamed Aboul Ela;CM;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:hossamhassan;Hossam Hassan;Hossam Hassan;CF;titulaire
+M01016;2002;2002-11-30;zamalek;raja-casablanca;w:abdelhalimali;Abdel Halim Ali;Abdel Halim Ali;FW;entre
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:mustaphachadli;Mustapha Chadli;Mustapha Chadli;GK;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;n:abdelouahadabdessamad;Abdelouahad Abdessamad;;CB;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:abdellatifjrindrou;Abdellatif Jrindrou;Abdellatif Jrindrou;CB;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:elaminerbate;El Amin Erbate;El Amin Erbate;CB;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:tajeddinesami;Tajeddine Sami;Tajeddine Sami;RM;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:zakariaaboub;Zakaria Aboub;Zakaria Aboub;CM;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;n:nabilmasloub;Nabil Masloub;;CM;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:noureddinekacemi;Noureddine Kacemi;Noureddine Kacemi;LM;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:hamidnater;Hamid Nater;Hamid Nater;CM;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:francoisendene;François Endene;François Endene;CF;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:hichamaboucherouane;Hicham Aboucherouane;Hicham Aboucherouane;CF;titulaire
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:omarzoubit;Omar Zoubit;Omar Zoubit;FW;entre
+M01017;2002;2002-12-13;raja-casablanca;zamalek;w:mohamedalidiallo;Mohamed Ali Diallo;Mohamed Ali Diallo;FW;entre
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:abdelwahedalsayed;Abdel Wahed Al Sayed;Abdel Wahed Al Sayed;GK;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:ibrahimhassan;Ibrahim Hassan;Ibrahim Hassan;RB;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:mehdatabdelhadi;Mehdat Abdelhadi;Mehdat Abdelhadi;CB;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:besheereltabei;Besheer El-Tabei;Besheer El-Tabei;CB;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:waelelquabbani;Wael El-Quabbani;Wael El-Quabbani;CB;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:tarekelsayed;Tarek El-Sayed;Tarek El-Sayed;LB;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:tamerabdelhamid;Tamer Abdel Hamid;Tamer Abdel Hamid;CM;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:mohamedaboulela;Mohamed Aboul Ela;Mohamed Aboul Ela;CM;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:hazememam;Hazem Emam;Hazem Emam;CM;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:walidsalahabdellatif;Walid Salah Abdel Latif;Walid Salah Abdel Latif;CF;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:hossamhassan;Hossam Hassan;Hossam Hassan;CF;titulaire
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:abdelhalimali;Abdel Halim Ali;Abdel Halim Ali;FW;entre
+M01017;2002;2002-12-13;zamalek;raja-casablanca;w:hossamabdelmoniem;Hossam Abdel Moniem;Hossam Abdel Moniem;MF;entre
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:vincentenyeama;Vincent Enyeama;Vincent Enyeama;GK;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:musaaliyu;Musa Aliyu;Musa Aliyu;DF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:obinnanwaneri;Obinna Nwaneri;Obinna Nwaneri;DF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:yusufmohamed;Yusuf Mohamed;Yusuf Mohamed (footballer, born 1983);DF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:ajibadeomolade;Ajibade Omolade;Ajibade Omolade;DF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:damianudeh;Damian Udeh;Damian Udeh;MF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:jeromeezoba;Jerome Ezoba;Jerome Ezoba;MF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:ndidianumnu;Ndidi Anumnu;Ndidi Anumnu;MF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:emekanwanna;Emeka Nwanna;Emeka Nwanna;MF;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:davidtyavkase;David Tyavkase;David Tyavkase;FW;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:mouritalaogunbiyi;Mouritala Ogunbiyi;Mouritala Ogunbiyi;FW;titulaire
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:deleaiyenugba;Dele Aiyenugba;Dele Aiyenugba;GK;entre
+M01178;2004;2004-12-12;enyimba;etoile-sahel;w:ekeneezenwa;Ekene Ezenwa;Ekene Ezenwa;DF;entre
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:austinejide;Austin Ejide;Austin Ejide;GK;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:oumarkalabane;Oumar Kalabane;Oumar Kalabane;DF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:saberbenfrej;Saber Ben Frej;Saber Ben Frej;DF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:mohamedmiladi;Mohamed Miladi;Mohamed Miladi;DF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:marouanebokri;Marouane Bokri;Marouane Bokri;DF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:zoubeirbaya;Zoubeir Baya;Zoubeir Baya;MF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:frahmedhammi;Ahmed Hammi;:fr:Ahmed Hammi;MF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;MF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:imedmhadhbi;Imed Mhadhbi;Imed Mhadhbi;MF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:kandiatraore;Kandia Traoré;Kandia Traoré;MF;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:kaiszouaghi;Kais Zouaghi;Kais Zouaghi;FW;titulaire
+M01178;2004;2004-12-12;etoile-sahel;enyimba;w:hakimbargui;Hakim Bargui;Hakim Bargui;MF;entre
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:emadelnahhas;Emad El Nahhas;Emad El Nahhas;DF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:ahmadelsayed;Ahmad El-Sayed;Ahmad El-Sayed;DF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:islamelshater;Islam El-Shater;Islam El-Shater;DF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:hassanmostafa;Hassan Mostafa;Hassan Mostafa;DF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:mohamedshawky;Mohamed Shawky;Mohamed Shawky;MF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:gilberto;Gilberto;Gilberto (Angolan footballer);MF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:mohamedbarakat;Mohamed Barakat;Mohamed Barakat;MF;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:emadmeteb;Emad Meteb;Emad Meteb;FW;titulaire
+M01269;2005;2005-10-29;al-ahly;etoile-sahel;w:osamahosny;Osama Hosny;Osama Hosny;FW;entre
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:austinejide;Austin Ejide;Austin Ejide;GK;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:saifghezal;Saïf Ghezal;Saïf Ghezal;DF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:frkaiszouaghi;Kais Zouaghi;:fr:Kais Zouaghi;DF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:saberbenfrej;Saber Ben Frej;Saber Ben Frej;DF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:frlotfisallami;Lotfi Sallami;:fr:Lotfi Sallami;DF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:chakerzouaghi;Chaker Zouaghi;Chaker Zouaghi;DF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:marouanebakri;Marouane Bakri;Marouane Bakri;MF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:frahmedhammi;Ahmed Hammi;:fr:Ahmed Hammi;MF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:gilsonmanuelsilvaalves;Gilson Silva;Gilson Manuel Silva Alves;MF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:mohamedjedidi;Mohamed Jedidi;Mohamed Jedidi;MF;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:emekaopara;Emeka Opara;Emeka Opara;FW;titulaire
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:yassinechikhaoui;Yassine Chikhaoui;Yassine Chikhaoui;FW;entre
+M01269;2005;2005-10-29;etoile-sahel;al-ahly;w:sabeurtrabelsi;Sabeur Trabelsi;Sabeur Trabelsi;MF;entre
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:emadelnahhas;Emad El Nahhas;Emad El Nahhas;DF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:ahmadelsayed;Ahmad El-Sayed;Ahmad El-Sayed;DF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:mohamedbarakat;Mohamed Barakat;Mohamed Barakat;DF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:hassanmostafa;Hassan Mostafa;Hassan Mostafa;DF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:mohamedshawky;Mohamed Shawky;Mohamed Shawky;MF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:gilberto;Gilberto;Gilberto (Angolan footballer);MF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:emadmeteb;Emad Meteb;Emad Meteb;MF;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:osamahosny;Osama Hosny;Osama Hosny;FW;titulaire
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:mohamedabdelwahab;Mohamed Abdelwahab;Mohamed Abdelwahab;FW;entre
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:islamelshater;Islam El-Shater;Islam El-Shater;FW;entre
+M01270;2005;2005-11-12;al-ahly;etoile-sahel;w:hossamashour;Hossam Ashour;Hossam Ashour;FW;entre
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:austinejide;Austin Ejide;Austin Ejide;GK;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:saifghezal;Saïf Ghezal;Saïf Ghezal;DF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:frkaiszouaghi;Kais Zouaghi;:fr:Kais Zouaghi;DF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:saberbenfrej;Saber Ben Frej;Saber Ben Frej;DF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:frlotfisallammi;Lotfi Sallami;:fr:Lotfi Sallammi;DF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:chakerzouaghi;Chaker Zouaghi;Chaker Zouaghi;DF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:marouanebakri;Marouane Bakri;Marouane Bakri;MF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:frahmedhammi;Ahmed Hammi;:fr:Ahmed Hammi;MF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:gilsonmanuelsilvaalves;Gilson Silva;Gilson Manuel Silva Alves;MF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:mohamedjedidi;Mohamed Jedidi;Mohamed Jedidi;MF;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:emekaopara;Emeka Opara;Emeka Opara;FW;titulaire
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:yassinechikhaoui;Yassine Chikhaoui;Yassine Chikhaoui;FW;entre
+M01270;2005;2005-11-12;etoile-sahel;al-ahly;w:sabeurtrabelsi;Sabeur Trabelsi;Sabeur Trabelsi;MF;entre
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:shadymohamed;Shady Mohamed;Shady Mohamed;DF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:mohamedsedik;Mohamed Sedik;Mohamed Sedik;DF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:ahmadshedidqinawi;Ahmed Shedid;Ahmad Shedid Qinawi;DF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:hossamashour;Hossam Ashour;Hossam Ashour;DF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:mohamedshawky;Mohamed Shawky;Mohamed Shawky;MF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:mohamedbarakat;Mohamed Barakat;Mohamed Barakat;MF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:flavio;Flávio;Flávio;MF;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:emadmeteb;Emad Meteb;Emad Meteb;FW;titulaire
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:islamelshater;Islam El-Shater;Islam El-Shater;FW;entre
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:ahmedhassan;Ahmed Hassan;Ahmed Hassan (footballer, born 1975);MF;entre
+M01375;2006;2006-10-29;al-ahly;cs-sfaxien;w:waelriad;Wael Riad;Wael Riad;MF;entre
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:ahmedjaouachi;Ahmed Jaouachi;Ahmed Jaouachi;GK;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:wissemabdi;Wissem Abdi;Wissem Abdi;DF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:issammerdassi;Issam Merdassi;Issam Merdassi;DF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:fatehgharbi;Fateh Gharbi;Fateh Gharbi;DF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:amirhajmassaoud;Amir Haj Massaoud;Amir Haj Massaoud;DF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:chedihammami;Chedi Hammami;Chedi Hammami;DF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:anisboujelbene;Anis Boujelbene;Anis Boujelbene;MF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:haythemmrabet;Haythem Mrabet;Haythem Mrabet;MF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:abdelkarimnafti;Abdelkarim Nafti;Abdelkarim Nafti;MF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:joetexasamoahfrimpong;Joetex Asamoah Frimpong;Joetex Asamoah Frimpong;MF;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:tarekziadi;Tarek Ziadi;Tarek Ziadi;FW;titulaire
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:blaisekouassi;Blaise Kouassi;Blaise Kouassi (footballer, born 1983);MF;entre
+M01375;2006;2006-10-29;cs-sfaxien;al-ahly;w:chakerbargaoui;Chaker Bargaoui;Chaker Bargaoui;FW;entre
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:shadymohamed;Shady Mohamed;Shady Mohamed;DF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:mohamedsedik;Mohamed Sedik;Mohamed Sedik;DF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:ahmadshedidqinawi;Ahmed Shedid;Ahmad Shedid Qinawi;DF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:mohamedabdallah;Mohamed Abdallah;Mohamed Abdallah;DF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:hossamashour;Hossam Ashour;Hossam Ashour;MF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:akweteymensah;Akwetey Mensah;Akwetey Mensah;MF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:hassanmostafa;Hassan Mostafa;Hassan Mostafa;MF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:flaviodasilvaamado;Flávio;Flávio da Silva Amado;FW;titulaire
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:emadmeteb;Emad Meteb;Emad Meteb;FW;entre
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:islamelshater;Islam El-Shater;Islam El-Shater;MF;entre
+M01376;2006;2006-11-11;al-ahly;cs-sfaxien;w:waelriad;Wael Riad;Wael Riad;MF;entre
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:ahmedjaouachi;Ahmed Jaouachi;Ahmed Jaouachi;GK;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:bechirmechergui;Bechir Mechergui;Bechir Mechergui;DF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:issammerdassi;Issam Merdassi;Issam Merdassi;DF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:fatehgharbi;Fateh Gharbi;Fateh Gharbi;DF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:amirhajmassaoud;Amir Haj Massaoud;Amir Haj Massaoud;DF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:chedihammami;Chedi Hammami;Chedi Hammami;DF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:anisboujelbene;Anis Boujelbene;Anis Boujelbene;MF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:haythemmrabet;Haythem Mrabet;Haythem Mrabet;MF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:abdelkarimnafti;Abdelkarim Nafti;Abdelkarim Nafti;MF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:joetexasamoahfrimpong;Joetex Asamoah Frimpong;Joetex Asamoah Frimpong;MF;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:tarekziadi;Tarek Ziadi;Tarek Ziadi;FW;titulaire
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:blaisekouassi;Blaise Kouassi;Blaise Kouassi (footballer, born 1983);MF;entre
+M01376;2006;2006-11-11;cs-sfaxien;al-ahly;w:hamzayounes;Hamza Younes;Hamza Younes;FW;entre
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:emadelnahhas;Emad El-Nahhas;Emad El-Nahhas;DF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:shadymohamed;Shady Mohamed;Shady Mohamed;DF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:islamelshater;Islam El-Shater;Islam El-Shater;DF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:hossamashour;Hossam Ashour;Hossam Ashour;DF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:anisboujelbene;Anis Boujelbene;Anis Boujelbene;MF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:ahmadelsayed;Ahmad El-Sayed;Ahmad El-Sayed;MF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:mohamedbarakat;Mohamed Barakat;Mohamed Barakat;MF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:flavioamado;Flávio;Flávio Amado;FW;titulaire
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:emadmeteb;Emad Meteb;Emad Meteb;MF;entre
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:ahmedsedik;Ahmed Sedik;Ahmed Sedik;FW;entre
+M01478;2007;2007-10-27;al-ahly;etoile-sahel;w:osamahosny;Osama Hosny;Osama Hosny;MF;entre
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:aymenmathlouthi;Aymen Mathlouthi;Aymen Mathlouthi;GK;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:saberbenfrej;Saber Ben Frej;Saber Ben Frej;DF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:radhouenefelhi;Radhouene Felhi;Radhouene Felhi;DF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:saifghezal;Saïf Ghezal;Saïf Ghezal;DF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:mehdimeriah;Mehdi Meriah;Mehdi Meriah;DF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:mohamedalinafkha;Mohamed Ali Nafkha;Mohamed Ali Nafkha;MF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:moussanarry;Moussa Narry;Moussa Narry;MF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:mouritalaogunbiyi;Mouritala Ogunbiyi;Mouritala Ogunbiyi;MF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;MF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:gilsonmanuelsilvaalves;Gilson Silva;Gilson Manuel Silva Alves;MF;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:aminechermiti;Amine Chermiti;Amine Chermiti;FW;titulaire
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:sadatbukari;Sadat Bukari;Sadat Bukari;FW;entre
+M01478;2007;2007-10-27;etoile-sahel;al-ahly;w:frhatembejaoui;Hatem Bejaoui;:fr:Hatem Bejaoui;DF;entre
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:essamelhadary;Essam El Hadary;Essam El Hadary;GK;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:emadelnahhas;Emad El-Nahhas;Emad El-Nahhas;DF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:shadymohamed;Shady Mohamed;Shady Mohamed;DF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:ahmadelsayed;Ahmad El-Sayed;Ahmad El-Sayed;MF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:islamelshater;Islam El-Shater;Islam El-Shater;DF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:gilberto;Gilberto;Gilberto (Angolan footballer);DF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:hossamashour;Hossam Ashour;Hossam Ashour;DF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:anisboujelbene;Anis Boujelbene;Anis Boujelbene;MF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:emadmeteb;Emad Meteb;Emad Meteb;MF;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:flavioamado;Flávio;Flávio Amado;FW;titulaire
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:hassanmostafa;Hassan Mostafa;Hassan Mostafa;MF;entre
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:mohamedsedik;Mohamed Sedik;Mohamed Sedik;FW;entre
+M01479;2007;2007-11-09;al-ahly;etoile-sahel;w:ahmedshedidqenawi;Ahmed Qenawi;Ahmed Shedid Qenawi;MF;entre
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:aymenmathlouthi;Aymen Mathlouthi;Aymen Mathlouthi;GK;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:saberbenfrej;Saber Ben Frej;Saber Ben Frej;DF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:radhouenefelhi;Radhouene Felhi;Radhouene Felhi;DF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:ammarjemal;Ammar Jemal;Ammar Jemal;DF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:frhatembejaoui;Hatem Bejaoui;:fr:Hatem Bejaoui;DF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:moussanarry;Moussa Narry;Moussa Narry;MF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:mohamedalinafkha;Mohamed Ali Nafkha;Mohamed Ali Nafkha;DF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:mouritalaogunbiyi;Mouritala Ogunbiyi;Mouritala Ogunbiyi;MF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:afouenegharbi;Afouène Gharbi;Afouène Gharbi;MF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:gilsonmanuelsilvaalves;Gilson Silva;Gilson Manuel Silva Alves;MF;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:aminechermiti;Amine Chermiti;Amine Chermiti;FW;titulaire
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;FW;entre
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:bassembennasser;Bassem Ben Nasser;Bassem Ben Nasser;MF;entre
+M01479;2007;2007-11-09;etoile-sahel;al-ahly;w:mahmoudkhemiri;Mahmoud Khemiri;Mahmoud Khemiri;MF;entre
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:brownaugustine;Brown Augustine;Brown Augustine;GK;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:azizansah;Aziz Ansah;Aziz Ansah;RB;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:josepheyimofe;Joseph Eyimofe;Joseph Eyimofe;CB;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:emmanuelolowo;Emmanuel Olowo;Emmanuel Olowo;CB;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:ikethankgod;Ike Thankgod;Ike Thankgod;LB;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:chineduefugh;Chinedu Efugh;Chinedu Efugh;RM;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:ikechukwuibenegbu;Ikechukwu Ibenegbu;Ikechukwu Ibenegbu;CM;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:ucheagba;Uche Agba;Uche Agba;CM;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:emekanwanna;Emeka Nwanna;Emeka Nwanna;LM;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:joshuaobaje;Joshua Obaje;Joshua Obaje;CF;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:kingosanga;King Osanga;King Osanga;CF;titulaire
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:juliusubido;Julius Ubido;Julius Ubido;MF;entre
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:orjikaluokagbue;Orji Kalu Okagbue;Orji Kalu Okagbue;DF;entre
+M01669;2009;2009-11-01;heartland;tp-mazembe;w:peternwadike;Peter Nwadike;Peter Nwadike;FW;entre
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:mutebakidiaba;Muteba Kidiaba;Muteba Kidiaba;GK;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:kiritshokasusula;Kiritsho Kasusula;Kiritsho Kasusula;RB;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:mialankulukutu;Miala Nkulukutu;Miala Nkulukutu;CB;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:stopilasunzu;Stopila Sunzu;Stopila Sunzu;CB;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;LB;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:mihayokazembe;Mihayo Kazembe;Mihayo Kazembe;RM;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:kasongongandu;Kasongo Ngandu;Kasongo Ngandu;CM;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:bedimbenza;Bedi Mbenza;Bedi Mbenza;CM;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:diokokaluyituka;Dioko Kaluyituka;Dioko Kaluyituka;LM;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:patoukabangu;Patou Kabangu;Patou Kabangu;CF;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:givensinguluma;Given Singuluma;Given Singuluma;CF;titulaire
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:guylusadisu;Guy Lusadisu;Guy Lusadisu;MF;entre
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:ericnkulukuta;Eric Nkulukuta;Eric Nkulukuta;DF;entre
+M01669;2009;2009-11-01;tp-mazembe;heartland;w:ngandukasongo;Ngandu Kasongo;Ngandu Kasongo;MF;entre
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:brownaugustine;Brown Augustine;Brown Augustine;GK;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:azizansah;Aziz Ansah;Aziz Ansah;RB;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:victorezuruike;Victor Ezuruike;Victor Ezuruike;CB;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:orjikaluokagbue;Orji Kalu Okagbue;Orji Kalu Okagbue;CB;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:ikethankgod;Ike Thankgod;Ike Thankgod;LB;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:chineduefugh;Chinedu Efugh;Chinedu Efugh;RM;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:emmanuelomodiagbe;Emmanuel Omodiagbe;Emmanuel Omodiagbe;CM;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:ikechukwuibenegbu;Ikechukwu Ibenegbu;Ikechukwu Ibenegbu;CM;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:ucheagba;Uche Agba;Uche Agba;LM;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:emekanwanna;Emeka Nwanna;Emeka Nwanna;CF;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:kingosanga;King Osanga;King Osanga;CF;titulaire
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:signschibambo;Signs Chibambo;Signs Chibambo;MF;entre
+M01670;2009;2009-11-07;heartland;tp-mazembe;w:ikechukwuezenwa;Ikechukwu Ezenwa;Ikechukwu Ezenwa;GK;entre
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:mutebakidiaba;Muteba Kidiaba;Muteba Kidiaba;GK;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:kiritshokasusula;Kiritsho Kasusula;Kiritsho Kasusula;RB;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:mialankulukutu;Miala Nkulukutu;Miala Nkulukutu;CB;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:stopilasunzu;Stopila Sunzu;Stopila Sunzu;CB;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;LB;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:mihayokazembe;Mihayo Kazembe;Mihayo Kazembe;RM;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:kasongongandu;Kasongo Ngandu;Kasongo Ngandu;CM;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:bedimbenza;Bedi Mbenza;Bedi Mbenza;CM;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:diokokaluyituka;Dioko Kaluyituka;Dioko Kaluyituka;LM;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:patoukabangu;Patou Kabangu;Patou Kabangu;CF;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:givensinguluma;Given Singuluma;Given Singuluma;CF;titulaire
+M01670;2009;2009-11-07;tp-mazembe;heartland;w:guylusadisu;Guy Lusadisu;Guy Lusadisu;MF;entre
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:wassimnaouara;Wassim Naouara;Wassim Naouara;GK;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:harrisonafful;Harrison Afful;Harrison Afful;RB;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:walidhichri;Walid Hichri;Walid Hichri;CB;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:mohamedbenmansour;Mohamed Ben Mansour;Mohamed Ben Mansour;LB;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;RM;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:saberkhalifa;Saber Khalifa;Saber Khalifa;CM;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:khaledkorbi;Khaled Korbi;Khaled Korbi;CM;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:michaeleneramo;Michael Eneramo;Michael Eneramo;LM;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:oussamadarragi;Oussama Darragi;Oussama Darragi;CF;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:youssefmsakni;Youssef Msakni;Youssef Msakni;CF;titulaire
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:ziedderbali;Zied Derbali;Zied Derbali;DF;entre
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:khaledayari;Khaled Ayari;Khaled Ayari;FW;entre
+M03679;2010;2010-10-31;esperance-tunis;tp-mazembe;w:rogertoindouba;Roger Toindouba;Roger Toindouba;MF;entre
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:mutebakidiaba;Muteba Kidiaba;Muteba Kidiaba;GK;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:kiritshokasusula;Kiritsho Kasusula;Kiritsho Kasusula;RB;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:mialankulukutu;Miala Nkulukutu;Miala Nkulukutu;CB;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:stopilasunzu;Stopila Sunzu;Stopila Sunzu;CB;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;LB;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:mihayokazembe;Mihayo Kazembe;Mihayo Kazembe;RM;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:kasongongandu;Kasongo Ngandu;Kasongo Ngandu;CM;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:bedimbenza;Bedi Mbenza;Bedi Mbenza;CM;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:diokokaluyituka;Dioko Kaluyituka;Dioko Kaluyituka;LM;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:patoukabangu;Patou Kabangu;Patou Kabangu;CF;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:givensinguluma;Given Singuluma;Given Singuluma;CF;titulaire
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:christophersemakweri;Christopher Semakweri;Christopher Semakweri;MF;entre
+M03679;2010;2010-10-31;tp-mazembe;esperance-tunis;w:deokandaamukok;Déo Kanda A Mukok;Déo Kanda A Mukok;FW;entre
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:harrisonafful;Harrison Afful;Harrison Afful;RB;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:walidhichri;Walid Hichri;Walid Hichri;CB;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:aymenbenamor;Aymen Ben Amor;Aymen Ben Amor;CB;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;LB;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:syambenyoussef;Syam Ben Youssef;Syam Ben Youssef;DM;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:saberkhalifa;Saber Khalifa;Saber Khalifa;CM;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:khaledkorbi;Khaled Korbi;Khaled Korbi;CM;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:michaeleneramo;Michael Eneramo;Michael Eneramo;LM;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:oussamadarragi;Oussama Darragi;Oussama Darragi;CF;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:rogertoindouba;Roger Toindouba;Roger Toindouba;CF;titulaire
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:ziedderbali;Zied Derbali;Zied Derbali;DF;entre
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:youssefmsakni;Youssef Msakni;Youssef Msakni;MF;entre
+M03680;2010;2010-11-13;esperance-tunis;tp-mazembe;w:khaledayari;Khaled Ayari;Khaled Ayari;FW;entre
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:mutebakidiaba;Muteba Kidiaba;Muteba Kidiaba;GK;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:kiritshokasusula;Kiritsho Kasusula;Kiritsho Kasusula;RB;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:mialankulukutu;Miala Nkulukutu;Miala Nkulukutu;CB;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:stopilasunzu;Stopila Sunzu;Stopila Sunzu;CB;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;LB;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:mihayokazembe;Mihayo Kazembe;Mihayo Kazembe;RM;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:kasongongandu;Kasongo Ngandu;Kasongo Ngandu;CM;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:bedimbenza;Bedi Mbenza;Bedi Mbenza;CM;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:diokokaluyituka;Dioko Kaluyituka;Dioko Kaluyituka;LM;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:patoukabangu;Patou Kabangu;Patou Kabangu;CF;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:givensinguluma;Given Singuluma;Given Singuluma;CF;titulaire
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:bawakamabele;Bawaka Mabele;Bawaka Mabele;DF;entre
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:deokandaamukok;Déo Kanda A Mukok;Déo Kanda A Mukok;FW;entre
+M03680;2010;2010-11-13;tp-mazembe;esperance-tunis;w:luyeyemvete;Luyeye Mvete;Luyeye Mvete;FW;entre
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:walidhichri;Walid Hichri;Walid Hichri;DF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:idrissacoulibaly;Idrissa Coulibaly;Idrissa Coulibaly;DF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;DF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:bananayaya;Banana Yaya;Banana Yaya;DF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:khaledmouelhi;Khaled Mouelhi;Khaled Mouelhi;DF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;MF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:wajdibouazzi;Wajdi Bouazzi;Wajdi Bouazzi;MF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:khaledkorbi;Khaled Korbi;Khaled Korbi;MF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:youssefmsakni;Youssef Msakni;Youssef Msakni;MF;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:yannickndjeng;Yannick N'Djeng;Yannick N'Djeng;FW;titulaire
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:oussamadarragi;Oussama Darragi;Oussama Darragi;MF;entre
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:harrisonafful;Harrison Afful;Harrison Afful;FW;entre
+M03774;2011;2011-11-06;esperance-tunis;wydad-ac;w:mohamedalislama;Mohamed Ali Slama;Mohamed Ali Slama;MF;entre
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:nadirlamyaghri;Nadir Lamyaghri;Nadir Lamyaghri;GK;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:youssefrabeh;Youssef Rabeh;Youssef Rabeh;DF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:mouradlemsen;Mourad Lemsen;Mourad Lemsen;DF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:hichamelamrani;Hicham El Amrani;Hicham El Amrani;DF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:mohamedberrabeh;Mohamed Berrabeh;Mohamed Berrabeh;DF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:ahmedajeddou;Ahmed Ajeddou;Ahmed Ajeddou;DF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:saidfettah;Said Fettah;Said Fettah;MF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:yassinelakhal;Yassine Lakhal;Yassine Lakhal;MF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:abderrahmanemssassi;Abderrahmane Mssassi;Abderrahmane Mssassi;MF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:yassinerami;Yassine Rami;Yassine Rami;MF;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:fabriceondama;Fabrice Ondama;Fabrice Ondama;FW;titulaire
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:houcinezaidoune;Houcine Zaidoune;Houcine Zaidoune;FW;entre
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:youssefkaddiouiidrissi;Youssef Kaddioui Idrissi;Youssef Kaddioui Idrissi;MF;entre
+M03774;2011;2011-11-06;wydad-ac;esperance-tunis;w:younesmankari;Younes Mankari;Younes Mankari;FW;entre
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:harrisonafful;Harrison Afful;Harrison Afful;DF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:walidhichri;Walid Hichri;Walid Hichri;DF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;DF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:bananayaya;Banana Yaya;Banana Yaya;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:wajdibouazzi;Wajdi Bouazzi;Wajdi Bouazzi;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:khaledkorbi;Khaled Korbi;Khaled Korbi;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:oussamadarragi;Oussama Darragi;Oussama Darragi;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:youssefmsakni;Youssef Msakni;Youssef Msakni;MF;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:yannickndjeng;Yannick N'Djeng;Yannick N'Djeng;FW;titulaire
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:idrissacoulibaly;Idrissa Coulibaly;Idrissa Coulibaly;MF;entre
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:khaledmouelhi;Khaled Mouelhi;Khaled Mouelhi;FW;entre
+M03775;2011;2011-11-12;esperance-tunis;wydad-ac;w:khaledayari;Khaled Ayari;Khaled Ayari;FW;entre
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:yassinebounou;Yassine Bounou;Yassine Bounou;GK;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:youssefrabeh;Youssef Rabeh;Youssef Rabeh;DF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:mouradlemsen;Mourad Lemsen;Mourad Lemsen;DF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:hichamelamrani;Hicham El Amrani;Hicham El Amrani;DF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:mohamedberrabeh;Mohamed Berrabeh;Mohamed Berrabeh;DF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:ahmedajeddou;Ahmed Ajeddou;Ahmed Ajeddou;DF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:saidfettah;Said Fettah;Said Fettah;MF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:yassinelakhal;Yassine Lakhal;Yassine Lakhal;MF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:abderrahmanemssassi;Abderrahmane Mssassi;Abderrahmane Mssassi;MF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:yassinerami;Yassine Rami;Yassine Rami;MF;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:fabriceondama;Fabrice Ondama;Fabrice Ondama;FW;titulaire
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:ayoubskouma;Ayoub Skouma;Ayoub Skouma;FW;entre
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:youssefkaddioui;Youssef Kaddioui;Youssef Kaddioui;DF;entre
+M03775;2011;2011-11-12;wydad-ac;esperance-tunis;w:pascalangan;Pascal Angan;Pascal Angan;MF;entre
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;RB;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:waelgomaa;Wael Gomaa;Wael Gomaa;CB;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:sherifabdelfadil;Sherif Abdel-Fadil;Sherif Abdel-Fadil;CB;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:mohamednagieb;Mohamed Nagieb;Mohamed Nagieb;LB;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:hossamghaly;Hossam Ghaly;Hossam Ghaly;DM;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:hossamashour;Hossam Ashour;Hossam Ashour;DM;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:abdallahelsaid;Abdallah El Said;Abdallah El Said;AM;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);AM;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;CF;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:gedo;Gedo;Gedo (footballer);CF;titulaire
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:elsayedhamdy;El Sayed Hamdy;El Sayed Hamdy;FW;entre
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:mohamedbarakat;Mohamed Barakat;Mohamed Barakat;MF;entre
+M03865;2012;2012-11-04;al-ahly;esperance-tunis;w:emadmoteab;Emad Moteab;Emad Moteab;FW;entre
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:harrisonafful;Harrison Afful;Harrison Afful;RWB;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:walidhichri;Walid Hichri;Walid Hichri;CB;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:samehderbali;Sameh Derbali;Sameh Derbali;CB;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:mohamedbenmansour;Mohamed Ben Mansour;Mohamed Ben Mansour;LWB;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:houcineragued;Houcine Ragued;Houcine Ragued;DM;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:karimaouadhi;Karim Aouadhi;Karim Aouadhi;DM;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:khaledmouelhi;Khaled Mouelhi;Khaled Mouelhi;AM;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:wajdibouazzi;Wajdi Bouazzi;Wajdi Bouazzi;AM;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:yannickndjeng;Yannick N'Djeng;Yannick N'Djeng;CF;titulaire
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:mejditraoui;Mejdi Traoui;Mejdi Traoui;MF;entre
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:khaledayari;Khaled Ayari;Khaled Ayari;FW;entre
+M03865;2012;2012-11-04;esperance-tunis;al-ahly;w:chakerzouagi;Chaker Zouagi;Chaker Zouagi;DF;entre
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;RB;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:waelgomaa;Wael Gomaa;Wael Gomaa;CB;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:ahmadshedidqinawi;Ahmad Shedid Qinawi;Ahmad Shedid Qinawi;CB;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:mohamednagieb;Mohamed Nagieb;Mohamed Nagieb;LB;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:hossamghaly;Hossam Ghaly;Hossam Ghaly;DM;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:hossamashour;Hossam Ashour;Hossam Ashour;DM;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:abdallahelsaid;Abdallah El Said;Abdallah El Said;AM;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);AM;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:elsayedhamdy;El Sayed Hamdy;El Sayed Hamdy;CF;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:gedo;Gedo;Gedo (footballer);CF;titulaire
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;FW;entre
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:dominiquedasilva;Dominique Da Silva;Dominique Da Silva;DF;entre
+M03866;2012;2012-11-17;al-ahly;esperance-tunis;w:ramyrabia;Ramy Rabia;Ramy Rabia;MF;entre
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:walidhichri;Walid Hichri;Walid Hichri;RB;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:chakerzouagi;Chaker Zouagi;Chaker Zouagi;CB;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:mohamedbenmansour;Mohamed Ben Mansour;Mohamed Ben Mansour;LB;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:houcineragued;Houcine Ragued;Houcine Ragued;DM;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:karimaouadhi;Karim Aouadhi;Karim Aouadhi;DM;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:khaledmouelhi;Khaled Mouelhi;Khaled Mouelhi;CM;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:youssefmsakni;Youssef Msakni;Youssef Msakni;RW;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:yannickndjeng;Yannick N'Djeng;Yannick N'Djeng;CF;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:wajdibouazzi;Wajdi Bouazzi;Wajdi Bouazzi;LW;titulaire
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:ihebmsakni;Iheb Msakni;Iheb Msakni;MF;entre
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:youcefbelaili;Youcef Belaïli;Youcef Belaïli;FW;entre
+M03866;2012;2012-11-17;esperance-tunis;al-ahly;w:khaledayari;Khaled Ayari;Khaled Ayari;FW;entre
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;DF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:sayedmoawad;Sayed Moawad;Sayed Moawad;DF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:sherifabdelfadil;Sherif Abdel-Fadil;Sherif Abdel-Fadil;DF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:mohamednagieb;Mohamed Nagieb;Mohamed Nagieb;DF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:hossamashour;Hossam Ashour;Hossam Ashour;MF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:abdallahelsaid;Abdallah El-Said;Abdallah El-Said;MF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);MF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:ahmedabdelzaher;Ahmed Abd El-Zaher;Ahmed Abd El-Zaher;FW;titulaire
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:dominiquedasilva;Dominique Da Silva;Dominique Da Silva;FW;entre
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;entre
+M03965;2013;2013-11-02;al-ahly;orlando-pirates;w:ahmadshedidqinawi;Ahmad Shedid Qinawi;Ahmad Shedid Qinawi;DF;entre
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:senzomeyiwa;Senzo Meyiwa;Senzo Meyiwa;GK;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:ayandagcaba;Ayanda Gcaba;Ayanda Gcaba;DF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:happyjele;Happy Jele;Happy Jele;DF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:thabomatlaba;Thabo Matlaba;Thabo Matlaba;DF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:rooimahamutsa;Rooi Mahamutsa;Rooi Mahamutsa;DF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:oupamanyisa;Oupa Manyisa;Oupa Manyisa;MF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:tlousegolela;Tlou Segolela;Tlou Segolela;MF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:daineklate;Daine Klate;Daine Klate;MF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:sifisomyeni;Sifiso Myeni;Sifiso Myeni;MF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:andilejali;Andile Jali;Andile Jali;MF;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:lennoxbacela;Lennox Bacela;Lennox Bacela;FW;titulaire
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:mphomakola;Mpho Makola;Mpho Makola;MF;entre
+M03965;2013;2013-11-02;orlando-pirates;al-ahly;w:collinsmbesuma;Collins Mbesuma;Collins Mbesuma;FW;entre
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;DF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:waelgomaa;Wael Gomaa;Wael Gomaa;DF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:sayedmoawad;Sayed Moawad;Sayed Moawad;DF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:sherifabdelfadil;Sherif Abdel-Fadil;Sherif Abdel-Fadil;DF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:mohamednagieb;Mohamed Nagieb;Mohamed Nagieb;DF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:hossamashour;Hossam Ashour;Hossam Ashour;MF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:abdallahelsaid;Abdallah El-Said;Abdallah El-Said;MF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);MF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:mohamedaboutrika;Mohamed Aboutrika;Mohamed Aboutrika;MF;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:ahmedabdelzaher;Ahmed Abd El-Zaher;Ahmed Abd El-Zaher;FW;titulaire
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:ahmadshedidqinawi;Ahmad Shedid Qinawi;Ahmad Shedid Qinawi;DF;entre
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;entre
+M03966;2013;2013-11-10;al-ahly;orlando-pirates;w:emadmoteab;Emad Moteab;Emad Moteab;FW;entre
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:senzomeyiwa;Senzo Meyiwa;Senzo Meyiwa;GK;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:rooimahamutsa;Rooi Mahamutsa;Rooi Mahamutsa;DF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:luckylekgwathi;Lucky Lekgwathi;Lucky Lekgwathi;DF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:ayandagcaba;Ayanda Gcaba;Ayanda Gcaba;DF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:thabomatlaba;Thabo Matlaba;Thabo Matlaba;DF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:oupamanyisa;Oupa Manyisa;Oupa Manyisa;MF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:tlousegolela;Tlou Segolela;Tlou Segolela;MF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:daineklate;Daine Klate;Daine Klate;MF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:sifisomyeni;Sifiso Myeni;Sifiso Myeni;MF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:lehlogonolomasalesa;Lehlogonolo Masalesa;Lehlogonolo Masalesa;MF;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:lennoxbacela;Lennox Bacela;Lennox Bacela;FW;titulaire
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:collinsmbesuma;Collins Mbesuma;Collins Mbesuma;FW;entre
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:mphomakola;Mpho Makola;Mpho Makola;MF;entre
+M03966;2013;2013-11-10;orlando-pirates;al-ahly;w:thandanintshumayelo;Thandani Ntshumayelo;Thandani Ntshumayelo;MF;entre
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:nelsonlukong;Nelson Lukong;Nelson Lukong;GK;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:bawakamabele;Bawaka Mabele;Bawaka Mabele;DF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:issoufoudayo;Issoufou Dayo;Issoufou Dayo;DF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:paolomondomouegni;Paolo Mondo Mouegni;Paolo Mondo Mouegni;DF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:patousimbiebunga;Patou Simbi Ebunga;Patou Simbi Ebunga;DF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:nelsonmunganga;Nelson Munganga;Nelson Munganga;MF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:chikitolemamabidi;Chikito Lema Mabidi;Chikito Lema Mabidi;MF;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:heritierluvumbunzinga;Héritier Luvumbu Nzinga;Héritier Luvumbu Nzinga;FW;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:guylusadisubasisila;Guy Lusadisu Basisila;Guy Lusadisu Basisila;FW;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:firminndombemubele;Firmin Ndombe Mubele;Firmin Ndombe Mubele;FW;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:yunussentamu;Yunus Sentamu;Yunus Sentamu;FW;titulaire
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:yvesmagolamapanda;Yves Magola Mapanda;Yves Magola Mapanda;MF;entre
+M04067;2014;2014-10-26;as-vita-club;es-setif;w:emmanuelngudikama;Emmanuel Ngudikama;Emmanuel Ngudikama;FW;entre
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:sofianekhedairia;Sofiane Khedairia;Sofiane Khedairia;GK;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:aminemegateli;Amine Megateli;Amine Megateli;DF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:faridmellouli;Farid Mellouli;Farid Mellouli;DF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:mohamedlagraa;Mohamed Lagraâ;Mohamed Lagraâ;DF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:abdelghanidemmou;Abdelghani Demmou;Abdelghani Demmou;DF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:benjaminzeondo;Benjamin Zé Ondo;Benjamin Zé Ondo;MF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:toufikzerara;Toufik Zerara;Toufik Zerara;MF;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:sidalilamri;Sid Ali Lamri;Sid Ali Lamri;FW;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:akramdjahnit;Akram Djahnit;Akram Djahnit;FW;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:sofianeyounes;Sofiane Younès;Sofiane Younès;FW;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:abdelmalekziaya;Abdelmalek Ziaya;Abdelmalek Ziaya;FW;titulaire
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:mohamedbillelrait;Mohamed Billel Raït;Mohamed Billel Raït;MF;entre
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:mohamedbenyettou;Mohamed Benyettou;Mohamed Benyettou;FW;entre
+M04067;2014;2014-10-26;es-setif;as-vita-club;w:elhedibelameiri;El Hedi Belameiri;El Hedi Belameiri;FW;entre
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:nelsonlukong;Nelson Lukong;Nelson Lukong;GK;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:bawakamabele;Bawaka Mabele;Bawaka Mabele;DF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:issoufoudayo;Issoufou Dayo;Issoufou Dayo;DF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:paolomondomouegni;Paolo Mondo Mouegni;Paolo Mondo Mouegni;DF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:patousimbiebunga;Patou Simbi Ebunga;Patou Simbi Ebunga;DF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:nelsonmunganga;Nelson Munganga;Nelson Munganga;MF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:chikitolemamabidi;Chikito Lema Mabidi;Chikito Lema Mabidi;MF;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:heritierluvumbunzinga;Héritier Luvumbu Nzinga;Héritier Luvumbu Nzinga;FW;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:guylusadisubasisila;Guy Lusadisu Basisila;Guy Lusadisu Basisila;FW;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:firminndombemubele;Firmin Ndombe Mubele;Firmin Ndombe Mubele;FW;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:yunussentamu;Yunus Sentamu;Yunus Sentamu;FW;titulaire
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:thierrykasereka;Thierry Kasereka;Thierry Kasereka;DF;entre
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:emmanuelngudikama;Emmanuel Ngudikama;Emmanuel Ngudikama;FW;entre
+M04068;2014;2014-11-01;as-vita-club;es-setif;w:deokanda;Déo Kanda;Déo Kanda;FW;entre
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:sofianekhedairia;Sofiane Khedairia;Sofiane Khedairia;GK;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:aminemegateli;Amine Megateli;Amine Megateli;DF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:faridmellouli;Farid Mellouli;Farid Mellouli;DF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:mohamedlagraa;Mohamed Lagraâ;Mohamed Lagraâ;DF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:abdelghanidemmou;Abdelghani Demmou;Abdelghani Demmou;DF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:benjaminzeondo;Benjamin Zé Ondo;Benjamin Zé Ondo;MF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:toufikzerara;Toufik Zerara;Toufik Zerara;MF;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:elhedibelameiri;El Hedi Belameiri;El Hedi Belameiri;FW;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:akramdjahnit;Akram Djahnit;Akram Djahnit;FW;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:sofianeyounes;Sofiane Younès;Sofiane Younès;FW;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:abdelmalekziaya;Abdelmalek Ziaya;Abdelmalek Ziaya;FW;titulaire
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:mohamedbillelrait;Mohamed Billel Raït;Mohamed Billel Raït;MF;entre
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:mohamedbenyettou;Mohamed Benyettou;Mohamed Benyettou;FW;entre
+M04068;2014;2014-11-01;es-setif;as-vita-club;w:sidalilamri;Sid Ali Lamri;Sid Ali Lamri;FW;entre
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:robertkidiaba;Robert Kidiaba;Robert Kidiaba;GK;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:yawfrimpong;Yaw Frimpong;Yaw Frimpong;DF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;DF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:richardkissiboateng;Richard Kissi Boateng;Richard Kissi Boateng;DF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:salifcoulibaly;Salif Coulibaly;Salif Coulibaly;DF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:nathansinkala;Nathan Sinkala;Nathan Sinkala;MF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:boubacardiarra;Boubacar Diarra;Boubacar Diarra (footballer, born 1994);MF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:rainfordkalaba;Rainford Kalaba;Rainford Kalaba;MF;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:mbwanasamatta;Mbwana Samatta;Mbwana Samatta;FW;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:thomasulimwengu;Thomas Ulimwengu;Thomas Ulimwengu;FW;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:adamatraore;Adama Traoré;Adama Traoré (footballer, born 5 June 1995);FW;titulaire
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:merveillebokadi;Merveille Bokadi;Merveille Bokadi;DF;entre
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:rogerassale;Roger Assalé;Roger Assalé;FW;entre
+M04169;2015;2015-10-31;tp-mazembe;usm-alger;w:danielniiadjei;Daniel Nii Adjei;Daniel Nii Adjei;MF;entre
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:laminezemmamouche;Lamine Zemmamouche;Lamine Zemmamouche;GK;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:mokhtarbenmoussa;Mokhtar Benmoussa;Mokhtar Benmoussa;DF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:brahimboudebouda;Brahim Boudebouda;Brahim Boudebouda;DF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:arslanemazari;Arslane Mazari;Arslane Mazari;DF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:houcinebenayada;Houcine Benayada;Houcine Benayada;DF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:hamzakoudri;Hamza Koudri;Hamza Koudri;MF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:nacereddinekhoualed;Nacereddine Khoualed;Nacereddine Khoualed;MF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:hocineelorfi;Hocine El Orfi;Hocine El Orfi;MF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:zinedineferhat;Zinedine Ferhat;Zinedine Ferhat;MF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:kaddourbeldjilali;Kaddour Beldjilali;Kaddour Beldjilali;MF;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:rachidnadji;Rachid Nadji;Rachid Nadji;FW;titulaire
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:mohamedseguer;Mohamed Seguer;Mohamed Seguer;FW;entre
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:faroukchafai;Farouk Chafaï;Farouk Chafaï;DF;entre
+M04169;2015;2015-10-31;usm-alger;tp-mazembe;w:amineaoudia;Amine Aoudia;Amine Aoudia;FW;entre
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:robertkidiaba;Robert Kidiaba;Robert Kidiaba;GK;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:yawfrimpong;Yaw Frimpong;Yaw Frimpong;DF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:joelkimwaki;Joël Kimwaki;Joël Kimwaki;DF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:richardkissiboateng;Richard Kissi Boateng;Richard Kissi Boateng;DF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:salifcoulibaly;Salif Coulibaly;Salif Coulibaly;DF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:solomonasante;Solomon Asante;Solomon Asante;MF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:nathansinkala;Nathan Sinkala;Nathan Sinkala;MF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:boubacardiarra;Boubacar Diarra;Boubacar Diarra (footballer, born 1994);MF;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:mbwanasamatta;Mbwana Samatta;Mbwana Samatta;FW;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:thomasulimwengu;Thomas Ulimwengu;Thomas Ulimwengu;FW;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:adamatraore;Adama Traoré;Adama Traoré (footballer, born 5 June 1995);FW;titulaire
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:rogerassale;Roger Assalé;Roger Assalé;FW;entre
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:danielniiadjei;Daniel Nii Adjei;Daniel Nii Adjei;MF;entre
+M04170;2015;2015-11-08;tp-mazembe;usm-alger;w:jonathanbolingi;Jonathan Bolingi;Jonathan Bolingi;FW;entre
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:ismailmansouri;Ismaïl Mansouri;Ismaïl Mansouri;GK;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:houcinebenayada;Houcine Benayada;Houcine Benayada;DF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:mokhtarbenmoussa;Mokhtar Benmoussa;Mokhtar Benmoussa;DF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:brahimboudebouda;Brahim Boudebouda;Brahim Boudebouda;DF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:faroukchafai;Farouk Chafaï;Farouk Chafaï;DF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:ayoubabdellaoui;Ayoub Abdellaoui;Ayoub Abdellaoui;DF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:mohamedbenkhemassa;Mohamed Benkhemassa;Mohamed Benkhemassa;MF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:hamzakoudri;Hamza Koudri;Hamza Koudri;MF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:zinedineferhat;Zinedine Ferhat;Zinedine Ferhat;MF;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:amineaoudia;Amine Aoudia;Amine Aoudia;FW;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:carolusandriamatsinoro;Carolus Andriamatsinoro;Carolus Andriamatsinoro;FW;titulaire
+M04170;2015;2015-11-08;usm-alger;tp-mazembe;w:kaddourbeldjilali;Kaddour Beldjilali;Kaddour Beldjilali;MF;entre
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;RB;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:saadsamir;Saad Samir;Saad Samir;CB;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:mohamednaguib;Mohamed Naguib;Mohamed Naguib (footballer);CB;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:ramyrabia;Ramy Rabia;Ramy Rabia;CM;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:moamenzakaria;Moamen Zakaria;Moamen Zakaria;RW;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:abdallahelsaid;Abdallah El Said;Abdallah El Said;AM;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:juniorajayi;Junior Ajayi;Junior Ajayi;LW;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:walidazaro;Walid Azaro;Walid Azaro;CF;titulaire
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);MF;entre
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:ahmedhamoudi;Ahmed Hamoudi;Ahmed Hamoudi;MF;entre
+M04356;2017;2017-10-28;al-ahly;wydad-ac;w:emadmoteab;Emad Moteab;Emad Moteab;FW;entre
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:zouhairlaaroubi;Zouhair Laaroubi;Zouhair Laaroubi;GK;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:abdelatifnoussir;Abdelatif Noussir;Abdelatif Noussir;RB;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:youssefrabeh;Youssef Rabeh;Youssef Rabeh;CB;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:mohamedouattara;Mohamed Ouattara;Mohamed Ouattara;CB;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:badrgaddarine;Badr Gaddarine;Badr Gaddarine;LB;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:sammahoney;Sam Mahoney;Sam Mahoney;DM;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:mohamedounajem;Mohamed Ounajem;Mohamed Ounajem;RM;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:walidelkarti;Walid El Karti;Walid El Karti;CM;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:salaheddinesaidi;Salaheddine Saidi;Salaheddine Saidi;CM;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:ismailhaddad;Ismail Haddad;Ismail Haddad;LM;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:achrafbencharki;Achraf Bencharki;Achraf Bencharki;CF;titulaire
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:abdeladimkhadrouf;Abdeladim Khadrouf;Abdeladim Khadrouf;MF;entre
+M04356;2017;2017-10-28;wydad-ac;al-ahly;w:guillaumenicaisedaho;Guillaume Nicaise Daho;Guillaume Nicaise Daho;FW;entre
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:sherifekramy;Sherif Ekramy;Sherif Ekramy;GK;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:ramyrabia;Ramy Rabia;Ramy Rabia;CB;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:saadsamir;Saad Samir;Saad Samir;CB;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:husseinelsayed;Hussein El Sayed;Hussein El Sayed;LB;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;CM;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:moamenzakaria;Moamen Zakaria;Moamen Zakaria;RW;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:abdallahelsaid;Abdallah El Said;Abdallah El Said;AM;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:juniorajayi;Junior Ajayi;Junior Ajayi;LW;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:walidazaro;Walid Azaro;Walid Azaro;CF;titulaire
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);MF;entre
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:ahmedhamoudi;Ahmed Hamoudi;Ahmed Hamoudi;MF;entre
+M04357;2017;2017-11-04;al-ahly;wydad-ac;w:emadmoteab;Emad Moteab;Emad Moteab;FW;entre
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:zouhairlaaroubi;Zouhair Laaroubi;Zouhair Laaroubi;GK;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:abdelatifnoussir;Abdelatif Noussir;Abdelatif Noussir;RB;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:youssefrabeh;Youssef Rabeh;Youssef Rabeh;CB;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:amineatouchi;Amine Atouchi;Amine Atouchi;CB;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:badrgaddarine;Badr Gaddarine;Badr Gaddarine;LB;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:abdeladimkhadrouf;Abdeladim Khadrouf;Abdeladim Khadrouf;RM;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:walidelkarti;Walid El Karti;Walid El Karti;CM;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:sammahoney;Sam Mahoney;Sam Mahoney;CM;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:salaheddinesaidi;Salaheddine Saidi;Salaheddine Saidi;CM;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:ismailhaddad;Ismail Haddad;Ismail Haddad;LM;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:achrafbencharki;Achraf Bencharki;Achraf Bencharki;CF;titulaire
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:mohamedouattara;Mohamed Ouattara;Mohamed Ouattara;DF;entre
+M04357;2017;2017-11-04;wydad-ac;al-ahly;w:zakariaelhachimi;Zakaria El Hachimi;Zakaria El Hachimi;DF;entre
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:ahmedfathy;Ahmed Fathy;Ahmed Fathy;RB;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:saadsamir;Saad Samir;Saad Samir;CB;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:salifcoulibaly;Salif Coulibaly;Salif Coulibaly;CB;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:aymanashraf;Ayman Ashraf;Ayman Ashraf;LB;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:ahmedhamoudi;Ahmed Hamoudi;Ahmed Hamoudi;RM;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:hossamashour;Hossam Ashour;Hossam Ashour;CM;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:islammohareb;Islam Mohareb;Islam Mohareb;LM;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);AM;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:walidazaro;Walid Azaro;Walid Azaro;CF;titulaire
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:mohamedhany;Mohamed Hany;Mohamed Hany;DF;entre
+M04454;2018;2018-11-02;al-ahly;esperance-tunis;w:midogaber;Mohamed Gaber;Mido Gaber;MF;entre
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:samehderbali;Sameh Derbali;Sameh Derbali;RB;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:chamseddinedhaouadi;Chamseddine Dhaouadi;Chamseddine Dhaouadi;CB;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:houcinerabii;Houcine Rabii;Houcine Rabii;LB;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:foussenycoulibaly;Fousseny Coulibaly;Fousseny Coulibaly;CM;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:franckkom;Franck Kom;Franck Kom;CM;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:ghailenechaalali;Ghailene Chaalali;Ghailene Chaalali;CM;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:anicebadri;Anice Badri;Anice Badri;RW;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:tahayassinekhenissi;Taha Yassine Khenissi;Taha Yassine Khenissi;CF;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:youcefbelaili;Youcef Belaïli;Youcef Belaïli;LW;titulaire
+M04454;2018;2018-11-02;esperance-tunis;al-ahly;w:bilelmejri;Bilel Mejri;Bilel Mejri;FW;entre
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:saadsamir;Saad Samir;Saad Samir;CB;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:salifcoulibaly;Salif Coulibaly;Salif Coulibaly;CB;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:aymanashraf;Ayman Ashraf;Ayman Ashraf;LB;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:hossamashour;Hossam Ashour;Hossam Ashour;CM;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);RW;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:midogaber;Mohamed Gaber;Mido Gaber;AM;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:islammohareb;Islam Mohareb;Islam Mohareb;LW;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:marwanmohsen;Marwan Mohsen;Marwan Mohsen;CF;titulaire
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:karimwalid;Karim Walid;Karim Walid;MF;entre
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:ahmedhamoudi;Ahmed Hamoudi;Ahmed Hamoudi;MF;entre
+M04455;2018;2018-11-09;al-ahly;esperance-tunis;w:salahmohsen;Salah Mohsen;Salah Mohsen;FW;entre
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:samehderbali;Sameh Derbali;Sameh Derbali;RB;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:mohamedaliyacoubi;Mohamed Ali Yacoubi;Mohamed Ali Yacoubi;CB;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:aymanbenmohamed;Ayman Ben Mohamed;Ayman Ben Mohamed;LB;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:foussenycoulibaly;Fousseny Coulibaly;Fousseny Coulibaly;CM;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:ghailenechaalali;Ghailene Chaalali;Ghailene Chaalali;CM;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:anicebadri;Anice Badri;Anice Badri;RW;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:saadbguir;Saad Bguir;Saad Bguir;AM;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:youcefbelaili;Youcef Belaïli;Youcef Belaïli;LW;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:tahayassinekhenissi;Taha Yassine Khenissi;Taha Yassine Khenissi;CF;titulaire
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:houcinerabii;Houcine Rabii;Houcine Rabii;DF;entre
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:mohamedaminemeskini;Mohamed Amine Meskini;Mohamed Amine Meskini;MF;entre
+M04455;2018;2018-11-09;esperance-tunis;al-ahly;w:bilelmejri;Bilel Mejri;Bilel Mejri;FW;entre
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:moezbencherifia;Moez Ben Cherifia;Moez Ben Cherifia;GK;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:samehderbali;Sameh Derbali;Sameh Derbali;RB;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:chamseddinedhaouadi;Chamseddine Dhaouadi;Chamseddine Dhaouadi;CB;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:aymanbenmohamed;Ayman Ben Mohamed;Ayman Ben Mohamed;LB;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:franckkom;Franck Kom;Franck Kom;CM;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:foussenycoulibaly;Fousseny Coulibaly;Fousseny Coulibaly;CM;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:anicebadri;Anice Badri;Anice Badri;RW;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:ghailenechaalali;Ghailene Chaalali;Ghailene Chaalali;AM;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:youcefbelaili;Youcef Belaïli;Youcef Belaïli;LW;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:juniorlokosa;Junior Lokosa;Junior Lokosa;CF;titulaire
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:hamdouelhouni;Hamdou Elhouni;Hamdou Elhouni;MF;entre
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:saadbguir;Saad Bguir;Saad Bguir;MF;entre
+M04550;2018-19;2019-05-24;esperance-tunis;wydad-ac;w:tahayassinekhenissi;Taha Yassine Khenissi;Taha Yassine Khenissi;FW;entre
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:ahmedredatagnaouti;Ahmed Reda Tagnaouti;Ahmed Reda Tagnaouti;GK;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:abdelatifnoussir;Abdelatif Noussir;Abdelatif Noussir;RB;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:achrafdari;Achraf Dari;Achraf Dari;CB;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:cheickcomara;Cheick Comara;Cheick Comara;CB;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:ayoubelamloud;Ayoub El Amloud;Ayoub El Amloud;LB;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:mohamedounajem;Mohamed Ounajem;Mohamed Ounajem;RM;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:salaheddinesaidi;Salaheddine Saidi;Salaheddine Saidi;CM;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:brahimnekkach;Brahim Nekkach;Brahim Nekkach;CM;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:ismailelhaddad;Ismail El Haddad;Ismail El Haddad;LM;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:walidelkarti;Walid El Karti;Walid El Karti;CF;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:michaelbabatunde;Michael Babatunde;Michael Babatunde;CF;titulaire
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:badrgaddarine;Badr Gaddarine;Badr Gaddarine;DF;entre
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:yahyajabrane;Yahya Jabrane;Yahya Jabrane;MF;entre
+M04550;2018-19;2019-05-24;wydad-ac;esperance-tunis;w:aymanelhassouni;Ayman El Hassouni;Ayman El Hassouni;FW;entre
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:ramijridi;Rami Jridi;Rami Jridi;GK;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:samehderbali;Sameh Derbali;Sameh Derbali;RB;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:mohamedaliyacoubi;Mohamed Ali Yacoubi;Mohamed Ali Yacoubi;CB;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:khalilchemmam;Khalil Chemmam;Khalil Chemmam;CB;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:aymanbenmohamed;Ayman Ben Mohamed;Ayman Ben Mohamed;LB;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:foussenycoulibaly;Fousseny Coulibaly;Fousseny Coulibaly;CM;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:franckkom;Franck Kom;Franck Kom;CM;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:anicebadri;Anice Badri;Anice Badri;RW;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:saadbguir;Saad Bguir;Saad Bguir;AM;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:youcefbelaili;Youcef Belaïli;Youcef Belaïli;LW;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:tahayassinekhenissi;Taha Yassine Khenissi;Taha Yassine Khenissi;CF;titulaire
+M04551;2018-19;2019-05-31;esperance-tunis;wydad-ac;w:hamdouelhouni;Hamdou Elhouni;Hamdou Elhouni;MF;entre
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:ahmedredatagnaouti;Ahmed Reda Tagnaouti;Ahmed Reda Tagnaouti;GK;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:abdelatifnoussir;Abdelatif Noussir;Abdelatif Noussir;RB;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:mohamednahiri;Mohamed Nahiri;Mohamed Nahiri;CB;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:cheickcomara;Cheick Comara;Cheick Comara;CB;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:ayoubelamloud;Ayoub El Amloud;Ayoub El Amloud;LB;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:salaheddinesaidi;Salaheddine Saidi;Salaheddine Saidi;DM;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:ismailelhaddad;Ismail El Haddad;Ismail El Haddad;RM;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:walidelkarti;Walid El Karti;Walid El Karti;CM;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:yahyajabrane;Yahya Jabrane;Yahya Jabrane;CM;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:badieaouk;Badie Aouk;Badie Aouk;LM;titulaire
+M04551;2018-19;2019-05-31;wydad-ac;esperance-tunis;w:aymanelhassouni;Ayman El Hassouni;Ayman El Hassouni;CF;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;CB;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:aymanashraf;Ayman Ashraf;Ayman Ashraf;CB;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:hamdyfathy;Hamdy Fathy;Hamdy Fathy;CM;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;RW;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:mohamedmagdy;"Mohamed ""Afsha"" Magdy";Mohamed Magdy;AM;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:juniorajayi;Junior Ajayi;Junior Ajayi;LW;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:marwanmohsen;Marwan Mohsen;Marwan Mohsen;CF;titulaire
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;entre
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:kahraba;Mahmoud Kahraba;Kahraba (footballer);FW;entre
+M04654;2019-20;2020-11-27;al-ahly;zamalek;w:geraldo;Geraldo;Geraldo (footballer, born 1991);FW;entre
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:mohamedabougabal;Mohamed Abou Gabal;Mohamed Abou Gabal;GK;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:ahmedeid;Ahmed Eid;Ahmed Eid (footballer, born 2001);RB;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:mohamedabdelghani;Mohamed Abdel Ghani;Mohamed Abdel Ghani;CB;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:mahmoudalaa;Mahmoud Alaa;Mahmoud Alaa;CB;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:islamgaber;Islam Gaber;Islam Gaber;LB;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:tarekhamed;Tarek Hamed;Tarek Hamed;CM;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:ferjanisassi;Ferjani Sassi;Ferjani Sassi;CM;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:ahmedsayed;"Ahmed ""Zizo"" Sayed";Ahmed Sayed;RW;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:shikabala;Mahmoud Shikabala;Shikabala;AM;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:achrafbencharki;Achraf Bencharki;Achraf Bencharki;LW;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:mostafamohamed;Mostafa Mohamed;Mostafa Mohamed (footballer);CF;titulaire
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:kabongokasongo;Kabongo Kasongo;Kabongo Kasongo;FW;entre
+M04654;2019-20;2020-11-27;zamalek;al-ahly;w:omarelsaid;Omar El Said;Omar El Said;FW;entre
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:akramtawfik;Akram Tawfik;Akram Tawfik;RB;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:badrbenoun;Badr Benoun;Badr Benoun;CB;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:aymanashraf;Ayman Ashraf;Ayman Ashraf;CB;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:amrelsolia;Amr El Solia;Amr El Solia;CM;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:hamdyfathy;Hamdy Fathy;Hamdy Fathy;CM;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;RW;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:mohamedmagdy;Mohamed Magdy;Mohamed Magdy;AM;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:tahermohamed;Taher Mohamed;Taher Mohamed;LW;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:mohamedsherif;Mohamed Sherif;Mohamed Sherif (footballer, born 1996);CF;titulaire
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;DF;entre
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:alioudieng;Aliou Dieng;Aliou Dieng;MF;entre
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:kahraba;Mahmoud Kahraba;Kahraba (footballer);FW;entre
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:salahmohsen;Salah Mohsen;Salah Mohsen;FW;entre
+M04737;2020-21;2021-07-17;al-ahly;kaizer-chiefs;w:juniorajayi;Junior Ajayi;Junior Ajayi;FW;entre
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:danielakpeyi;Daniel Akpeyi;Daniel Akpeyi;GK;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:ramahlwemphahlele;Ramahlwe Mphahlele;Ramahlwe Mphahlele;RB;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:ericmathoho;Eric Mathoho;Eric Mathoho;CB;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:danielcardoso;Daniel Cardoso;Daniel Cardoso;CB;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:reevefrosler;Reeve Frosler;Reeve Frosler;LB;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:njabuloblom;Njabulo Blom;Njabulo Blom;RM;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:willardkatsande;Willard Katsande;Willard Katsande;CM;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:bernardparker;Bernard Parker;Bernard Parker;LM;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:nkosingiphilengcobo;Nkosingiphile Ngcobo;Nkosingiphile Ngcobo;RF;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:samirnurkovic;Samir Nurković;Samir Nurković;CF;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:happymashiane;Happy Mashiane;Happy Mashiane;LF;titulaire
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:teddyakumu;Teddy Akumu;Teddy Akumu;MF;entre
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:philanizulu;Philani Zulu;Philani Zulu;MF;entre
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:lazarouskambole;Lazarous Kambole;Lazarous Kambole;FW;entre
+M04737;2020-21;2021-07-17;kaizer-chiefs;al-ahly;w:khamabilliat;Khama Billiat;Khama Billiat;FW;entre
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;CB;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:aymanashraf;Ayman Ashraf;Ayman Ashraf;CB;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:tahermohamed;Taher Mohamed;Taher Mohamed;RM;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:alioudieng;Aliou Dieng;Aliou Dieng;CM;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:hamdyfathy;Hamdy Fathy;Hamdy Fathy;CM;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;LM;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:percytau;Percy Tau;Percy Tau;CF;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:ahmedabdelkader;Ahmed Abdel Kader;Ahmed Abdel Kader;CF;titulaire
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:mohamedsherif;Mohamed Sherif;Mohamed Sherif;FW;entre
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:walidsoliman;Walid Soliman;Walid Soliman (footballer);MF;entre
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:amrelsolia;Amr El Solia;Amr El Solia;MF;entre
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:salahmohsen;Salah Mohsen;Salah Mohsen;FW;entre
+M04825;2021-22;2022-05-30;al-ahly;wydad-ac;w:mohamedmagdy;"Mohamed ""Afsha"" Magdy";Mohamed Magdy;MF;entre
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:ahmedredatagnaouti;Ahmed Reda Tagnaouti;Ahmed Reda Tagnaouti;GK;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:ayoubelamloud;Ayoub El Amloud;Ayoub El Amloud;RB;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:achrafdari;Achraf Dari;Achraf Dari;CB;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:aminefarhane;Amine Farhane;Amine Farhane;CB;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:yahiaattiyatallah;Yahia Attiyat Allah;Yahia Attiyat Allah;LB;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:jalaldaoudi;Jalal Daoudi;Jalal Daoudi;DM;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:yahyajabrane;Yahya Jabrane;Yahya Jabrane;DM;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:redajaadi;Reda Jaadi;Reda Jaadi;CM;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:aymanelhassouni;Ayman El Hassouni;Ayman El Hassouni;RF;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:guymbenza;Guy Mbenza;Guy Mbenza;CF;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:zouhairelmoutaraji;Zouhair El Moutaraji;Zouhair El Moutaraji;LF;titulaire
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:anasserrhat;Anas Serrhat;Anas Serrhat;MF;entre
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:abdellahhaimoud;Abdellah Haimoud;Abdellah Haimoud;MF;entre
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:hamzaasrir;Hamza Asrir;Hamza Asrir;FW;entre
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:badieaouk;Badie Aouk;Badie Aouk;FW;entre
+M04825;2021-22;2022-05-30;wydad-ac;al-ahly;w:juvheltsoumou;Juvhel Tsoumou;Juvhel Tsoumou;FW;entre
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:mostafashobeir;Mostafa Shobeir;Mostafa Shobeir;GK;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:mohamedabdelmonem;Mohamed Abdelmonem;Mohamed Abdelmonem;CB;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;CB;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:hamdyfathy;Hamdy Fathy;Hamdy Fathy;CM;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:marwanattia;Marwan Attia;Marwan Attia;CM;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:alioudieng;Aliou Dieng;Aliou Dieng;CM;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;LW;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:kahraba;Mahmoud Kahraba;Kahraba (footballer);ST;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:percytau;Percy Tau;Percy Tau;RW;titulaire
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:ahmedabdelkader;Ahmed Abdel Kader;Ahmed Abdel Kader;MF;entre
+M04922;2022-23;2023-06-04;al-ahly;wydad-ac;w:mohamedsherif;Mohamed Sherif;Mohamed Sherif;FW;entre
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:youssefelmotie;Youssef El Motie;Youssef El Motie;GK;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:yahiaattiyatallah;Yahia Attiyat Allah;Yahia Attiyat Allah;LB;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:arsenezola;Arsène Zola;Arsène Zola;CB;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:aminefarhane;Amine Farhane;Amine Farhane;CB;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:ayoubelamloud;Ayoub El Amloud;Ayoub El Amloud;RB;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:jalaldaoudi;Jalal Daoudi;Jalal Daoudi;CM;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:yahyajabrane;Yahya Jabrane;Yahya Jabrane;CM;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:redajaadi;Reda Jaadi;Reda Jaadi;CM;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:zouhairelmoutaraji;Zouhair El Moutaraji;Zouhair El Moutaraji;LW;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:boulysambou;Bouly Sambou;Bouly Sambou;ST;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:aymanelhassouni;Ayman El Hassouni;Ayman El Hassouni;RW;titulaire
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:mohamedounajem;Mohamed Ounajem;Mohamed Ounajem;FW;entre
+M04922;2022-23;2023-06-04;wydad-ac;al-ahly;w:saifeddinebouhra;Saifeddine Bouhra;Saifeddine Bouhra;FW;entre
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:mohamedelshenawy;Mohamed El Shenawy;Mohamed El Shenawy;GK;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:alimaaloul;Ali Maâloul;Ali Maâloul;LB;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:mohamedabdelmonem;Mohamed Abdelmonem;Mohamed Abdelmonem;CB;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;CB;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:mohamedhany;Mohamed Hany;Mohamed Hany;RB;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:hamdyfathy;Hamdy Fathy;Hamdy Fathy;CM;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:marwanattia;Marwan Attia;Marwan Attia;CM;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:alioudieng;Aliou Dieng;Aliou Dieng;CM;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;LW;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:kahraba;Mahmoud Kahraba;Kahraba (footballer);ST;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:percytau;Percy Tau;Percy Tau;RW;titulaire
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;entre
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:ahmedabdelkader;Ahmed Abdel Kader;Ahmed Abdel Kader;MF;entre
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:amrelsolia;Amr El Solia;Amr El Solia;MF;entre
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:mohamedmagdy;Mohamed Magdy Afsha;Mohamed Magdy;MF;entre
+M04923;2022-23;2023-06-11;al-ahly;wydad-ac;w:mohamedsherif;Mohamed Sherif;Mohamed Sherif;FW;entre
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:youssefelmotie;Youssef El Motie;Youssef El Motie;GK;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:yahiaattiyatallah;Yahia Attiyat Allah;Yahia Attiyat Allah;LB;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:arsenezola;Arsène Zola;Arsène Zola;CB;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:aminefarhane;Amine Farhane;Amine Farhane;CB;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:ayoubelamloud;Ayoub El Amloud;Ayoub El Amloud;RB;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:jalaldaoudi;Jalal Daoudi;Jalal Daoudi;CM;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:yahyajabrane;Yahya Jabrane;Yahya Jabrane;CM;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:saifeddinebouhra;Saifeddine Bouhra;Saifeddine Bouhra;LW;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:aymanelhassouni;Ayman El Hassouni;Ayman El Hassouni;AM;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:mohamedounajem;Mohamed Ounajem;Mohamed Ounajem;RW;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:boulysambou;Bouly Sambou;Bouly Sambou;CF;titulaire
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:redajaadi;Reda Jaadi;Reda Jaadi;MF;entre
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:zouhairelmoutaraji;Zouhair El Moutaraji;Zouhair El Moutaraji;FW;entre
+M04923;2022-23;2023-06-11;wydad-ac;al-ahly;w:hamidahadad;Hamid Ahadad;Hamid Ahadad;FW;entre
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:mostafashobeir;Mostafa Shobeir;Mostafa Shobeir;GK;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:alimaaloul;Ali Maâloul;Ali Maâloul;DF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:mohamedabdelmonem;Mohamed Abdelmonem;Mohamed Abdelmonem;DF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:mohamedhany;Mohamed Hany;Mohamed Hany;DF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:akramtawfik;Akram Tawfik;Akram Tawfik;MF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:marwanattia;Marwan Attia;Marwan Attia;MF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:emamashour;Emam Ashour;Emam Ashour;MF;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:percytau;Percy Tau;Percy Tau;FW;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;FW;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:wessamabouali;Wessam Abou Ali;Wessam Abou Ali;FW;titulaire
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:karimfouad;Karim Fouad;Karim Fouad;DF;entre
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:mohamedmagdy;Mohamed Magdy Afsha;Mohamed Magdy;MF;entre
+M05056;2023-24;2024-05-18;al-ahly;esperance-tunis;w:redaslim;Reda Slim;Reda Slim;FW;entre
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:amenallahmemmiche;Amenallah Memmiche;Amenallah Memmiche;GK;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:mohamedbenali;Mohamed Ben Ali;Mohamed Ben Ali;DF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:yassinemeriah;Yassine Meriah;Yassine Meriah;DF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:mohamedaminetougai;Mohamed Amine Tougai;Mohamed Amine Tougai;DF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:mohamedaminebenhamida;Mohamed Amine Ben Hamida;Mohamed Amine Ben Hamida;DF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:houssemtka;Houssem Tka;Houssem Tka;MF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:ghailenechaalali;Ghailene Chaalali;Ghailene Chaalali;MF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:rogeraholou;Roger Aholou;Roger Aholou;MF;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:yansasse;Yan Sasse;Yan Sasse;FW;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:houssamghacha;Houssam Ghacha;Houssam Ghacha;FW;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:rodrigorodrigues;Rodrigo Rodrigues;Rodrigo Rodrigues (footballer);FW;titulaire
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:raedbouchniba;Raed Bouchniba;Raed Bouchniba;DF;entre
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:zakariaelayeb;Zakaria El Ayeb;Zakaria El Ayeb;MF;entre
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:onucheogbelu;Onuche Ogbelu;Onuche Ogbelu;MF;entre
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:oussamabouguerra;Oussama Bouguerra;Oussama Bouguerra;FW;entre
+M05056;2023-24;2024-05-18;esperance-tunis;al-ahly;w:mohamedalibenhammouda;Mohamed Ali Ben Hammouda;Mohamed Ali Ben Hammouda;FW;entre
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:mostafashobeir;Mostafa Shobeir;Mostafa Shobeir;GK;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:ramyrabia;Ramy Rabia;Ramy Rabia;DF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:mohamedabdelmonem;Mohamed Abdelmonem;Mohamed Abdelmonem;DF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:karimfouad;Karim Fouad;Karim Fouad;DF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:mohamedhany;Mohamed Hany;Mohamed Hany;DF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:akramtawfik;Akram Tawfik;Akram Tawfik;MF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:marwanattia;Marwan Attia;Marwan Attia;MF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:emamashour;Emam Ashour;Emam Ashour;MF;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:percytau;Percy Tau;Percy Tau;FW;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:husseinelshahat;Hussein El Shahat;Hussein El Shahat;FW;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:wessamabouali;Wessam Abou Ali;Wessam Abou Ali;FW;titulaire
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:yasseribrahim;Yasser Ibrahim;Yasser Ibrahim;DF;entre
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:alioudieng;Aliou Dieng;Aliou Dieng;MF;entre
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:mohamedmagdy;Mohamed Magdy Afsha;Mohamed Magdy;MF;entre
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:mahmoudkahraba;Mahmoud Kahraba;Mahmoud Kahraba;FW;entre
+M05057;2023-24;2024-05-25;al-ahly;esperance-tunis;w:tahermohamed;Taher Mohamed;Taher Mohamed;FW;entre
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:amenallahmemmiche;Amenallah Memmiche;Amenallah Memmiche;GK;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:mohamedbenali;Mohamed Ben Ali;Mohamed Ben Ali;DF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:yassinemeriah;Yassine Meriah;Yassine Meriah;DF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:mohamedaminetougai;Mohamed Amine Tougai;Mohamed Amine Tougai;DF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:mohamedaminebenhamida;Mohamed Amine Ben Hamida;Mohamed Amine Ben Hamida;DF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:houssemtka;Houssem Tka;Houssem Tka;MF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:ghailenechaalali;Ghailene Chaalali;Ghailene Chaalali;MF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:rogeraholou;Roger Aholou;Roger Aholou;MF;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:yansasse;Yan Sasse;Yan Sasse;FW;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:houssamghacha;Houssam Ghacha;Houssam Ghacha;FW;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:rodrigorodrigues;Rodrigo Rodrigues;Rodrigo Rodrigues (footballer);FW;titulaire
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:raedbouchniba;Raed Bouchniba;Raed Bouchniba;DF;entre
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:onucheogbelu;Onuche Ogbelu;Onuche Ogbelu;MF;entre
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:oussamabouguerra;Oussama Bouguerra;Oussama Bouguerra;FW;entre
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:mohamedalibenhammouda;Mohamed Ali Ben Hammouda;Mohamed Ali Ben Hammouda;FW;entre
+M05057;2023-24;2024-05-25;esperance-tunis;al-ahly;w:andrebukia;André Bukia;André Bukia;FW;entre
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:ronwenwilliams;Ronwen Williams;Ronwen Williams;GK;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:mosalebusa;Mosa Lebusa;Mosa Lebusa;DF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:grantkekana;Grant Kekana;Grant Kekana;DF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:khulisomudau;Khuliso Mudau;Khuliso Mudau;DF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:aubreymodiba;Aubrey Modiba;Aubrey Modiba;DF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:tebohomokoena;Teboho Mokoena;Teboho Mokoena (soccer, born 1997);MF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:marceloallende;Marcelo Allende;Marcelo Allende;MF;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:lucasribeirocosta;Lucas Ribeiro;Lucas Ribeiro Costa;FW;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:tashreeqmatthews;Tashreeq Matthews;Tashreeq Matthews;FW;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:arthursales;Arthur Sales;Arthur Sales (footballer, born 2002);FW;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:iqraamrayners;Iqraam Rayners;Iqraam Rayners;FW;titulaire
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:thapelomorena;Thapelo Morena;Thapelo Morena;DF;entre
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:neomaema;Neo Maema;Neo Maema;MF;entre
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:jaydenadams;Jayden Adams;Jayden Adams;MF;entre
+M05203;2024-25;2025-05-24;mamelodi-sundowns;pyramids;w:petershalulile;Peter Shalulile;Peter Shalulile;FW;entre
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:ahmedelshenawy;Ahmed El Shenawy;Ahmed El Shenawy;GK;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:mahmoudmarei;Mahmoud Marei;Mahmoud Marei (footballer);DF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:ahmedsamy;Ahmed Samy;Ahmed Samy;DF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:mohamedchibi;Mohamed Chibi;Mohamed Chibi;DF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:mohamedhamdy;Mohamed Hamdy;Mohamed Hamdy (footballer, born 1995);DF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:blatitoure;Blati Touré;Blati Touré;MF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:mohanadlasheen;Mohanad Lasheen;Mohanad Lasheen;MF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:walidelkarti;Walid El Karti;Walid El Karti;MF;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:ibrahimadel;Ibrahim Adel;Ibrahim Adel;FW;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:ahmedatef;Ahmed Atef;Ahmed Atef (footballer, born 2002);FW;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:fistonmayele;Fiston Mayele;Fiston Mayele;FW;titulaire
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:karimhafez;Karim Hafez;Karim Hafez;DF;entre
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:ramadansobhi;Ramadan Sobhi;Ramadan Sobhi;FW;entre
+M05203;2024-25;2025-05-24;pyramids;mamelodi-sundowns;w:marwanhamdy;Marwan Hamdy;Marwan Hamdy;FW;entre
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:ronwenwilliams;Ronwen Williams;Ronwen Williams;GK;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:mosalebusa;Mosa Lebusa;Mosa Lebusa;DF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:grantkekana;Grant Kekana;Grant Kekana;DF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:khulisomudau;Khuliso Mudau;Khuliso Mudau;DF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:aubreymodiba;Aubrey Modiba;Aubrey Modiba;DF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:tebohomokoena;Teboho Mokoena;Teboho Mokoena (soccer, born 1997);MF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:jaydenadams;Jayden Adams;Jayden Adams;MF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:marceloallende;Marcelo Allende;Marcelo Allende;MF;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:lucasribeirocosta;Lucas Ribeiro;Lucas Ribeiro Costa;FW;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:tashreeqmatthews;Tashreeq Matthews;Tashreeq Matthews;FW;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:iqraamrayners;Iqraam Rayners;Iqraam Rayners;FW;titulaire
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:thapelomorena;Thapelo Morena;Thapelo Morena;DF;entre
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:divinelunga;Divine Lunga;Divine Lunga;DF;entre
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:arthursales;Arthur Sales;Arthur Sales (footballer, born 2002);FW;entre
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:lebomothiba;Lebo Mothiba;Lebo Mothiba;FW;entre
+M05204;2024-25;2025-06-01;mamelodi-sundowns;pyramids;w:petershalulile;Peter Shalulile;Peter Shalulile;FW;entre
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ahmedelshenawy;Ahmed El Shenawy;Ahmed El Shenawy;GK;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:mahmoudmarei;Mahmoud Marei;Mahmoud Marei (footballer);DF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ahmedsamy;Ahmed Samy;Ahmed Samy;DF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:mohamedchibi;Mohamed Chibi;Mohamed Chibi;DF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:mohamedhamdy;Mohamed Hamdy;Mohamed Hamdy (footballer, born 1995);DF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:blatitoure;Blati Touré;Blati Touré;MF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:mohanadlasheen;Mohanad Lasheen;Mohanad Lasheen;MF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:walidelkarti;Walid El Karti;Walid El Karti;MF;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ramadansobhi;Ramadan Sobhi;Ramadan Sobhi;FW;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ahmedatef;Ahmed Atef Otta;Ahmed Atef (footballer, born 2002);FW;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:fistonmayele;Fiston Mayele;Fiston Mayele;FW;titulaire
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:aligabr;Ali Gabr;Ali Gabr;DF;entre
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ahmedtawfik;Ahmed Tawfik;Ahmed Tawfik;DF;entre
+M05204;2024-25;2025-06-01;pyramids;mamelodi-sundowns;w:ibrahimadel;Ibrahim Adel;Ibrahim Adel;FW;entre
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:ahmedredatagnaouti;Ahmed Reda Tagnaouti;Ahmed Reda Tagnaouti;GK;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:tocarneiro;Tó Carneiro;Tó Carneiro;DF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:anasbach;Anas Bach;Anas Bach;DF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:yunisabdelhamid;Yunis Abdelhamid;Yunis Abdelhamid;DF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:marouanelouadni;Marouane Louadni;Marouane Louadni;DF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:khalidaitouarkhane;Khalid Ait Ouarkhane;Khalid Ait Ouarkhane;MF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:mohamedrabiehrimat;Mohamed Rabie Hrimat;Mohamed Rabie Hrimat;MF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:abdelfattahhadraf;Abdelfattah Hadraf;Abdelfattah Hadraf;MF;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:ahmedhammoudan;Ahmed Hammoudan;Ahmed Hammoudan;FW;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:redaslim;Reda Slim;Reda Slim;FW;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:youssefelfahli;Youssef El Fahli;Youssef El Fahli;FW;titulaire
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:nolanmbemba;Nolan Mbemba;Nolan Mbemba;MF;entre
+M05357;2025-26;2026-05-17;as-far;mamelodi-sundowns;w:mouhcinebouriga;Mouhcine Bouriga;Mouhcine Bouriga;FW;entre
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:ronwenwilliams;Ronwen Williams;Ronwen Williams;GK;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:keanucupido;Keanu Cupido;Keanu Cupido;DF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:khulumanindamane;Khulumani Ndamane;Khulumani Ndamane;DF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:khulisomudau;Khuliso Mudau;Khuliso Mudau;DF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:aubreymodiba;Aubrey Modiba;Aubrey Modiba;DF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:tebohomokoena;Teboho Mokoena;Teboho Mokoena (soccer, born 1997);MF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:jaydenadams;Jayden Adams;Jayden Adams;MF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:nunosantos;Nuno Santos;Nuno Santos (footballer, born 1999);MF;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:kutlwanoletlhaku;Kutlwano Letlhaku;Kutlwano Letlhaku;FW;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:tashreeqmatthews;Tashreeq Matthews;Tashreeq Matthews;FW;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:brayanleon;Brayan León;Brayan León;FW;titulaire
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:divinelunga;Divine Lunga;Divine Lunga;DF;entre
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:marceloallende;Marcelo Allende;Marcelo Allende;MF;entre
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:arthursales;Arthur Sales;Arthur Sales (footballer, born 2002);FW;entre
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:monnapulesaleng;Monnapule Saleng;Monnapule Saleng;FW;entre
+M05357;2025-26;2026-05-17;mamelodi-sundowns;as-far;w:lebomothiba;Lebo Mothiba;Lebo Mothiba;FW;entre
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:ahmedredatagnaouti;Ahmed Reda Tagnaouti;Ahmed Reda Tagnaouti;GK;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:tocarneiro;Tó Carneiro;Tó Carneiro;DF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:anasbach;Anas Bach;Anas Bach;DF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:falloumendy;Fallou Mendy;Fallou Mendy;DF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:marouanelouadni;Marouane Louadni;Marouane Louadni;DF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:khalidaitouarkhane;Khalid Ait Ouarkhane;Khalid Ait Ouarkhane;MF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:mohamedrabiehrimat;Mohamed Rabie Hrimat;Mohamed Rabie Hrimat;MF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:abdelfattahhadraf;Abdelfattah Hadraf;Abdelfattah Hadraf;MF;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:ahmedhammoudan;Ahmed Hammoudan;Ahmed Hammoudan;FW;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:redaslim;Reda Slim;Reda Slim;FW;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:youssefelfahli;Youssef El Fahli;Youssef El Fahli;FW;titulaire
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:jamalechchamakh;Jamal Ech-Chamakh;Jamal Ech-Chamakh;DF;entre
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:jalaleddineelkhfiyef;Jalal-Eddine El Khfiyef;Jalal-Eddine El Khfiyef;MF;entre
+M05358;2025-26;2026-05-24;as-far;mamelodi-sundowns;w:mouhcinebouriga;Mouhcine Bouriga;Mouhcine Bouriga;FW;entre
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:ronwenwilliams;Ronwen Williams;Ronwen Williams;GK;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:keanucupido;Keanu Cupido;Keanu Cupido;DF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:khulumanindamane;Khulumani Ndamane;Khulumani Ndamane;DF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:khulisomudau;Khuliso Mudau;Khuliso Mudau;DF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:divinelunga;Divine Lunga;Divine Lunga;DF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:tebohomokoena;Teboho Mokoena;Teboho Mokoena (soccer, born 1997);MF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:jaydenadams;Jayden Adams;Jayden Adams;MF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:nunosantos;Nuno Santos;Nuno Santos (footballer, born 1999);MF;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:kutlwanoletlhaku;Kutlwano Letlhaku;Kutlwano Letlhaku;FW;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:tashreeqmatthews;Tashreeq Matthews;Tashreeq Matthews;FW;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:brayanleon;Brayan León;Brayan León;FW;titulaire
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:keganjohannes;Kegan Johannes;Kegan Johannes;DF;entre
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:marceloallende;Marcelo Allende;Marcelo Allende;MF;entre
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:thembazwane;Themba Zwane;Themba Zwane;MF;entre
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:arthursales;Arthur Sales;Arthur Sales (footballer, born 2002);FW;entre
+M05358;2025-26;2026-05-24;mamelodi-sundowns;as-far;w:lebomothiba;Lebo Mothiba;Lebo Mothiba;FW;entre
