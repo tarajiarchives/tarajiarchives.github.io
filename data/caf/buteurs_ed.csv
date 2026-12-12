@@ -1,0 +1,89 @@
+edition;joueur;wiki;nationalite;club_id;club_wiki;buts
+1964-65;Salif Keïta;Salif Keïta (Malian footballer);Mali;stade-malien;Stade Malien;3
+1966;Salif Keïta;Salif Keïta (Malian footballer);Mali;stade-malien;Stade Malien;14
+1967;Badawi Abdel Fattah;Badawi Abdel Fattah;Égypte;olympic;Al Olympi;2
+1967;Ahmed El-Qazzaz;;Égypte;olympic;Al Olympi;2
+1967;Osei Kofi;Osei Kofi;Ghana;asante-kotoko;Asante Kotoko;2
+1967;Pierre Kalala;Pierre Kalala Mukendi;RD Congo;tp-mazembe;TP Englebert;2
+1967;Leonard Saidi;;RD Congo;tp-mazembe;TP Englebert;2
+1967;Kamunda Tshinabu;Kamunda Tshinabu;RD Congo;tp-mazembe;TP Englebert;2
+1968;Pierre Kalala;Pierre Kalala Mukendi;RD Congo;tp-mazembe;TP Englebert;7
+1969;Ali Abo Greisha;Ali Abo Greisha;Égypte;ismaily;Ismaily;7
+1970;Pierre Kalala;Pierre Kalala Mukendi;RD Congo;tp-mazembe;TP Englebert;4
+1971;Cecil Jones Attuquayefio;Cecil Jones Attuquayefio;Ghana;great-olympics;Accra Great Olympics;6
+1972;Godfrey Chitalu;Godfrey Chitalu;Zambie;kabwe-warriors;Kabwe Warriors;13
+1973;Chérif Souleymane;Chérif Souleymane;Guinée;hafia-fc;Hafia FC;5
+1974;Paul Moukila;Paul Moukila;Congo;cara-brazzaville;CARA Brazzaville;10
+1975;N'Jo Léa;Mamadou Aliou Kéïta;Guinée;hafia-fc;Hafia FC;4
+1976;Abdesslem Bousri;Abdesslem Bousri;Algérie;mc-alger;MC Alger;5
+1977;Mahmoud El Khatib;Mahmoud El Khatib;Égypte;al-ahly;Al Ahly;4
+1978;Seydouba Bangoura;Seydouba Bangoura;Guinée;hafia-fc;Hafia FC;2
+1978;Mayanga Maku;Mayanga Maku;RD Congo;as-vita-club;AS Vita Club;2
+1979;Ally Thuwen;;Tanzanie;simba-sc;Simba SC;3
+1980;Jean Manga Onguéné;Jean Manga Onguéné;Cameroun;canon-yaounde;Canon Yaoundé;9
+1981;Mahmoud El Khatib;Mahmoud El Khatib;Égypte;al-ahly;Al Ahly;6
+1982;Mahmoud El Khatib;Mahmoud El Khatib;Égypte;al-ahly;Al Ahly;6
+1983;Mahmoud El Khatib;Mahmoud El Khatib;Égypte;al-ahly;Al Ahly;6
+1984;Felix Owolabi;Felix Owolabi;Nigeria;shooting-stars;Shooting Stars;5
+1985;Saad Dahane;Saad Dahane;Maroc;as-far;FAR Rabat;4
+1985;Abdellah Haidamou;Abdellah Haidamou;Maroc;as-far;FAR Rabat;4
+1985;Abderrazak Khairi;Abderrazak Khairi;Maroc;as-far;FAR Rabat;4
+1985;Mokhtar Chibani;Mokhtar Chibani;Algérie;gcr-mascara;GCR Mascara;4
+1986;Gamal Abdel Hamid;Gamal Abdel Hamid;Égypte;zamalek;Zamalek;7
+1987;Mahmoud El Khatib;Mahmoud El Khatib;Égypte;al-ahly;Al Ahly;5
+1988;Abdeslam Laghrissi;Abdeslam Laghrissi;Maroc;as-far;FAR Rabat;7
+1989;Mourad Meziane;Mourad Meziane;Algérie;mc-oran;MC Oran;5
+1990;Nacer Bouiche;Nacer Bouiche;Algérie;js-kabylie;JS Kabylie;7
+1991;Faouzi Rouissi;Faouzi Rouissi;Tunisie;club-africain;Club Africain;6
+1991;Adel Sellimi;Adel Sellimi;Tunisie;club-africain;Club Africain;6
+1992;Kenneth Malitoli;Kenneth Malitoli;Zambie;nkana-fc;Nkana;6
+1993;Ayman Mansour;Ayman Mansour;Égypte;zamalek;Zamalek;5
+1994;Anthony Nwaigwe;Anthony Nwaigwe;Nigeria;heartland;Iwuanyanwu Nationale;7
+1995;Kofi Deblah;Kofi Deblah;Ghana;ashantigold;Obuasi Goldfields;4
+1995;Sékou Bamba;Sékou Bamba;Côte d'Ivoire;asec-mimosas;ASEC Mimosas;4
+1996;Ahmed El-Kass;Ahmed El-Kass;Égypte;zamalek;Zamalek;2
+1996;Ayman Mansour;Ayman Mansour;Égypte;zamalek;Zamalek;2
+1996;Tarek Mostafa;Tarek Mostafa;Égypte;zamalek;Zamalek;2
+1996;Mohamed Sabry;Mohamed Sabry;Égypte;zamalek;Zamalek;2
+1996;Julien Ndagano;;Rwanda;apr;APR FC;2
+1996;Skander Souayah;Skander Souayah;Tunisie;cs-sfaxien;CS Sfaxien;2
+1997;Kossi Noutsoudje;Kossi Noutsoudje;Togo;ashantigold;Obuasi Goldfields;7
+1998;Aseged Tesfaye;Aseged Tesfaye;Éthiopie;ethiopian-coffee;Ethiopian Coffee;6
+1998;Reda Ereyahi;Reda Ereyahi;Maroc;raja-casablanca;Raja CA;6
+1999;Hossam Hassan;Hossam Hassan;Égypte;al-ahly;Al Ahly;6
+2000;Emmanuel Osei Kuffour;Emmanuel Osei Kuffour;Ghana;hearts-of-oak;Accra Hearts of Oak;10
+2001;Kapela Mbiyavanga;Kapela Mbiyavanga;RD Congo;petro-de-luanda;Petro Atlético;9
+2002;Ahmed Belal;Ahmed Belal;Égypte;al-ahly;Al Ahly;7
+2002;Antonin Koutouan;Antonin Koutouan;Côte d'Ivoire;asec-mimosas;ASEC Mimosas;7
+2002;Hicham Aboucherouane;Hicham Aboucherouane;Maroc;raja-casablanca;Raja CA;7
+2003;Dramane Traoré;Dramane Traoré;Mali;ismaily;Ismaily;8
+2004;Mamadou Diallo;Mamadou Diallo (footballer, born 1982);Mali;usm-alger;USM Alger;10
+2005;Mohamed Barakat;Mohamed Barakat;Égypte;al-ahly;Al Ahly;7
+2005;Joetex Frimpong;Joetex Frimpong;Ghana;enyimba;Enyimba;7
+2006;Mohamed Aboutrika;Mohamed Aboutrika;Égypte;al-ahly;Al Ahly;8
+2007;Trésor Mputu;Trésor Mputu;RD Congo;tp-mazembe;TP Mazembe;9
+2008;Stephen Worgu;Stephen Worgu;Nigeria;enyimba;Enyimba;13
+2009;Dioko Kaluyituka;Dioko Kaluyituka;RD Congo;tp-mazembe;TP Mazembe;8
+2010;Michael Eneramo;Michael Eneramo;Nigeria;esperance-tunis;Espérance de Tunis;8
+2011;Edward Sadomba;Edward Sadomba;Zimbabwe;al-hilal-omdurman;Al-Hilal;7
+2012;Emmanuel Clottey;Emmanuel Clottey;Ghana;berekum-chelsea;Berekum Chelsea;12
+2013;Alexis Yougouda Kada;Alexis Yougouda Kada;Cameroun;cotonsport-garoua;Coton Sport;7
+2014;El Hedi Belameiri;El Hedi Belameiri;Algérie;es-setif;ES Sétif;6
+2014;Haythem Jouini;Haythem Jouini;Tunisie;esperance-tunis;Espérance de Tunis;6
+2014;Ndombe Mubele;Ndombe Mubele;RD Congo;as-vita-club;AS Vita Club;6
+2014;Mrisho Ngasa;Mrisho Ngasa;Tanzanie;young-africans;Young Africans;6
+2015;Bakri Al-Madina;Bakri Al-Madina;Soudan;al-merreikh;Al-Merrikh;7
+2015;Mbwana Samatta;Mbwana Samatta;Tanzanie;tp-mazembe;TP Mazembe;7
+2016;Mfon Udoh;Mfon Udoh;Nigeria;enyimba;Enyimba;9
+2017;Taha Yassine Khenissi;Taha Yassine Khenissi;Tunisie;esperance-tunis;Espérance de Tunis;7
+2017;Saladin Said;Saladin Said;Éthiopie;saint-george;Saint George;7
+2018;Anice Badri;Anice Badri;Tunisie;esperance-tunis;Espérance de Tunis;8
+2018-19;Moataz Al-Mehdi;Moataz Al-Mehdi;Libye;al-nasr;Al-Nasr;7
+2019-20;Jackson Muleka;Jackson Muleka;RD Congo;tp-mazembe;TP Mazembe;7
+2020-21;Mohamed Sherif;Mohamed Sherif (footballer, born 1996);Égypte;al-ahly;Al Ahly;6
+2021-22;Tiago Azulão;Tiago Azulão;Brésil;petro-de-luanda;Petro Atlético;6
+2022-23;Mahmoud Kahraba;Mahmoud Kahraba;Égypte;al-ahly;Al Ahly;6
+2022-23;Peter Shalulile;Peter Shalulile;Namibie;mamelodi-sundowns;Mamelodi Sundowns;6
+2023-24;Sankara Karamoko;Sankara Karamoko;Côte d'Ivoire;asec-mimosas;ASEC Mimosas;4
+2024-25;Fiston Mayele;Fiston Mayele;RD Congo;pyramids;Pyramids;6
+2025-26;Trézéguet;Trézéguet (Egyptian footballer);Égypte;al-ahly;Al Ahly;6

@@ -1,0 +1,686 @@
+edition;n;club;joueur;nom;minute;type;wiki
+2000;1;realmadridcf;w:nicolasanelka;Anelka;21;;Nicolas Anelka
+2000;1;realmadridcf;w:raul;Raúl;61;;Raúl (footballer)
+2000;1;realmadridcf;w:savio;Sávio;69;pen;Sávio (footballer, born 1974)
+2000;1;alnassrfc;w:fahadalbishi;Al-Bishi;45+1;pen;Fahad Al-Bishi
+2000;2;sportclubcorinthianspaulista;w:luizbombonatogoulart;Luizão;50;;Luiz Bombonato Goulart
+2000;2;sportclubcorinthianspaulista;w:fabioluciano;Fábio Luciano;64;;Fábio Luciano
+2000;3;realmadridcf;w:nicolasanelka;Anelka;19;;Nicolas Anelka
+2000;3;realmadridcf;w:nicolasanelka;Anelka;71;;Nicolas Anelka
+2000;3;sportclubcorinthianspaulista;w:edilson;Edílson;28;;Edílson
+2000;3;sportclubcorinthianspaulista;w:edilson;Edílson;64;;Edílson
+2000;4;raja-casablanca;w:fahadalbishi;Al-Bishi;25;csc;Fahad Al-Bishi
+2000;4;raja-casablanca;w:bouchaibelmoubarki;El Moubarki;67;;Bouchaib El Moubarki
+2000;4;raja-casablanca;w:talalelkarkouri;El Karkouri;73;;Talal El Karkouri
+2000;4;alnassrfc;w:fuadamin;Al-Amin;4;;Fuad Amin
+2000;4;alnassrfc;w:ahmedbahja;Bahja;49;;Ahmed Bahja
+2000;4;alnassrfc;w:fahadalbishi;Al-Bishi;51;;Fahad Al-Bishi
+2000;4;alnassrfc;w:moussasaib;Saïb;86;;Moussa Saïb
+2000;5;realmadridcf;w:fernandohierro;Hierro;49;;Fernando Hierro
+2000;5;realmadridcf;w:fernandomorientes;Morientes;53;;Fernando Morientes
+2000;5;realmadridcf;w:geremi;Geremi;88;;Geremi
+2000;5;raja-casablanca;w:youssefachami;Achami;28;;Youssef Achami
+2000;5;raja-casablanca;w:mustaphamoustaoudia;Moustaoudia;59;;Mustapha Moustaoudia
+2000;6;sportclubcorinthianspaulista;w:ricardinho;Ricardinho;24;;Ricardinho (footballer, born May 1976)
+2000;6;sportclubcorinthianspaulista;w:freddyrincon;Rincón;81;;Freddy Rincón
+2000;7;manchesterunitedfc;w:dwightyorke;Yorke;81;;Dwight Yorke
+2000;7;clubnecaxa;w:cristianmontecinos;Montecinos;14;;Cristian Montecinos
+2000;8;crvascodagama;w:felipejorgeloureiro;Felipe;53;;Felipe Jorge Loureiro
+2000;8;crvascodagama;w:edmundoalvesdesouzaneto;Edmundo;86;;Edmundo Alves de Souza Neto
+2000;9;manchesterunitedfc;w:nickybutt;Butt;81;;Nicky Butt
+2000;9;crvascodagama;w:romario;Romário;24;;Romário
+2000;9;crvascodagama;w:romario;Romário;26;;Romário
+2000;9;crvascodagama;w:edmundoalvesdesouzaneto;Edmundo;43;;Edmundo Alves de Souza Neto
+2000;10;southmelbournefc;w:johnanastasiadis;Anastasiadis;45+2;;John Anastasiadis
+2000;10;clubnecaxa;w:cristianmontecinos;Montecinos;19;pen;Cristian Montecinos
+2000;10;clubnecaxa;w:agustindelgado;Delgado;29;;Agustín Delgado
+2000;10;clubnecaxa;w:salvadorcabrera;Cabrera;79;pen;Salvador Cabrera
+2000;11;manchesterunitedfc;w:quintonfortune;Fortune;8;;Quinton Fortune
+2000;11;manchesterunitedfc;w:quintonfortune;Fortune;20;;Quinton Fortune
+2000;12;clubnecaxa;w:alexaguinaga;Aguinaga;5;;Álex Aguinaga
+2000;12;crvascodagama;w:odvan;Odvan;14;;Odvan
+2000;12;crvascodagama;w:romario;Romário;69;;Romário
+2000;13;realmadridcf;w:raul;Raúl;15;;Raúl (footballer)
+2000;13;clubnecaxa;w:agustindelgado;Delgado;58;;Agustín Delgado
+2005;1;alittihadclubjeddah;w:mohammednoor;Noor;78;;Mohammed Noor
+2005;2;deportivosaprissa;w:christianbolanos;Bolaños;47;;Christian Bolaños
+2005;3;alittihadclubjeddah;w:mohammednoor;Noor;33;;Mohammed Noor
+2005;3;alittihadclubjeddah;w:hamadalmontashari;Al-Montashari;68;;Hamad Al-Montashari
+2005;3;saopaulofc;w:marcioamoroso;Amoroso;16;;Márcio Amoroso
+2005;3;saopaulofc;w:marcioamoroso;Amoroso;47;;Márcio Amoroso
+2005;3;saopaulofc;w:rogerioceni;Ceni;57;pen;Rogério Ceni
+2005;4;liverpoolfc;w:petercrouch;Crouch;3;;Peter Crouch
+2005;4;liverpoolfc;w:petercrouch;Crouch;58;;Peter Crouch
+2005;4;liverpoolfc;w:stevengerrard;Gerrard;32;;Steven Gerrard
+2005;5;al-ahly;w:emadmoteab;Moteab;45;;Emad Moteab
+2005;5;sydneyfc;w:dwightyorke;Yorke;35;;Dwight Yorke
+2005;5;sydneyfc;w:davidcarney;Carney;66;;David Carney
+2005;6;alittihadclubjeddah;w:mohammedkallon;Kallon;28;;Mohammed Kallon
+2005;6;alittihadclubjeddah;w:josephdesirejob;Job;53;pen;Joseph-Désiré Job
+2005;6;deportivosaprissa;w:alvarosaborio;Saborío;13;;Álvaro Saborío
+2005;6;deportivosaprissa;w:alvarosaborio;Saborío;85;pen;Álvaro Saborío
+2005;6;deportivosaprissa;w:ronaldgomez;Gómez;89;;Rónald Gómez
+2005;7;saopaulofc;w:mineiro;Mineiro;27;;Mineiro (footballer, born 1975)
+2006;1;al-ahly;w:flavioamado;Flávio;51;;Flávio Amado
+2006;1;al-ahly;w:mohamedaboutrika;Aboutrika;73;;Mohamed Aboutrika
+2006;2;clubamerica;w:ricardofranciscorojas;Rojas;79;;Ricardo Francisco Rojas
+2006;3;al-ahly;w:flavioamado;Flávio;54;;Flávio Amado
+2006;3;sportclubinternacional;w:alexandrepato;Pato;23;;Alexandre Pato
+2006;3;sportclubinternacional;w:luizadriano;Luiz Adriano;72;;Luiz Adriano
+2006;4;fcbarcelona;w:eiurgujohnsen;Guðjohnsen;11;;Eiður Guðjohnsen
+2006;4;fcbarcelona;w:rafaelmarquez;Márquez;30;;Rafael Márquez
+2006;4;fcbarcelona;w:ronaldinho;Ronaldinho;65;;Ronaldinho
+2006;4;fcbarcelona;w:deco;Deco;85;;Deco
+2006;5;jeonbukhyundaimotors;w:leehyunseung;Lee Hyun-Seung;17;;Lee Hyun-Seung (footballer)
+2006;5;jeonbukhyundaimotors;w:kimhyeungbum;Kim Hyeung-Bum;31;;Kim Hyeung-Bum
+2006;5;jeonbukhyundaimotors;w:josecarlosferreirafilho;Zé Carlos;73;pen;José Carlos Ferreira Filho
+2006;6;al-ahly;w:mohamedaboutrika;Aboutrika;42;;Mohamed Aboutrika
+2006;6;al-ahly;w:mohamedaboutrika;Aboutrika;79;;Mohamed Aboutrika
+2006;6;clubamerica;w:salvadorcabanas;Cabañas;59;;Salvador Cabañas
+2006;7;sportclubinternacional;w:adrianogabiru;Adriano Gabiru;82;;Adriano Gabiru
+2007;1;sepahansc;w:emadmohammed;Emad;3;;Emad Mohammed
+2007;1;sepahansc;w:emadmohammed;Emad;4;;Emad Mohammed
+2007;1;sepahansc;w:abdulwahababualhail;Abu Al-Hail;47;;Abdul-Wahab Abu Al-Hail
+2007;1;waitakereunited;w:hadiaghili;Aghili;74;csc;Hadi Aghili
+2007;2;etoile-sahel;w:moussanarry;Narry;85;;Moussa Narry
+2007;3;sepahansc;w:mahmoudkarimisibaki;Karimi;80;;Mahmoud Karimi Sibaki
+2007;3;urawareddiamonds;w:yuichironagai;Nagai;32;;Yuichiro Nagai
+2007;3;urawareddiamonds;w:washingtonstecanelacerqueira;Washington;54;;Washington Stecanela Cerqueira
+2007;3;urawareddiamonds;w:hadiaghili;Aghili;70;csc;Hadi Aghili
+2007;4;bocajuniors;w:nericardozo;Cardozo;37;;Neri Cardozo
+2007;5;acmilan;w:clarenceseedorf;Seedorf;68;;Clarence Seedorf
+2007;6;etoile-sahel;w:saberbenfrej;Ben Frej;5;pen;Saber Ben Frej
+2007;6;etoile-sahel;w:aminechermiti;Chermiti;75;;Amine Chermiti
+2007;6;urawareddiamonds;w:washingtonstecanelacerqueira;Washington;35;;Washington Stecanela Cerqueira
+2007;6;urawareddiamonds;w:washingtonstecanelacerqueira;Washington;70;;Washington Stecanela Cerqueira
+2007;7;bocajuniors;w:rodrigopalacio;Palacio;22;;Rodrigo Palacio
+2007;7;bocajuniors;w:pabloledesma;Ledesma;85;;Pablo Ledesma
+2007;7;acmilan;w:filippoinzaghi;Inzaghi;21;;Filippo Inzaghi
+2007;7;acmilan;w:filippoinzaghi;Inzaghi;71;;Filippo Inzaghi
+2007;7;acmilan;w:alessandronesta;Nesta;50;;Alessandro Nesta
+2007;7;acmilan;w:kaka;Kaká;61;;Kaká
+2008;1;adelaideunitedfc;w:danielmullen;Mullen;39;;Daniel Mullen (footballer)
+2008;1;adelaideunitedfc;w:travisdodd;Dodd;83;;Travis Dodd
+2008;1;waitakereunited;w:paulseaman;Seaman;34;;Paul Seaman
+2008;2;al-ahly;w:faustopinto;Pinto;28;csc;Fausto Pinto
+2008;2;al-ahly;w:flavioamado;Flávio;44;;Flávio Amado
+2008;2;cfpachuca;w:luismontes;Montes;47;;Luis Montes
+2008;2;cfpachuca;w:christiangimenez;Giménez;72;;Christian Giménez (1981)
+2008;2;cfpachuca;w:christiangimenez;Giménez;110;;Christian Giménez (1981)
+2008;2;cfpachuca;w:damianarielalvarez;Álvarez;98;;Damián Ariel Álvarez
+2008;3;gambaosaka;w:yasuhitoendo;Endō;23;;Yasuhito Endō
+2008;4;lduquito;w:claudiobieler;Bieler;4;;Claudio Bieler
+2008;4;lduquito;w:luisbolanos;Bolaños;26;;Luis Bolaños
+2008;5;gambaosaka;w:masatoyamazaki;Yamazaki;74;;Masato Yamazaki (footballer, born 1981)
+2008;5;gambaosaka;w:yasuhitoendo;Endō;85;pen;Yasuhito Endō
+2008;5;gambaosaka;w:hideohashimoto;Hashimoto;90+1;;Hideo Hashimoto
+2008;5;manchesterunitedfc;w:nemanjavidic;Vidić;28;;Nemanja Vidić
+2008;5;manchesterunitedfc;w:cristianoronaldo;Ronaldo;45+1;;Cristiano Ronaldo
+2008;5;manchesterunitedfc;w:waynerooney;Rooney;75;;Wayne Rooney
+2008;5;manchesterunitedfc;w:waynerooney;Rooney;79;;Wayne Rooney
+2008;5;manchesterunitedfc;w:darrenfletcher;Fletcher;78;;Darren Fletcher
+2008;6;adelaideunitedfc;w:cristianodossantosrodrigues;Cristiano;7;;Cristiano dos Santos Rodrigues
+2008;7;gambaosaka;w:masatoyamazaki;Yamazaki;29;;Masato Yamazaki (footballer, born 1981)
+2008;8;manchesterunitedfc;w:waynerooney;Rooney;73;;Wayne Rooney
+2009;1;aucklandcityfc;w:adamdickinson;Dickinson;45;;Adam Dickinson (footballer)
+2009;1;aucklandcityfc;w:chadcoombes;Coombes;67;;Chad Coombes
+2009;2;tp-mazembe;w:mbenzabedi;Bedi;28;;Mbenza Bedi
+2009;2;pohangsteelers;w:denilson;Denílson;50;;Denílson (footballer, born 1976)
+2009;2;pohangsteelers;w:denilson;Denílson;78;;Denílson (footballer, born 1976)
+2009;3;atlantefc;w:danielarreola;Arreola;36;;Daniel Arreola
+2009;3;atlantefc;w:christianbermudez;Bermúdez;69;;Christian Bermúdez
+2009;3;atlantefc;w:lucasantoniosilvadeoliveira;Silva;90+1;;Lucas António Silva de Oliveira
+2009;4;pohangsteelers;w:denilson;Denílson;71;;Denílson (footballer, born 1976)
+2009;4;estudiantesdelaplata;w:leandrobenitez;Benítez;45+2;;Leandro Benítez
+2009;4;estudiantesdelaplata;w:leandrobenitez;Benítez;53;;Leandro Benítez
+2009;5;atlantefc;w:guillermorojas;Rojas;5;;Guillermo Rojas
+2009;5;fcbarcelona;w:sergiobusquets;Busquets;35;;Sergio Busquets
+2009;5;fcbarcelona;w:lionelmessi;Messi;55;;Lionel Messi
+2009;5;fcbarcelona;w:pedro;Pedro;67;;Pedro (footballer, born July 1987)
+2009;6;tp-mazembe;w:ngandukasongo;Kasongo;60;;Ngandu Kasongo
+2009;6;tp-mazembe;w:jeankasusula;Kasusula;67;;Jean Kasusula
+2009;6;aucklandcityfc;w:jasonhayne;Hayne;29;;Jason Hayne
+2009;6;aucklandcityfc;w:jasonhayne;Hayne;72;;Jason Hayne
+2009;6;aucklandcityfc;w:rikivansteeden;Van Steeden;90+4;;Riki van Steeden
+2009;7;pohangsteelers;w:denilson;Denílson;42;;Denílson (footballer, born 1976)
+2009;7;atlantefc;w:rafaelmarquezlugo;Márquez Lugo;46;;Rafael Márquez Lugo
+2009;8;estudiantesdelaplata;w:mauroboselli;Boselli;37;;Mauro Boselli
+2009;8;fcbarcelona;w:pedro;Pedro;89;;Pedro (footballer, born July 1987)
+2009;8;fcbarcelona;w:lionelmessi;Messi;110;;Lionel Messi
+2010;1;alwahdafc;w:hugohenriqueassisdonascimento;Hugo;40;;Hugo Henrique Assis do Nascimento
+2010;1;alwahdafc;w:fernandobaiano;Baiano;44;;Fernando Baiano
+2010;1;alwahdafc;w:abdulrahimjumaa;Jumaa;71;;Abdulrahim Jumaa
+2010;2;tp-mazembe;w:mbenzabedi;Bedi;21;;Mbenza Bedi
+2010;3;alwahdafc;w:fernandobaiano;Baiano;27;;Fernando Baiano
+2010;3;seongnamfc;w:mauriciomolina;Molina;4;;Mauricio Molina
+2010;3;seongnamfc;w:sasaognenovski;Ognenovski;30;;Saša Ognenovski
+2010;3;seongnamfc;w:choisungkuk;Choi Sung-Kuk;71;;Choi Sung-Kuk
+2010;3;seongnamfc;w:chodonggeon;Cho Dong-Geon;81;;Cho Dong-Geon
+2010;4;tp-mazembe;w:mulotakabangu;Kabangu;53;;Mulota Kabangu
+2010;4;tp-mazembe;w:diokokaluyituka;Kaluyituka;85;;Dioko Kaluyituka
+2010;5;intermilan;w:dejanstankovic;Stanković;3;;Dejan Stanković
+2010;5;intermilan;w:javierzanetti;Zanetti;32;;Javier Zanetti
+2010;5;intermilan;w:diegomilito;Milito;73;;Diego Milito
+2010;6;cfpachuca;w:dariocvitanich;Cvitanich;82;;Darío Cvitanich
+2010;6;cfpachuca;w:dariocvitanich;Cvitanich;89;;Darío Cvitanich
+2010;6;alwahdafc;w:ismailmatar;Matar;44;;Ismail Matar
+2010;6;alwahdafc;w:mahmoudkhamees;Khamees;77;;Mahmoud Khamees
+2010;7;sportclubinternacional;w:paulocesarfonsecadonascimento;Tinga;15;;Paulo César Fonseca do Nascimento
+2010;7;sportclubinternacional;w:alecsandro;Alecsandro;27;;Alecsandro
+2010;7;sportclubinternacional;w:alecsandro;Alecsandro;71;;Alecsandro
+2010;7;sportclubinternacional;w:andresdalessandro;D'Alessandro;52;;Andrés D'Alessandro
+2010;7;seongnamfc;w:mauriciomolina;Molina;84;;Mauricio Molina
+2010;7;seongnamfc;w:mauriciomolina;Molina;90+3;;Mauricio Molina
+2010;8;intermilan;w:goranpandev;Pandev;13;;Goran Pandev
+2010;8;intermilan;w:samueletoo;Eto'o;17;;Samuel Eto'o
+2010;8;intermilan;w:jonathanbiabiany;Biabiany;85;;Jonathan Biabiany
+2011;1;kashiwareysol;w:junyatanaka;Tanaka;37;;Junya Tanaka (footballer, born 1987)
+2011;1;kashiwareysol;w:masatokudo;Kudo;40;;Masato Kudo
+2011;2;esperance-tunis;w:oussamadarragi;Darragi;60;;Oussama Darragi
+2011;2;alsaddsc;w:khalfanibrahim;Khalfan;33;;Khalfan Ibrahim
+2011;2;alsaddsc;w:abdullakoni;Koni;49;;Abdulla Koni
+2011;3;kashiwareysol;w:leandrodomingues;Domingues;53;;Leandro Domingues
+2011;3;cfmonterrey;w:humbertosuazo;Suazo;58;;Humberto Suazo
+2011;4;cfmonterrey;w:hirammier;Mier;39;;Hiram Mier
+2011;4;cfmonterrey;w:aldodenigris;De Nigris;44;;Aldo de Nigris
+2011;4;cfmonterrey;w:jesuszavala;Zavala;47;;Jesús Zavala (footballer)
+2011;4;esperance-tunis;w:yannickndjeng;N'Djeng;31;;Yannick N'Djeng
+2011;4;esperance-tunis;w:khaledmouelhi;Mouelhi;76;pen;Khaled Mouelhi
+2011;5;kashiwareysol;w:hirokisakai;Sakai;54;;Hiroki Sakai
+2011;5;santosfc;w:neymar;Neymar;19;;Neymar
+2011;5;santosfc;w:humberlitoborges;Borges;24;;Humberlito Borges
+2011;5;santosfc;w:danilo;Danilo;63;;Danilo (footballer, born July 1991)
+2011;6;fcbarcelona;w:adriano;Adriano;25;;Adriano (footballer, born 1984)
+2011;6;fcbarcelona;w:adriano;Adriano;43;;Adriano (footballer, born 1984)
+2011;6;fcbarcelona;w:seydoukeita;Keita;64;;Seydou Keita
+2011;6;fcbarcelona;w:maxwell;Maxwell;81;;Maxwell (footballer, born 1981)
+2011;8;fcbarcelona;w:lionelmessi;Messi;17;;Lionel Messi
+2011;8;fcbarcelona;w:lionelmessi;Messi;82;;Lionel Messi
+2011;8;fcbarcelona;w:xavi;Xavi;24;;Xavi (footballer, born 1980)
+2011;8;fcbarcelona;w:cescfabregas;Fàbregas;45;;Cesc Fàbregas
+2012;1;sanfreccehiroshima;w:toshihiroaoyama;Aoyama;66;;Toshihiro Aoyama
+2012;2;ulsanhyundaifc;w:leekeunho;Lee Keun-ho;88;;Lee Keun-ho (footballer, born 1985)
+2012;2;cfmonterrey;w:jesusmanuelcorona;Corona;9;;Jesús Manuel Corona
+2012;2;cfmonterrey;w:cesardelgado;Delgado;77;;César Delgado
+2012;2;cfmonterrey;w:cesardelgado;Delgado;84;;César Delgado
+2012;3;sanfreccehiroshima;w:hisatosato;Satō;32;;Hisato Satō
+2012;3;al-ahly;w:alsayedhamdy;Hamdy;15;;Al-Sayed Hamdy
+2012;3;al-ahly;w:mohamedaboutrika;Aboutrika;56;;Mohamed Aboutrika
+2012;4;ulsanhyundaifc;w:hirokimizumoto;Mizumoto;17;csc;Hiroki Mizumoto
+2012;4;ulsanhyundaifc;w:leeyong;Lee Yong;90+5;;Lee Yong (footballer, born 1986)
+2012;4;sanfreccehiroshima;w:satoruyamagishi;Yamagishi;35;;Satoru Yamagishi
+2012;4;sanfreccehiroshima;w:hisatosato;Satō;56;;Hisato Satō
+2012;4;sanfreccehiroshima;w:hisatosato;Satō;72;;Hisato Satō
+2012;5;sportclubcorinthianspaulista;w:paologuerrero;Guerrero;30;;Paolo Guerrero
+2012;6;cfmonterrey;w:aldodenigris;De Nigris;90+1;;Aldo de Nigris
+2012;6;chelseafc;w:juanmata;Mata;17;;Juan Mata
+2012;6;chelseafc;w:fernandotorres;Torres;46;;Fernando Torres
+2012;6;chelseafc;w:darvinchavez;Chávez;48;csc;Dárvin Chávez
+2012;7;cfmonterrey;w:jesusmanuelcorona;Corona;3;;Jesús Manuel Corona
+2012;7;cfmonterrey;w:cesardelgado;Delgado;66;;César Delgado
+2012;8;sportclubcorinthianspaulista;w:paologuerrero;Guerrero;69;;Paolo Guerrero
+2013;1;fcbayernmunich;w:dante;Dante;7;;Dante (footballer)
+2013;1;fcbayernmunich;w:thiagoalcantara;Thiago;22;;Thiago Alcântara
+2013;2;raja-casablanca;w:mouhcineiajour;Iajour;39;;Mouhcine Iajour
+2013;2;raja-casablanca;w:abdelilahhafidi;Hafidi;90+2;;Abdelilah Hafidi
+2013;2;aucklandcityfc;w:roykrishna;Krishna;63;;Roy Krishna
+2013;3;guangzhoufc;w:elkeson;Elkeson;49;;Elkeson
+2013;3;guangzhoufc;w:darioconca;Conca;67;;Darío Conca
+2013;4;raja-casablanca;w:chemseddinechtibi;Chtibi;24;;Chemseddine Chtibi
+2013;4;raja-casablanca;w:koukoguehi;Guehi;95;;Kouko Guehi
+2013;4;cfmonterrey;w:josemariabasanta;Basanta;53;;José María Basanta
+2013;5;fcbayernmunich;w:franckribery;Ribéry;40;;Franck Ribéry
+2013;5;fcbayernmunich;w:mariomandzukic;Mandžukić;44;;Mario Mandžukić
+2013;5;fcbayernmunich;w:mariogotze;Götze;47;;Mario Götze
+2013;6;raja-casablanca;w:mouhcineiajour;Iajour;51;;Mouhcine Iajour
+2013;6;raja-casablanca;w:mouhcinemoutouali;Moutouali;84;pen;Mouhcine Moutouali
+2013;6;raja-casablanca;w:vianneymabide;Mabidé;90+4;;Vianney Mabidé
+2013;6;clubeatleticomineiro;w:ronaldinho;Ronaldinho;63;;Ronaldinho
+2013;7;al-ahly;w:emadmoteab;Emad Meteab;8;;Emad Moteab
+2013;7;cfmonterrey;w:nericardozo;Cardozo;3;;Neri Cardozo
+2013;7;cfmonterrey;w:cesardelgado;Delgado;22;;César Delgado
+2013;7;cfmonterrey;w:cesardelgado;Delgado;65;;César Delgado
+2013;7;cfmonterrey;w:leobardolopez;López;27;;Leobardo López
+2013;7;cfmonterrey;w:humbertosuazo;Suazo;45;pen;Humberto Suazo
+2013;8;guangzhoufc;w:muriqui;Muriqui;9;;Muriqui (footballer)
+2013;8;guangzhoufc;w:darioconca;Conca;15;pen;Darío Conca
+2013;8;clubeatleticomineiro;w:diegotardelli;Diego Tardelli;2;;Diego Tardelli
+2013;8;clubeatleticomineiro;w:ronaldinho;Ronaldinho;45+1;;Ronaldinho
+2013;8;clubeatleticomineiro;w:luanmadsongedeaodepaiva;Luan;90+1;;Luan Madson Gedeão de Paiva
+2014;1;realmadridcf;w:sergioramos;Ramos;37;;Sergio Ramos
+2014;1;realmadridcf;w:garethbale;Bale;51;;Gareth Bale
+2014;3;aucklandcityfc;w:johnirving;Irving;52;;John Irving (footballer, born 1989)
+2014;4;cruzazul;w:gerardotorrado;Torrado;89;pen;Gerardo Torrado
+2014;4;cruzazul;w:gerardotorrado;Torrado;118;pen;Gerardo Torrado
+2014;4;cruzazul;w:marianopavone;Pavone;108;;Mariano Pavone
+2014;4;westernsydneywanderersfc;w:iacopolarocca;La Rocca;65;;Iacopo La Rocca
+2014;5;realmadridcf;w:sergioramos;Ramos;15;;Sergio Ramos
+2014;5;realmadridcf;w:karimbenzema;Benzema;36;;Karim Benzema
+2014;5;realmadridcf;w:garethbale;Bale;50;;Gareth Bale
+2014;5;realmadridcf;w:isco;Isco;72;;Isco
+2014;6;sanlorenzodealmagro;w:pablobarrientos;Barrientos;45+2;;Pablo Barrientos
+2014;6;sanlorenzodealmagro;w:mauromatos;Matos;93;;Mauro Matos
+2014;6;aucklandcityfc;w:angelberlanga;Berlanga;67;;Ángel Berlanga
+2014;7;es-setif;w:danielmullen;Mullen;50;csc;Daniel Mullen
+2014;7;es-setif;w:abdelmalekziaya;Ziaya;57;;Abdelmalek Ziaya
+2014;7;westernsydneywanderersfc;w:romeocastelen;Castelen;5;;Romeo Castelen
+2014;7;westernsydneywanderersfc;w:vitorsaba;Saba;89;;Vítor Saba
+2014;8;cruzazul;w:joaorojas;Rojas;57;;Joao Rojas (footballer, born 1989)
+2014;8;aucklandcityfc;w:ryandevries;De Vries;45+2;;Ryan De Vries
+2015;1;fcbarcelona;w:lionelmessi;Messi;36;;Lionel Messi
+2015;1;fcbarcelona;w:luissuarez;Suárez;49;;Luis Suárez (Uruguayan footballer)
+2015;1;fcbarcelona;w:luissuarez;Suárez;68;;Luis Suárez (Uruguayan footballer)
+2015;2;sanfreccehiroshima;w:yusukeminagawa;Minagawa;9;;Yusuke Minagawa
+2015;2;sanfreccehiroshima;w:tsukasashiotani;Shiotani;70;;Tsukasa Shiotani
+2015;3;clubamerica;w:oribeperalta;Peralta;55;;Oribe Peralta
+2015;3;guangzhoufc;w:zhenglong;Zheng Long;80;;Zheng Long
+2015;3;guangzhoufc;w:paulinho;Paulinho;90+3;;Paulinho (footballer, born July 1988)
+2015;4;sanfreccehiroshima;w:tsukasashiotani;Shiotani;44;;Tsukasa Shiotani
+2015;4;sanfreccehiroshima;w:kazuhikochiba;Chiba;56;;Kazuhiko Chiba
+2015;4;sanfreccehiroshima;w:takumaasano;Asano;78;;Takuma Asano
+2015;5;clubamerica;w:dariobenedetto;Benedetto;19;;Darío Benedetto
+2015;5;clubamerica;w:martinzuniga;Zúñiga;28;;Martín Zúñiga (footballer, born 1993)
+2015;5;tp-mazembe;w:rainfordkalaba;Kalaba;43;;Rainford Kalaba
+2015;6;clubatleticoriverplate;w:lucasalario;Alario;72;;Lucas Alario
+2015;7;fcbarcelona;w:luissuarez;Suárez;39;;Luis Suárez (Uruguayan footballer)
+2015;7;fcbarcelona;w:luissuarez;Suárez;50;;Luis Suárez (Uruguayan footballer)
+2015;7;fcbarcelona;w:luissuarez;Suárez;67;pen;Luis Suárez (Uruguayan footballer)
+2015;8;sanfreccehiroshima;w:douglas;Douglas;70;;Douglas (footballer, born 1987)
+2015;8;sanfreccehiroshima;w:douglas;Douglas;83;;Douglas (footballer, born 1987)
+2015;8;guangzhoufc;w:paulinho;Paulinho;4;;Paulinho (footballer, born July 1988)
+2016;1;realmadridcf;w:karimbenzema;Benzema;9;;Karim Benzema
+2016;1;realmadridcf;w:cristianoronaldo;Ronaldo;60;pen;Cristiano Ronaldo
+2016;1;realmadridcf;w:cristianoronaldo;Ronaldo;98;;Cristiano Ronaldo
+2016;1;realmadridcf;w:cristianoronaldo;Ronaldo;104;;Cristiano Ronaldo
+2016;1;kashimaantlers;w:gakushibasaki;Shibasaki;44;;Gaku Shibasaki
+2016;1;kashimaantlers;w:gakushibasaki;Shibasaki;52;;Gaku Shibasaki
+2016;2;kashimaantlers;w:shuheiakasaki;Akasaki;67;;Shuhei Akasaki
+2016;2;kashimaantlers;w:mukanazaki;Kanazaki;88;;Mu Kanazaki
+2016;2;aucklandcityfc;w:kimdaewook;Kim Dae-wook;50;;Kim Dae-wook
+2016;3;jeonbukhyundaimotors;w:kimbokyung;Kim Bo-kyung;23;;Kim Bo-kyung
+2016;3;clubamerica;w:silvioromero;Romero;58;;Silvio Romero (footballer)
+2016;3;clubamerica;w:silvioromero;Romero;74;;Silvio Romero (footballer)
+2016;4;kashimaantlers;w:yasushiendo;Endo;63;;Yasushi Endo
+2016;4;kashimaantlers;w:mukanazaki;Kanazaki;88;;Mu Kanazaki
+2016;5;jeonbukhyundaimotors;w:kimbokyung;Kim Bo-kyung;18;;Kim Bo-kyung
+2016;5;jeonbukhyundaimotors;w:leejongho;Lee Jong-ho;29;;Lee Jong-ho (footballer, born 1992)
+2016;5;jeonbukhyundaimotors;w:ricardonascimento;Nascimento;41;csc;Ricardo Nascimento (Brazilian footballer)
+2016;5;jeonbukhyundaimotors;w:kimshinwook;Kim Shin-wook;89;;Kim Shin-wook
+2016;5;mamelodi-sundowns;w:percytau;Tau;48;;Percy Tau
+2016;6;kashimaantlers;w:shomadoi;Doi;33;pen;Shoma Doi
+2016;6;kashimaantlers;w:yasushiendo;Endo;83;;Yasushi Endo
+2016;6;kashimaantlers;w:yumasuzuki;Suzuki;85;;Yuma Suzuki
+2016;7;realmadridcf;w:karimbenzema;Benzema;45+2;;Karim Benzema
+2016;7;realmadridcf;w:cristianoronaldo;Ronaldo;90+3;;Cristiano Ronaldo
+2016;8;clubamerica;w:michaelarroyo;Arroyo;38;;Michael Arroyo
+2016;8;clubamerica;w:oribeperalta;Peralta;66;pen;Oribe Peralta
+2016;8;atleticonacional;w:miguelsamudio;Samudio;6;csc;Miguel Samudio
+2016;8;atleticonacional;w:alejandroguerra;Guerra;26;;Alejandro Guerra
+2017;1;realmadridcf;w:cristianoronaldo;Ronaldo;53;;Cristiano Ronaldo
+2017;2;aljaziraclub;w:romarinho;Romarinho;38;;Romarinho (footballer, born December 1990)
+2017;3;cfpachuca;w:victorguzman;Guzmán;112;;Víctor Guzmán (footballer, born 1995)
+2017;4;aljaziraclub;w:alimabkhout;Mabkhout;52;;Ali Mabkhout
+2017;5;wydad-ac;w:ismailhaddad;Haddad;21;;Ismail Haddad
+2017;5;wydad-ac;w:redahajhouj;Hajhouj;90+4;pen;Reda Hajhouj
+2017;5;urawareddiamonds;w:mauricioantonio;Maurício;18;;Maurício Antônio
+2017;5;urawareddiamonds;w:mauricioantonio;Maurício;60;;Maurício Antônio
+2017;5;urawareddiamonds;w:yosukekashiwagi;Kashiwagi;26;;Yōsuke Kashiwagi
+2017;6;gremiofbpa;w:evertonsoares;Everton;95;;Everton Soares
+2017;7;aljaziraclub;w:romarinho;Romarinho;41;;Romarinho (footballer, born December 1990)
+2017;7;realmadridcf;w:cristianoronaldo;Ronaldo;53;;Cristiano Ronaldo
+2017;7;realmadridcf;w:garethbale;Bale;81;;Gareth Bale
+2017;8;aljaziraclub;w:khalfanmubarak;Mubarak;57;;Khalfan Mubarak
+2017;8;cfpachuca;w:jonathanurretaviscaya;Urretaviscaya;37;;Jonathan Urretaviscaya
+2017;8;cfpachuca;w:francojara;Jara;60;;Franco Jara
+2017;8;cfpachuca;w:robertodelarosa;De la Rosa;79;;Roberto de la Rosa
+2017;8;cfpachuca;w:angelosagal;Sagal;84;pen;Ángelo Sagal
+2018;1;realmadridcf;w:lukamodric;Modrić;14;;Luka Modrić
+2018;1;realmadridcf;w:marcosllorente;Llorente;60;;Marcos Llorente
+2018;1;realmadridcf;w:sergioramos;Ramos;79;;Sergio Ramos
+2018;1;realmadridcf;w:yahianader;Nader;90+1;csc;Yahia Nader
+2018;1;alainfc;w:tsukasashiotani;Shiotani;86;;Tsukasa Shiotani
+2018;2;alainfc;w:tsukasashiotani;Shiotani;45;;Tsukasa Shiotani
+2018;2;alainfc;w:tongodoumbia;Doumbia;49;;Tongo Doumbia
+2018;2;alainfc;w:marcusberg;Berg;85;;Marcus Berg
+2018;2;teamwellingtonfc;w:mariobarcia;Barcia;11;;Mario Barcia
+2018;2;teamwellingtonfc;w:aaronclapham;Clapham;15;;Aaron Clapham
+2018;2;teamwellingtonfc;w:marioilich;Ilich;44;;Mario Ilich
+2018;3;kashimaantlers;w:ryotanagaki;Nagaki;49;;Ryota Nagaki
+2018;3;kashimaantlers;w:serginho;Serginho;69;pen;Serginho (footballer, born March 1995)
+2018;3;kashimaantlers;w:hirokiabe;Abe;84;;Hiroki Abe
+2018;3;cdguadalajara;w:angelzaldivar;Zaldívar;3;;Ángel Zaldívar
+2018;3;cdguadalajara;w:leosilva;Léo Silva;90+4;csc;Léo Silva
+2018;4;alainfc;w:mohamedahmed;Ahmed;2;;Mohamed Ahmed (Emirati footballer)
+2018;4;alainfc;w:husseinelshahat;El Shahat;16;;Hussein El Shahat
+2018;4;alainfc;w:bandaralahbabi;Al-Ahbabi;60;;Bandar Al-Ahbabi
+2018;5;esperance-tunis;w:youcefbelaili;Belaïli;38;pen;Youcef Belaïli
+2018;5;cdguadalajara;w:gaelsandoval;Sandoval;5;pen;Gael Sandoval
+2018;6;clubatleticoriverplate;w:rafaelsantosborre;Borré;11;;Rafael Santos Borré
+2018;6;clubatleticoriverplate;w:rafaelsantosborre;Borré;16;;Rafael Santos Borré
+2018;6;alainfc;w:marcusberg;Berg;3;;Marcus Berg
+2018;6;alainfc;w:caiolucas;Caio;51;;Caio Lucas
+2018;7;kashimaantlers;w:shomadoi;Doi;78;;Shoma Doi
+2018;7;realmadridcf;w:garethbale;Bale;44;;Gareth Bale
+2018;7;realmadridcf;w:garethbale;Bale;53;;Gareth Bale
+2018;7;realmadridcf;w:garethbale;Bale;55;;Gareth Bale
+2018;8;clubatleticoriverplate;w:brunozuculini;Zuculini;24;;Bruno Zuculini
+2018;8;clubatleticoriverplate;w:pitymartinez;G. Martínez;73;;Pity Martínez
+2018;8;clubatleticoriverplate;w:pitymartinez;G. Martínez;90+3;;Pity Martínez
+2018;8;clubatleticoriverplate;w:rafaelsantosborre;Borré;89;pen;Rafael Santos Borré
+2019;1;liverpoolfc;w:robertofirmino;Firmino;99;;Roberto Firmino
+2019;2;alsaddsc;w:baghdadbounedjah;Bounedjah;26;;Baghdad Bounedjah
+2019;2;alsaddsc;w:abdelkarimhassan;Hassan;100;;Abdelkarim Hassan
+2019;2;alsaddsc;w:roro;Ró-Ró;114;;Ró-Ró
+2019;2;hienghenesport;n:roine;Roïné;46;;
+2019;3;alhilalsfc;w:bafetimbigomis;Gomis;73;;Bafétimbi Gomis
+2019;4;cfmonterrey;w:leonelvangioni;Vangioni;23;;Leonel Vangioni
+2019;4;cfmonterrey;w:rogeliofunesmori;Funes Mori;45+1;;Rogelio Funes Mori
+2019;4;cfmonterrey;w:carlosalbertorodriguez;Rodríguez;77;;Carlos Alberto Rodríguez
+2019;4;alsaddsc;w:baghdadbounedjah;Bounedjah;66;;Baghdad Bounedjah
+2019;4;alsaddsc;w:abdelkarimhassan;Hassan;89;;Abdelkarim Hassan
+2019;5;alsaddsc;w:baghdadbounedjah;Bounedjah;32;pen;Baghdad Bounedjah
+2019;5;alsaddsc;w:hassanalhaydos;Al-Haydos;49;pen;Hassan Al-Haydos
+2019;5;esperance-tunis;w:hamdouelhouni;Elhouni;6;;Hamdou Elhouni
+2019;5;esperance-tunis;w:hamdouelhouni;Elhouni;42;;Hamdou Elhouni
+2019;5;esperance-tunis;w:hamdouelhouni;Elhouni;74;;Hamdou Elhouni
+2019;5;esperance-tunis;w:anicebadri;Badri;13;;Anice Badri
+2019;5;esperance-tunis;w:anicebadri;Badri;25;pen;Anice Badri
+2019;5;esperance-tunis;w:samehderbali;Derbali;87;;Sameh Derbali
+2019;6;crflamengo;w:giorgiandearrascaeta;De Arrascaeta;49;;Giorgian De Arrascaeta
+2019;6;crflamengo;w:brunohenriquepinto;Bruno Henrique;78;;Bruno Henrique Pinto
+2019;6;crflamengo;w:alialbulaihi;Al-Bulaihi;82;csc;Ali Al-Bulaihi
+2019;6;alhilalsfc;w:salemaldawsari;Al-Dawsari;18;;Salem Al-Dawsari
+2019;7;cfmonterrey;w:rogeliofunesmori;Funes Mori;14;;Rogelio Funes Mori
+2019;7;liverpoolfc;w:nabykeita;Keïta;12;;Naby Keïta
+2019;7;liverpoolfc;w:robertofirmino;Firmino;90+1;;Roberto Firmino
+2019;8;cfmonterrey;w:alfonsogonzalez;A. González;55;;Alfonso González
+2019;8;cfmonterrey;w:maximilianomeza;Meza;60;;Maximiliano Meza (footballer, born 1992)
+2019;8;alhilalsfc;w:carloseduardodeoliveiraalves;Carlos Eduardo;35;;Carlos Eduardo de Oliveira Alves
+2019;8;alhilalsfc;w:bafetimbigomis;Gomis;66;;Bafétimbi Gomis
+2020;1;fcbayernmunich;w:benjaminpavard;Pavard;59;;Benjamin Pavard
+2020;3;tigresuanl;w:andrepierregignac;Gignac;38;;André-Pierre Gignac
+2020;3;tigresuanl;w:andrepierregignac;Gignac;45+5;pen;André-Pierre Gignac
+2020;3;ulsanhyundaifc;w:kimkeehee;Kim Kee-hee;24;;Kim Kee-hee
+2020;4;al-ahly;w:husseinelshahat;El Shahat;30;;Hussein El Shahat
+2020;5;ulsanhyundaifc;w:yoonbitgaram;Yoon Bit-garam;62;;Yoon Bit-garam
+2020;5;alduhailsc;w:edmilsonjunior;Edmilson;21;;Edmilson Junior
+2020;5;alduhailsc;w:mohammedmuntari;Muntari;66;;Mohammed Muntari
+2020;5;alduhailsc;w:almoezali;Ali;82;;Almoez Ali
+2020;6;tigresuanl;w:andrepierregignac;Gignac;54;pen;André-Pierre Gignac
+2020;7;fcbayernmunich;w:robertlewandowski;Lewandowski;17;;Robert Lewandowski
+2020;7;fcbayernmunich;w:robertlewandowski;Lewandowski;86;;Robert Lewandowski
+2021;1;chelseafc;w:romelulukaku;Lukaku;54;;Romelu Lukaku
+2021;1;chelseafc;w:kaihavertz;Havertz;117;pen;Kai Havertz
+2021;1;sepalmeiras;w:raphaelveiga;Veiga;64;pen;Raphael Veiga
+2021;2;aljaziraclub;w:zayedalameri;Al-Ameri;5;;Zayed Al-Ameri
+2021;2;aljaziraclub;w:ahmedalattas;A. Al-Attas;25;;Ahmed Al-Attas
+2021;2;aljaziraclub;w:miloskosanovic;Kosanović;41;;Miloš Kosanović
+2021;2;aljaziraclub;w:abdoulaydiaby;Diaby;63;;Abdoulay Diaby
+2021;2;aspirae;w:mohammedrabii;Rabii;48;csc;Mohammed Rabii (footballer)
+2021;3;al-ahly;w:mohamedhany;Hany;53;;Mohamed Hany
+2021;4;alhilalsfc;w:odionighalo;Ighalo;36;;Odion Ighalo
+2021;4;alhilalsfc;w:matheuspereira;Pereira;40;;Matheus Pereira (footballer, born 1996)
+2021;4;alhilalsfc;w:mohamedkanno;Kanno;57;;Mohamed Kanno
+2021;4;alhilalsfc;w:salemaldawsari;Al-Dawsari;77;;Salem Al-Dawsari
+2021;4;alhilalsfc;w:moussamarega;Marega;88;;Moussa Marega
+2021;4;alhilalsfc;w:andrecarrillo;Carrillo;90+2;pen;André Carrillo
+2021;4;aljaziraclub;w:abdoulaydiaby;Diaby;14;;Abdoulay Diaby
+2021;5;sepalmeiras;w:raphaelveiga;Veiga;39;;Raphael Veiga
+2021;5;sepalmeiras;w:dudu;Dudu;49;;Dudu (footballer, born 1992)
+2021;6;chelseafc;w:romelulukaku;Lukaku;32;;Romelu Lukaku
+2021;7;cfmonterrey;w:zayedsultan;Sultan;4;csc;Zayed Sultan
+2021;7;cfmonterrey;w:rogeliofunesmori;Funes Mori;11;;Rogelio Funes Mori
+2021;7;cfmonterrey;w:cesarmontes;Montes;25;;César Montes
+2021;7;aljaziraclub;w:bruno;Bruno;90+1;;Bruno (footballer, born 2001)
+2021;8;al-ahly;w:yasseribrahim;Ibrahim;8;;Yasser Ibrahim
+2021;8;al-ahly;w:yasseribrahim;Ibrahim;17;;Yasser Ibrahim
+2021;8;al-ahly;w:ahmedabdelkader;Abdel Kader;40;;Ahmed Abdel Kader
+2021;8;al-ahly;w:amrelsolia;El Solia;64;;Amr El Solia
+2022;1;realmadridcf;w:viniciusjunior;Vinícius;13;;Vinícius Júnior
+2022;1;realmadridcf;w:viniciusjunior;Vinícius;69;;Vinícius Júnior
+2022;1;realmadridcf;w:federicovalverde;Valverde;18;;Federico Valverde
+2022;1;realmadridcf;w:federicovalverde;Valverde;58;;Federico Valverde
+2022;1;realmadridcf;w:karimbenzema;Benzema;54;;Karim Benzema
+2022;1;alhilalsfc;w:moussamarega;Marega;26;;Moussa Marega
+2022;1;alhilalsfc;w:lucianovietto;Vietto;63;;Luciano Vietto
+2022;1;alhilalsfc;w:lucianovietto;Vietto;79;;Luciano Vietto
+2022;2;al-ahly;w:husseinelshahat;El Shahat;45+2;;Hussein El Shahat
+2022;2;al-ahly;w:mohamedsherif;Sherif;56;;Mohamed Sherif
+2022;2;al-ahly;w:percytau;Tau;86;;Percy Tau
+2022;3;wydad-ac;w:ayoubelamloud;El Amloud;52;;Ayoub El Amloud
+2022;3;alhilalsfc;w:mohamedkanno;Kanno;90+4;pen;Mohamed Kanno
+2022;4;al-ahly;w:mohamedmagdy;Magdy;88;;Mohamed Magdy
+2022;5;crflamengo;w:pedro;Pedro;20;;Pedro (footballer, born 1997)
+2022;5;crflamengo;w:pedro;Pedro;90+1;;Pedro (footballer, born 1997)
+2022;5;alhilalsfc;w:salemaldawsari;S. Al-Dawsari;4;pen;Salem Al-Dawsari
+2022;5;alhilalsfc;w:salemaldawsari;S. Al-Dawsari;45+9;pen;Salem Al-Dawsari
+2022;5;alhilalsfc;w:lucianovietto;Vietto;70;;Luciano Vietto
+2022;6;al-ahly;w:alimaaloul;Maâloul;65;pen;Ali Maâloul
+2022;6;realmadridcf;w:viniciusjunior;Vinícius;42;;Vinícius Júnior
+2022;6;realmadridcf;w:federicovalverde;Valverde;46;;Federico Valverde
+2022;6;realmadridcf;w:rodrygo;Rodrygo;90+2;;Rodrygo
+2022;6;realmadridcf;w:sergioarribas;Arribas;90+8;;Sergio Arribas (footballer, born 2001)
+2022;7;al-ahly;w:ahmedabdelkader;Abdel Kader;38;;Ahmed Abdel Kader
+2022;7;al-ahly;w:ahmedabdelkader;Abdel Kader;60;;Ahmed Abdel Kader
+2022;7;crflamengo;w:gabrielbarbosa;Gabriel Barbosa;11;pen;Gabriel Barbosa
+2022;7;crflamengo;w:gabrielbarbosa;Gabriel Barbosa;85;pen;Gabriel Barbosa
+2022;7;crflamengo;w:pedro;Pedro;77;;Pedro (footballer, born 1997)
+2022;7;crflamengo;w:pedro;Pedro;90+1;;Pedro (footballer, born 1997)
+2023;1;manchestercityfc;w:julianalvarez;Alvarez;1;;Julián Alvarez
+2023;1;manchestercityfc;w:julianalvarez;Alvarez;88;;Julián Alvarez
+2023;1;manchestercityfc;w:nino;Nino;27;csc;Nino (footballer, born 1997)
+2023;1;manchestercityfc;w:philfoden;Foden;72;;Phil Foden
+2023;2;alittihadclubjeddah;w:romarinho;Romarinho;29;;Romarinho (footballer, born December 1990)
+2023;2;alittihadclubjeddah;w:ngolokante;Kanté;34;;N'Golo Kanté
+2023;2;alittihadclubjeddah;w:karimbenzema;Benzema;40;;Karim Benzema
+2023;3;urawareddiamonds;w:alexschalk;Schalk;78;;Alex Schalk
+2023;4;al-ahly;w:alimaaloul;Maâloul;21;pen;Ali Maâloul
+2023;4;al-ahly;w:husseinelshahat;El Shahat;59;;Hussein El Shahat
+2023;4;al-ahly;w:emamashour;Ashour;62;;Emam Ashour
+2023;4;alittihadclubjeddah;w:karimbenzema;Benzema;90+2;;Karim Benzema
+2023;5;fluminensefc;w:jhonarias;Arias;71;pen;Jhon Arias (footballer)
+2023;5;fluminensefc;w:johnkennedy;Kennedy;90;;John Kennedy (footballer, born 2002)
+2023;6;manchestercityfc;w:mariushibraten;Høibråten;45+1;csc;Marius Høibråten
+2023;6;manchestercityfc;w:mateokovacic;Kovačić;52;;Mateo Kovačić
+2023;6;manchestercityfc;w:bernardosilva;Silva;59;;Bernardo Silva
+2023;7;urawareddiamonds;w:josekante;Kanté;43;;José Kanté
+2023;7;urawareddiamonds;w:alexanderscholz;Scholz;54;pen;Alexander Scholz
+2023;7;al-ahly;w:yasseribrahim;Ibrahim;19;;Yasser Ibrahim
+2023;7;al-ahly;w:percytau;Tau;25;;Percy Tau
+2023;7;al-ahly;w:yoshiokoizumi;Koizumi;60;csc;Yoshio Koizumi
+2023;7;al-ahly;w:alimaaloul;Maâloul;90+8;;Ali Maâloul
+2025;3;sepalmeiras;w:wessamabouali;Abou Ali;49;csc;Wessam Abou Ali
+2025;3;sepalmeiras;w:josemanuellopez;López;59;;José Manuel López (footballer)
+2025;4;intermiamicf;w:telascosegovia;Segovia;47;;Telasco Segovia
+2025;4;intermiamicf;w:lionelmessi;Messi;54;;Lionel Messi
+2025;4;fcporto;w:samuaghehowa;Aghehowa;8;pen;Samu Aghehowa
+2025;5;intermiamicf;w:tadeoallende;Allende;16;;Tadeo Allende
+2025;5;intermiamicf;w:luissuarez;Suárez;65;;Luis Suárez (Uruguayan footballer)
+2025;5;sepalmeiras;w:paulinho;Paulinho;80;;Paulinho (footballer, born July 2000)
+2025;5;sepalmeiras;w:mauricio;Maurício;87;;Maurício (footballer, born 2001)
+2025;6;fcporto;w:rodrigomora;Mora;23;;Rodrigo Mora (footballer, born 2007)
+2025;6;fcporto;w:williamgomes;William Gomes;50;;William Gomes
+2025;6;fcporto;w:samuaghehowa;Aghehowa;53;;Samu Aghehowa
+2025;6;fcporto;w:pepe;Pepê;89;;Pepê (footballer, born 1997)
+2025;6;al-ahly;w:wessamabouali;Abou Ali;15;;Wessam Abou Ali
+2025;6;al-ahly;w:wessamabouali;Abou Ali;45+2;pen;Wessam Abou Ali
+2025;6;al-ahly;w:wessamabouali;Abou Ali;51;;Wessam Abou Ali
+2025;6;al-ahly;w:mohamedalibenromdhane;Ben Romdhane;64;;Mohamed Ali Ben Romdhane
+2025;7;parissaintgermainfc;w:fabianruiz;Fabián;19;;Fabián Ruiz
+2025;7;parissaintgermainfc;w:vitinha;Vitinha;45+1;;Vitinha (footballer, born February 2000)
+2025;7;parissaintgermainfc;w:sennymayulu;Mayulu;87;;Senny Mayulu
+2025;7;parissaintgermainfc;w:leekangin;Lee Kang-in;90+7;pen;Lee Kang-in
+2025;8;botafogofr;w:jaircunha;Jair Cunha;28;;Jair Cunha
+2025;8;botafogofr;w:igorjesus;Igor Jesus;44;;Igor Jesus (footballer, born 2001)
+2025;8;seattlesoundersfc;w:cristianroldan;C. Roldan;75;;Cristian Roldan
+2025;9;seattlesoundersfc;w:albertrusnak;Rusnák;50;;Albert Rusnák (footballer, born 1994)
+2025;9;atleticomadrid;w:pablobarrios;Barrios;11;;Pablo Barrios (footballer)
+2025;9;atleticomadrid;w:pablobarrios;Barrios;55;;Pablo Barrios (footballer)
+2025;9;atleticomadrid;w:axelwitsel;Witsel;47;;Axel Witsel
+2025;10;botafogofr;w:igorjesus;Igor Jesus;36;;Igor Jesus (footballer, born 2001)
+2025;11;parissaintgermainfc;w:khvichakvaratskhelia;Kvaratskhelia;35;;Khvicha Kvaratskhelia
+2025;11;parissaintgermainfc;w:achrafhakimi;Hakimi;66;;Achraf Hakimi
+2025;12;atleticomadrid;w:antoinegriezmann;Griezmann;87;;Antoine Griezmann
+2025;13;fcbayernmunich;w:kingsleycoman;Coman;6;;Kingsley Coman
+2025;13;fcbayernmunich;w:kingsleycoman;Coman;21;;Kingsley Coman
+2025;13;fcbayernmunich;w:sachaboey;Boey;18;;Sacha Boey
+2025;13;fcbayernmunich;w:michaelolise;Olise;20;;Michael Olise
+2025;13;fcbayernmunich;w:michaelolise;Olise;45+3;;Michael Olise
+2025;13;fcbayernmunich;w:thomasmuller;Müller;45;;Thomas Müller
+2025;13;fcbayernmunich;w:thomasmuller;Müller;89;;Thomas Müller
+2025;13;fcbayernmunich;w:jamalmusiala;Musiala;67;;Jamal Musiala
+2025;13;fcbayernmunich;w:jamalmusiala;Musiala;73;pen;Jamal Musiala
+2025;13;fcbayernmunich;w:jamalmusiala;Musiala;84;;Jamal Musiala
+2025;14;bocajuniors;w:nicolasotamendi;Otamendi;21;csc;Nicolás Otamendi
+2025;14;bocajuniors;w:rodrigobattaglia;Battaglia;27;;Rodrigo Battaglia
+2025;14;slbenfica;w:angeldimaria;Di María;45+3;pen;Ángel Di María
+2025;14;slbenfica;w:nicolasotamendi;Otamendi;84;;Nicolás Otamendi
+2025;15;slbenfica;w:angeldimaria;Di María;45+8;pen;Ángel Di María
+2025;15;slbenfica;w:angeldimaria;Di María;90+8;pen;Ángel Di María
+2025;15;slbenfica;w:vangelispavlidis;Pavlidis;53;;Vangelis Pavlidis
+2025;15;slbenfica;w:renatosanches;Sanches;63;;Renato Sanches
+2025;15;slbenfica;w:leandrobarreiro;Barreiro;76;;Leandro Barreiro
+2025;15;slbenfica;w:leandrobarreiro;Barreiro;78;;Leandro Barreiro
+2025;16;fcbayernmunich;w:harrykane;Kane;18;;Harry Kane
+2025;16;fcbayernmunich;w:michaelolise;Olise;84;;Michael Olise
+2025;16;bocajuniors;w:miguelmerentiel;Merentiel;66;;Miguel Merentiel
+2025;17;aucklandcityfc;w:christiangray;Gray;52;;Christian Gray (footballer)
+2025;17;bocajuniors;w:nathangarrow;Garrow;26;csc;Nathan Garrow
+2025;18;slbenfica;w:andreasschjelderup;Schjelderup;13;;Andreas Schjelderup
+2025;19;chelseafc;w:pedroneto;Neto;34;;Pedro Neto
+2025;19;chelseafc;w:enzofernandez;Fernández;79;;Enzo Fernández
+2025;20;crflamengo;w:giorgiandearrascaeta;De Arrascaeta;17;;Giorgian de Arrascaeta
+2025;20;crflamengo;w:luizaraujo;Luiz Araújo;70;;Luiz Araújo (footballer)
+2025;21;crflamengo;w:brunohenrique;Bruno Henrique;62;;Bruno Henrique (footballer, born 1990)
+2025;21;crflamengo;w:danilo;Danilo;65;;Danilo (footballer, born July 1991)
+2025;21;crflamengo;w:wallaceyan;Wallace Yan;83;;Wallace Yan
+2025;21;chelseafc;w:pedroneto;Neto;13;;Pedro Neto
+2025;22;esperance-tunis;w:youcefbelaili;Belaïli;70;;Youcef Belaïli
+2025;23;losangelesfc;w:denisbouanga;Bouanga;84;;Denis Bouanga
+2025;23;crflamengo;w:wallaceyan;Wallace Yan;86;;Wallace Yan
+2025;24;chelseafc;w:tosinadarabioyo;Adarabioyo;45+3;;Tosin Adarabioyo
+2025;24;chelseafc;w:liamdelap;Delap;45+5;;Liam Delap
+2025;24;chelseafc;w:tyriquegeorge;George;90+7;;Tyrique George
+2025;25;clubatleticoriverplate;w:facundocolidio;Colidio;12;;Facundo Colidio
+2025;25;clubatleticoriverplate;w:sebastiandriussi;Driussi;48;;Sebastián Driussi
+2025;25;clubatleticoriverplate;w:maximilianomeza;Meza;73;;Maximiliano Meza (footballer, born 1992)
+2025;25;urawareddiamonds;w:yusukematsuo;Matsuo;58;pen;Yūsuke Matsuo
+2025;26;cfmonterrey;w:sergioramos;Ramos;25;;Sergio Ramos
+2025;26;intermilan;w:lautaromartinez;L. Martínez;42;;Lautaro Martínez
+2025;27;intermilan;w:lautaromartinez;L. Martínez;78;;Lautaro Martínez
+2025;27;intermilan;w:valentincarboni;Carboni;90+2;;Valentín Carboni
+2025;27;urawareddiamonds;w:ryomawatanabe;Watanabe;11;;Ryōma Watanabe
+2025;29;intermilan;w:pioesposito;P. Esposito;72;;Pio Esposito
+2025;29;intermilan;w:alessandrobastoni;Bastoni;90+3;;Alessandro Bastoni
+2025;30;cfmonterrey;w:nelsondeossa;Deossa;30;;Nelson Deossa
+2025;30;cfmonterrey;w:germanberterame;Berterame;34;;Germán Berterame
+2025;30;cfmonterrey;w:germanberterame;Berterame;90+7;;Germán Berterame
+2025;30;cfmonterrey;w:jesusmanuelcorona;Corona;39;;Jesús Manuel Corona
+2025;32;mamelodi-sundowns;w:iqraamrayners;Rayners;36;;Iqraam Rayners
+2025;33;mamelodi-sundowns;w:lucasribeiro;Ribeiro;11;;Lucas Ribeiro (footballer, born 1998)
+2025;33;mamelodi-sundowns;w:iqraamrayners;Rayners;62;;Iqraam Rayners
+2025;33;mamelodi-sundowns;w:lebomothiba;Mothiba;90;;Lebo Mothiba
+2025;33;borussiadortmund;w:felixnmecha;Nmecha;16;;Felix Nmecha
+2025;33;borussiadortmund;w:serhouguirassy;Guirassy;34;;Serhou Guirassy
+2025;33;borussiadortmund;w:jobebellingham;Bellingham;45;;Jobe Bellingham
+2025;33;borussiadortmund;w:khulisomudau;Mudau;59;csc;Khuliso Mudau
+2025;34;fluminensefc;w:jhonarias;Arias;27;;Jhon Arias (footballer)
+2025;34;fluminensefc;w:nonato;Nonato;66;;Nonato (footballer, born 1998)
+2025;34;fluminensefc;w:juanpablofreytes;Freytes;83;;Juan Pablo Freytes
+2025;34;fluminensefc;w:keno;Keno;90+2;;Keno (footballer)
+2025;34;ulsanhyundaifc;w:leejinhyun;Lee Jin-hyun;37;;Lee Jin-hyun
+2025;34;ulsanhyundaifc;w:umwonsang;Um Won-sang;45+3;;Um Won-sang
+2025;35;borussiadortmund;w:danielsvensson;Svensson;36;;Daniel Svensson (footballer, born 2002)
+2025;37;manchestercityfc;w:philfoden;Foden;2;;Phil Foden
+2025;37;manchestercityfc;w:jeremydoku;Doku;42;;Jérémy Doku
+2025;38;juventusfc;w:randalkolomuani;Kolo Muani;11;;Randal Kolo Muani
+2025;38;juventusfc;w:randalkolomuani;Kolo Muani;45+4;;Randal Kolo Muani
+2025;38;juventusfc;w:franciscoconceicao;Conceição;21;;Francisco Conceição
+2025;38;juventusfc;w:franciscoconceicao;Conceição;58;;Francisco Conceição
+2025;38;juventusfc;w:kenanyldz;Yıldız;31;;Kenan Yıldız
+2025;39;juventusfc;w:abdelmounaimboutouil;Boutouil;6;csc;Abdelmounaim Boutouil
+2025;39;juventusfc;w:kenanyldz;Yıldız;16;;Kenan Yıldız
+2025;39;juventusfc;w:kenanyldz;Yıldız;69;;Kenan Yıldız
+2025;39;juventusfc;w:dusanvlahovic;Vlahović;90+4;pen;Dušan Vlahović
+2025;39;wydad-ac;w:thembinkosilorch;Lorch;25;;Thembinkosi Lorch
+2025;40;manchestercityfc;w:ilkaygundogan;Gündoğan;8;;İlkay Gündoğan
+2025;40;manchestercityfc;w:ilkaygundogan;Gündoğan;73;;İlkay Gündoğan
+2025;40;manchestercityfc;w:claudioecheverri;Echeverri;27;;Claudio Echeverri
+2025;40;manchestercityfc;w:erlinghaaland;Haaland;45+5;pen;Erling Haaland
+2025;40;manchestercityfc;w:oscarbobb;Bobb;84;;Oscar Bobb
+2025;40;manchestercityfc;w:rayancherki;Cherki;89;;Rayan Cherki
+2025;41;juventusfc;w:teunkoopmeiners;Koopmeiners;11;;Teun Koopmeiners
+2025;41;juventusfc;w:dusanvlahovic;Vlahović;84;;Dušan Vlahović
+2025;41;manchestercityfc;w:jeremydoku;Doku;9;;Jérémy Doku
+2025;41;manchestercityfc;w:pierrekalulu;Kalulu;26;csc;Pierre Kalulu
+2025;41;manchestercityfc;w:erlinghaaland;Haaland;52;;Erling Haaland
+2025;41;manchestercityfc;w:philfoden;Foden;69;;Phil Foden
+2025;41;manchestercityfc;w:savinho;Savinho;75;;Savinho
+2025;42;wydad-ac;w:cassiusmailula;Mailula;4;;Cassius Mailula
+2025;42;alainfc;w:kodjofodohlaba;Laba;45+1;pen;Kodjo Fo-Doh Laba
+2025;42;alainfc;w:kaku;Kaku;50;;Kaku (footballer)
+2025;43;realmadridcf;w:gonzalogarcia;G. García;34;;Gonzalo García (footballer, born 2004)
+2025;43;alhilalsfc;w:rubenneves;Neves;41;pen;Rúben Neves
+2025;44;cfpachuca;w:bryangonzalez;González;56;;Bryan González (Mexican footballer)
+2025;44;fcredbullsalzburg;w:oscargloukh;Gloukh;42;;Oscar Gloukh
+2025;44;fcredbullsalzburg;w:karimonisiwo;Onisiwo;76;;Karim Onisiwo
+2025;45;realmadridcf;w:judebellingham;Bellingham;35;;Jude Bellingham
+2025;45;realmadridcf;w:ardaguler;Güler;43;;Arda Güler
+2025;45;realmadridcf;w:federicovalverde;Valverde;70;;Federico Valverde
+2025;45;cfpachuca;w:eliasmontiel;Montiel;80;;Elías Montiel
+2025;47;alhilalsfc;w:salemaldawsari;S. Al-Dawsari;22;;Salem Al-Dawsari
+2025;47;alhilalsfc;w:marcosleonardo;Marcos Leonardo;90+5;;Marcos Leonardo
+2025;48;realmadridcf;w:viniciusjunior;Vinícius;40;;Vinícius Júnior
+2025;48;realmadridcf;w:federicovalverde;Valverde;45+3;;Federico Valverde
+2025;48;realmadridcf;w:gonzalogarcia;G. García;84;;Gonzalo García (footballer, born 2004)
+2025;49;chelseafc;w:colepalmer;Palmer;22;;Cole Palmer
+2025;49;chelseafc;w:colepalmer;Palmer;30;;Cole Palmer
+2025;49;chelseafc;w:joaopedro;João Pedro;43;;João Pedro (footballer, born 2001)
+2025;50;sepalmeiras;w:paulinho;Paulinho;100;;Paulinho (footballer, born July 2000)
+2025;51;slbenfica;w:angeldimaria;Di María;90+5;pen;Ángel Di María
+2025;51;chelseafc;w:reecejames;James;64;;Reece James (footballer, born 1999)
+2025;51;chelseafc;w:christophernkunku;Nkunku;108;;Christopher Nkunku
+2025;51;chelseafc;w:pedroneto;Neto;114;;Pedro Neto
+2025;51;chelseafc;w:kiernandewsburyhall;Dewsbury-Hall;117;;Kiernan Dewsbury-Hall
+2025;52;parissaintgermainfc;w:joaoneves;Neves;6;;João Neves
+2025;52;parissaintgermainfc;w:joaoneves;Neves;39;;João Neves
+2025;52;parissaintgermainfc;w:tomasaviles;Avilés;44;csc;Tomás Avilés
+2025;52;parissaintgermainfc;w:achrafhakimi;Hakimi;45+3;;Achraf Hakimi
+2025;53;crflamengo;w:gerson;Gerson;33;;Gerson (footballer, born 1997)
+2025;53;crflamengo;w:jorginho;Jorginho;55;pen;Jorginho (footballer, born December 1991)
+2025;53;fcbayernmunich;w:erickpulgar;Pulgar;6;csc;Erick Pulgar
+2025;53;fcbayernmunich;w:harrykane;Kane;9;;Harry Kane
+2025;53;fcbayernmunich;w:harrykane;Kane;73;;Harry Kane
+2025;53;fcbayernmunich;w:leongoretzka;Goretzka;41;;Leon Goretzka
+2025;54;fluminensefc;w:germancano;Cano;3;;Germán Cano
+2025;54;fluminensefc;w:hercules;Hércules;90+3;;Hércules (footballer, born 2000)
+2025;55;manchestercityfc;w:bernardosilva;Silva;9;;Bernardo Silva
+2025;55;manchestercityfc;w:erlinghaaland;Haaland;55;;Erling Haaland
+2025;55;manchestercityfc;w:philfoden;Foden;104;;Phil Foden
+2025;55;alhilalsfc;w:marcosleonardo;Marcos Leonardo;46;;Marcos Leonardo
+2025;55;alhilalsfc;w:marcosleonardo;Marcos Leonardo;112;;Marcos Leonardo
+2025;55;alhilalsfc;w:malcom;Malcom;52;;Malcom (footballer)
+2025;55;alhilalsfc;w:kalidoukoulibaly;Koulibaly;94;;Kalidou Koulibaly
+2025;56;realmadridcf;w:gonzalogarcia;G. García;54;;Gonzalo García (footballer, born 2004)
+2025;57;borussiadortmund;w:serhouguirassy;Guirassy;14;;Serhou Guirassy
+2025;57;borussiadortmund;w:serhouguirassy;Guirassy;24;;Serhou Guirassy
+2025;57;cfmonterrey;w:germanberterame;Berterame;48;;Germán Berterame
+2025;58;fluminensefc;w:matheusmartinelli;Martinelli;40;;Matheus Martinelli
+2025;58;fluminensefc;w:hercules;Hércules;70;;Hércules (footballer, born 2000)
+2025;58;alhilalsfc;w:marcosleonardo;Marcos Leonardo;51;;Marcos Leonardo
+2025;59;sepalmeiras;w:estevaowillian;Estêvão;53;;Estêvão Willian
+2025;59;chelseafc;w:colepalmer;Palmer;16;;Cole Palmer
+2025;59;chelseafc;w:weverton;Weverton;83;csc;Weverton (footballer, born 1987)
+2025;60;parissaintgermainfc;w:desiredoue;Doué;78;;Désiré Doué
+2025;60;parissaintgermainfc;w:ousmanedembele;Dembélé;90+6;;Ousmane Dembélé
+2025;61;realmadridcf;w:gonzalogarcia;G. García;10;;Gonzalo García (footballer, born 2004)
+2025;61;realmadridcf;w:frangarcia;F. García;20;;Fran García (footballer, born 1999)
+2025;61;realmadridcf;w:kylianmbappe;Mbappé;90+4;;Kylian Mbappé
+2025;61;borussiadortmund;w:maximilianbeier;Beier;90+3;;Maximilian Beier
+2025;61;borussiadortmund;w:serhouguirassy;Guirassy;90+8;pen;Serhou Guirassy
+2025;62;chelseafc;w:joaopedro;João Pedro;18;;João Pedro (footballer, born 2001)
+2025;62;chelseafc;w:joaopedro;João Pedro;56;;João Pedro (footballer, born 2001)
+2025;63;parissaintgermainfc;w:fabianruiz;Fabián;6;;Fabián Ruiz
+2025;63;parissaintgermainfc;w:fabianruiz;Fabián;24;;Fabián Ruiz
+2025;63;parissaintgermainfc;w:ousmanedembele;Dembélé;9;;Ousmane Dembélé
+2025;63;parissaintgermainfc;w:goncaloramos;Ramos;87;;Gonçalo Ramos
