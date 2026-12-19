@@ -1,0 +1,225 @@
+edition;n;date;phase;groupe;dom;ext;bd;be;prol;tab_dom;tab_ext;stade;ville
+2000;1;2000-01-05;poules;A;realmadridcf;alnassrfc;3;1;;;;Estádio do Morumbi;São Paulo
+2000;2;2000-01-05;poules;A;sportclubcorinthianspaulista;raja-casablanca;2;0;;;;Estádio do Morumbi;São Paulo
+2000;3;2000-01-07;poules;A;realmadridcf;sportclubcorinthianspaulista;2;2;;;;Estádio do Morumbi;São Paulo
+2000;4;2000-01-07;poules;A;raja-casablanca;alnassrfc;3;4;;;;Estádio do Morumbi;São Paulo
+2000;5;2000-01-10;poules;A;realmadridcf;raja-casablanca;3;2;;;;Estádio do Morumbi;São Paulo
+2000;6;2000-01-10;poules;A;alnassrfc;sportclubcorinthianspaulista;0;2;;;;Estádio do Morumbi;São Paulo
+2000;7;2000-01-06;poules;B;manchesterunitedfc;clubnecaxa;1;1;;;;Estádio do Maracanã;Rio de Janeiro
+2000;8;2000-01-06;poules;B;crvascodagama;southmelbournefc;2;0;;;;Estádio do Maracanã;Rio de Janeiro
+2000;9;2000-01-08;poules;B;manchesterunitedfc;crvascodagama;1;3;;;;Estádio do Maracanã;Rio de Janeiro
+2000;10;2000-01-08;poules;B;southmelbournefc;clubnecaxa;1;3;;;;Estádio do Maracanã;Rio de Janeiro
+2000;11;2000-01-11;poules;B;manchesterunitedfc;southmelbournefc;2;0;;;;Estádio do Maracanã;Rio de Janeiro
+2000;12;2000-01-11;poules;B;clubnecaxa;crvascodagama;1;2;;;;Estádio do Maracanã;Rio de Janeiro
+2000;13;2000-01-14;p3;;realmadridcf;clubnecaxa;1;1;1;3;4;Estádio do Maracanã;Rio de Janeiro
+2000;14;2000-01-14;final;;sportclubcorinthianspaulista;crvascodagama;0;0;1;4;3;Estádio do Maracanã;Rio de Janeiro
+2005;1;2005-12-11;qf;;alittihadclubjeddah;al-ahly;1;0;;;;Olympic Stadium;Tokyo
+2005;2;2005-12-12;qf;;sydneyfc;deportivosaprissa;0;1;;;;Toyota Stadium;Toyota
+2005;3;2005-12-14;sf;;alittihadclubjeddah;saopaulofc;2;3;;;;Olympic Stadium;Tokyo
+2005;4;2005-12-15;sf;;deportivosaprissa;liverpoolfc;0;3;;;;International Stadium Yokohama;Yokohama
+2005;5;2005-12-16;p5;;al-ahly;sydneyfc;1;2;;;;Olympic Stadium;Tokyo
+2005;6;2005-12-18;p3;;alittihadclubjeddah;deportivosaprissa;2;3;;;;International Stadium Yokohama;Yokohama
+2005;7;2005-12-18;final;;saopaulofc;liverpoolfc;1;0;;;;International Stadium Yokohama;Yokohama
+2006;1;2006-12-10;qf;;aucklandcityfc;al-ahly;0;2;;;;Toyota Stadium;Toyota
+2006;2;2006-12-11;qf;;jeonbukhyundaimotors;clubamerica;0;1;;;;Olympic Stadium;Tokyo
+2006;3;2006-12-13;sf;;al-ahly;sportclubinternacional;1;2;;;;Olympic Stadium;Tokyo
+2006;4;2006-12-14;sf;;clubamerica;fcbarcelona;0;4;;;;International Stadium Yokohama;Yokohama
+2006;5;2006-12-15;p5;;aucklandcityfc;jeonbukhyundaimotors;0;3;;;;Olympic Stadium;Tokyo
+2006;6;2006-12-17;p3;;al-ahly;clubamerica;2;1;;;;International Stadium Yokohama;Yokohama
+2006;7;2006-12-17;final;;sportclubinternacional;fcbarcelona;1;0;;;;International Stadium Yokohama;Yokohama
+2007;1;2007-12-07;qf;;sepahansc;waitakereunited;3;1;;;;National Stadium;Tokyo
+2007;2;2007-12-09;qf;;etoile-sahel;cfpachuca;1;0;;;;National Stadium;Tokyo
+2007;3;2007-12-10;qf;;sepahansc;urawareddiamonds;1;3;;;;Toyota Stadium;Toyota
+2007;4;2007-12-12;sf;;etoile-sahel;bocajuniors;0;1;;;;National Stadium;Tokyo
+2007;5;2007-12-13;sf;;urawareddiamonds;acmilan;0;1;;;;International Stadium Yokohama;Yokohama
+2007;6;2007-12-16;p3;;etoile-sahel;urawareddiamonds;2;2;1;2;4;International Stadium Yokohama;Yokohama
+2007;7;2007-12-16;final;;bocajuniors;acmilan;2;4;;;;International Stadium Yokohama;Yokohama
+2008;1;2008-12-11;qf;;adelaideunitedfc;waitakereunited;2;1;;;;National Stadium;Tokyo
+2008;2;2008-12-13;qf;;al-ahly;cfpachuca;2;4;1;;;National Stadium;Tokyo
+2008;3;2008-12-14;qf;;adelaideunitedfc;gambaosaka;0;1;;;;Toyota Stadium;Toyota
+2008;4;2008-12-17;sf;;cfpachuca;lduquito;0;2;;;;National Stadium;Tokyo
+2008;5;2008-12-18;sf;;gambaosaka;manchesterunitedfc;3;5;;;;International Stadium Yokohama;Yokohama
+2008;6;2008-12-18;p5;;al-ahly;adelaideunitedfc;0;1;;;;International Stadium Yokohama;Yokohama
+2008;7;2008-12-21;p3;;cfpachuca;gambaosaka;0;1;;;;International Stadium Yokohama;Yokohama
+2008;8;2008-12-21;final;;lduquito;manchesterunitedfc;0;1;;;;International Stadium Yokohama;Yokohama
+2009;1;2009-12-09;qf;;shababalahliclub;aucklandcityfc;0;2;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2009;2;2009-12-11;qf;;tp-mazembe;pohangsteelers;1;2;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2009;3;2009-12-12;qf;;aucklandcityfc;atlantefc;0;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2009;4;2009-12-15;sf;;pohangsteelers;estudiantesdelaplata;1;2;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2009;5;2009-12-16;sf;;atlantefc;fcbarcelona;1;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2009;6;2009-12-16;p5;;tp-mazembe;aucklandcityfc;2;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2009;7;2009-12-19;p3;;pohangsteelers;atlantefc;1;1;1;4;3;Zayed Sports City Stadium;Abu Dhabi
+2009;8;2009-12-19;final;;estudiantesdelaplata;fcbarcelona;1;2;1;;;Zayed Sports City Stadium;Abu Dhabi
+2010;1;2010-12-08;qf;;alwahdafc;hekariunitedfc;3;0;;;;Mohammed Bin Zayed Stadium;Abu Dhabi
+2010;2;2010-12-10;qf;;tp-mazembe;cfpachuca;1;0;;;;Mohammed Bin Zayed Stadium;Abu Dhabi
+2010;3;2010-12-11;qf;;alwahdafc;seongnamfc;1;4;;;;Zayed Sports City Stadium;Abu Dhabi
+2010;4;2010-12-14;sf;;tp-mazembe;sportclubinternacional;2;0;;;;Mohammed Bin Zayed Stadium;Abu Dhabi
+2010;5;2010-12-15;sf;;seongnamfc;intermilan;0;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2010;6;2010-12-15;p5;;cfpachuca;alwahdafc;2;2;1;4;2;Zayed Sports City Stadium;Abu Dhabi
+2010;7;2010-12-18;p3;;sportclubinternacional;seongnamfc;4;2;;;;Zayed Sports City Stadium;Abu Dhabi
+2010;8;2010-12-18;final;;tp-mazembe;intermilan;0;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2011;1;2011-12-08;qf;;kashiwareysol;aucklandcityfc;2;0;;;;Toyota Stadium;Toyota
+2011;2;2011-12-11;qf;;esperance-tunis;alsaddsc;1;2;;;;Toyota Stadium;Toyota
+2011;3;2011-12-11;qf;;kashiwareysol;cfmonterrey;1;1;1;4;3;Toyota Stadium;Toyota
+2011;4;2011-12-14;p5;;cfmonterrey;esperance-tunis;3;2;;;;Toyota Stadium;Toyota
+2011;5;2011-12-14;sf;;kashiwareysol;santosfc;1;3;;;;Toyota Stadium;Toyota
+2011;6;2011-12-15;sf;;alsaddsc;fcbarcelona;0;4;;;;International Stadium Yokohama;Yokohama
+2011;7;2011-12-18;p3;;kashiwareysol;alsaddsc;0;0;1;3;5;International Stadium Yokohama;Yokohama
+2011;8;2011-12-18;final;;santosfc;fcbarcelona;0;4;;;;International Stadium Yokohama;Yokohama
+2012;1;2012-12-06;qf;;sanfreccehiroshima;aucklandcityfc;1;0;;;;International Stadium Yokohama;Yokohama
+2012;2;2012-12-09;qf;;ulsanhyundaifc;cfmonterrey;1;3;;;;Toyota Stadium;Toyota
+2012;3;2012-12-09;qf;;sanfreccehiroshima;al-ahly;1;2;;;;Toyota Stadium;Toyota
+2012;4;2012-12-12;p5;;ulsanhyundaifc;sanfreccehiroshima;2;3;;;;Toyota Stadium;Toyota
+2012;5;2012-12-12;sf;;al-ahly;sportclubcorinthianspaulista;0;1;;;;Toyota Stadium;Toyota
+2012;6;2012-12-13;sf;;cfmonterrey;chelseafc;1;3;;;;International Stadium Yokohama;Yokohama
+2012;7;2012-12-16;p3;;al-ahly;cfmonterrey;0;2;;;;International Stadium Yokohama;Yokohama
+2012;8;2012-12-16;final;;sportclubcorinthianspaulista;chelseafc;1;0;;;;International Stadium Yokohama;Yokohama
+2013;1;2013-12-21;final;;fcbayernmunich;raja-casablanca;2;0;;;;Stade de Marrakech;Marrakesh
+2013;2;2013-12-11;qf;;raja-casablanca;aucklandcityfc;2;1;;;;Stade Adrar;Agadir
+2013;3;2013-12-14;qf;;guangzhoufc;al-ahly;2;0;;;;Stade Adrar;Agadir
+2013;4;2013-12-14;qf;;raja-casablanca;cfmonterrey;2;1;1;;;Stade Adrar;Agadir
+2013;5;2013-12-17;sf;;guangzhoufc;fcbayernmunich;0;3;;;;Stade Adrar;Agadir
+2013;6;2013-12-18;sf;;raja-casablanca;clubeatleticomineiro;3;1;;;;Stade de Marrakech;Marrakesh
+2013;7;2013-12-18;p5;;al-ahly;cfmonterrey;1;5;;;;Stade de Marrakech;Marrakesh
+2013;8;2013-12-21;p3;;guangzhoufc;clubeatleticomineiro;2;3;;;;Stade de Marrakech;Marrakesh
+2014;1;2014-12-20;final;;realmadridcf;sanlorenzodealmagro;2;0;;;;Stade de Marrakech;Marrakesh
+2014;2;2014-12-10;qf;;ma-tetouan;aucklandcityfc;0;0;1;3;4;Prince Moulay Abdellah Stadium;Rabat
+2014;3;2014-12-13;qf;;es-setif;aucklandcityfc;0;1;;;;Prince Moulay Abdellah Stadium;Rabat
+2014;4;2014-12-13;qf;;cruzazul;westernsydneywanderersfc;3;1;1;;;Prince Moulay Abdellah Stadium;Rabat
+2014;5;2014-12-16;sf;;cruzazul;realmadridcf;0;4;;;;Stade de Marrakech;Marrakesh
+2014;6;2014-12-17;sf;;sanlorenzodealmagro;aucklandcityfc;2;1;1;;;Stade de Marrakech;Marrakesh
+2014;7;2014-12-17;p5;;es-setif;westernsydneywanderersfc;2;2;1;5;4;Stade de Marrakech;Marrakesh
+2014;8;2014-12-20;p3;;cruzazul;aucklandcityfc;1;1;1;2;4;Stade de Marrakech;Marrakesh
+2015;1;2015-12-20;final;;clubatleticoriverplate;fcbarcelona;0;3;;;;International Stadium Yokohama;Yokohama
+2015;2;2015-12-10;qf;;sanfreccehiroshima;aucklandcityfc;2;0;;;;International Stadium Yokohama;Yokohama
+2015;3;2015-12-13;qf;;clubamerica;guangzhoufc;1;2;;;;Nagai Stadium;Osaka
+2015;4;2015-12-13;qf;;tp-mazembe;sanfreccehiroshima;0;3;;;;Nagai Stadium;Osaka
+2015;5;2015-12-16;p5;;clubamerica;tp-mazembe;2;1;;;;Nagai Stadium;Osaka
+2015;6;2015-12-16;sf;;sanfreccehiroshima;clubatleticoriverplate;0;1;;;;Nagai Stadium;Osaka
+2015;7;2015-12-17;sf;;fcbarcelona;guangzhoufc;3;0;;;;International Stadium Yokohama;Yokohama
+2015;8;2015-12-20;p3;;sanfreccehiroshima;guangzhoufc;2;1;;;;International Stadium Yokohama;Yokohama
+2016;1;2016-12-18;final;;realmadridcf;kashimaantlers;4;2;1;;;International Stadium Yokohama;Yokohama
+2016;2;2016-12-08;barrage;;kashimaantlers;aucklandcityfc;2;1;;;;International Stadium Yokohama;Yokohama
+2016;3;2016-12-11;r2;;jeonbukhyundaimotors;clubamerica;1;2;;;;Suita City Football Stadium;Osaka
+2016;4;2016-12-11;r2;;mamelodi-sundowns;kashimaantlers;0;2;;;;Suita City Football Stadium;Osaka
+2016;5;2016-12-14;p5;;jeonbukhyundaimotors;mamelodi-sundowns;4;1;;;;Suita City Football Stadium;Osaka
+2016;6;2016-12-14;sf;;atleticonacional;kashimaantlers;0;3;;;;Suita City Football Stadium;Osaka
+2016;7;2016-12-15;sf;;clubamerica;realmadridcf;0;2;;;;International Stadium Yokohama;Yokohama
+2016;8;2016-12-18;p3;;clubamerica;atleticonacional;2;2;1;3;4;International Stadium Yokohama;Yokohama
+2017;1;2017-12-16;final;;realmadridcf;gremiofbpa;1;0;;;;Zayed Sports City Stadium;Abu Dhabi
+2017;2;2017-12-06;barrage;;aljaziraclub;aucklandcityfc;1;0;;;;Hazza bin Zayed Stadium;Al Ain
+2017;3;2017-12-09;r2;;cfpachuca;wydad-ac;1;0;1;;;Zayed Sports City Stadium;Abu Dhabi
+2017;4;2017-12-09;r2;;aljaziraclub;urawareddiamonds;1;0;;;;Zayed Sports City Stadium;Abu Dhabi
+2017;5;2017-12-12;p5;;wydad-ac;urawareddiamonds;2;3;;;;Hazza bin Zayed Stadium;Al Ain
+2017;6;2017-12-12;sf;;gremiofbpa;cfpachuca;1;0;1;;;Hazza bin Zayed Stadium;Al Ain
+2017;7;2017-12-13;sf;;aljaziraclub;realmadridcf;1;2;;;;Zayed Sports City Stadium;Abu Dhabi
+2017;8;2017-12-16;p3;;aljaziraclub;cfpachuca;1;4;;;;Zayed Sports City Stadium;Abu Dhabi
+2018;1;2018-12-22;final;;realmadridcf;alainfc;4;1;;;;Zayed Sports City Stadium;Abu Dhabi
+2018;2;2018-12-12;barrage;;alainfc;teamwellingtonfc;3;3;1;4;3;Hazza bin Zayed Stadium;Al Ain
+2018;3;2018-12-15;r2;;kashimaantlers;cdguadalajara;3;2;;;;Hazza bin Zayed Stadium;Al Ain
+2018;4;2018-12-15;r2;;esperance-tunis;alainfc;0;3;;;;Hazza bin Zayed Stadium;Al Ain
+2018;5;2018-12-18;p5;;esperance-tunis;cdguadalajara;1;1;1;6;5;Hazza bin Zayed Stadium;Al Ain
+2018;6;2018-12-18;sf;;clubatleticoriverplate;alainfc;2;2;1;4;5;Hazza bin Zayed Stadium;Al Ain
+2018;7;2018-12-19;sf;;kashimaantlers;realmadridcf;1;3;;;;Zayed Sports City Stadium;Abu Dhabi
+2018;8;2018-12-22;p3;;kashimaantlers;clubatleticoriverplate;0;4;;;;Zayed Sports City Stadium;Abu Dhabi
+2019;1;2019-12-21;final;;liverpoolfc;crflamengo;1;0;1;;;Khalifa International Stadium;Al Rayyan
+2019;2;2019-12-11;barrage;;alsaddsc;hienghenesport;3;1;1;;;Jassim bin Hamad Stadium;Al Rayyan
+2019;3;2019-12-14;r2;;alhilalsfc;esperance-tunis;1;0;;;;Jassim bin Hamad Stadium;Al Rayyan
+2019;4;2019-12-14;r2;;cfmonterrey;alsaddsc;3;2;;;;Jassim bin Hamad Stadium;Al Rayyan
+2019;5;2019-12-17;p5;;alsaddsc;esperance-tunis;2;6;;;;Khalifa International Stadium;Al Rayyan
+2019;6;2019-12-17;sf;;crflamengo;alhilalsfc;3;1;;;;Khalifa International Stadium;Al Rayyan
+2019;7;2019-12-18;sf;;cfmonterrey;liverpoolfc;1;2;;;;Khalifa International Stadium;Al Rayyan
+2019;8;2019-12-21;p3;;cfmonterrey;alhilalsfc;2;2;1;4;3;Khalifa International Stadium;Al Rayyan
+2020;1;2021-02-11;final;;fcbayernmunich;tigresuanl;1;0;;;;Education City Stadium;Al Rayyan
+2020;2;2021-02-01;barrage;;alduhailsc;aucklandcityfc;3;0;;;;Ahmad bin Ali Stadium;Al Rayyan
+2020;3;2021-02-04;r2;;tigresuanl;ulsanhyundaifc;2;1;;;;Ahmad bin Ali Stadium;Al Rayyan
+2020;4;2021-02-04;r2;;alduhailsc;al-ahly;0;1;;;;Education City Stadium;Al Rayyan
+2020;5;2021-02-07;p5;;ulsanhyundaifc;alduhailsc;1;3;;;;Ahmad bin Ali Stadium;Al Rayyan
+2020;6;2021-02-07;sf;;sepalmeiras;tigresuanl;0;1;;;;Education City Stadium;Al Rayyan
+2020;7;2021-02-08;sf;;al-ahly;fcbayernmunich;0;2;;;;Ahmad bin Ali Stadium;Al Rayyan
+2020;8;2021-02-11;p3;;al-ahly;sepalmeiras;0;0;1;3;2;Education City Stadium;Al Rayyan
+2021;1;2022-02-12;final;;chelseafc;sepalmeiras;2;1;1;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2021;2;2022-02-03;barrage;;aljaziraclub;aspirae;4;1;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2021;3;2022-02-05;r2;;al-ahly;cfmonterrey;1;0;;;;Al Nahyan Stadium;Abu Dhabi
+2021;4;2022-02-06;r2;;alhilalsfc;aljaziraclub;6;1;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2021;5;2022-02-08;sf;;sepalmeiras;al-ahly;2;0;;;;Al Nahyan Stadium;Abu Dhabi
+2021;6;2022-02-09;sf;;alhilalsfc;chelseafc;0;1;;;;Mohammed bin Zayed Stadium;Abu Dhabi
+2021;7;2022-02-09;p5;;cfmonterrey;aljaziraclub;3;1;;;;Al Nahyan Stadium;Abu Dhabi
+2021;8;2022-02-12;p3;;alhilalsfc;al-ahly;0;4;;;;Al Nahyan Stadium;Abu Dhabi
+2022;1;2023-02-11;final;;realmadridcf;alhilalsfc;5;3;;;;Prince Moulay Abdellah Stadium;Rabat
+2022;2;2023-02-01;barrage;;al-ahly;aucklandcityfc;3;0;;;;Ibn Batouta Stadium;Tangier
+2022;3;2023-02-04;r2;;wydad-ac;alhilalsfc;1;1;1;3;5;Prince Moulay Abdellah Stadium;Rabat
+2022;4;2023-02-04;r2;;seattlesoundersfc;al-ahly;0;1;;;;Ibn Batouta Stadium;Tangier
+2022;5;2023-02-07;sf;;crflamengo;alhilalsfc;2;3;;;;Ibn Batouta Stadium;Tangier
+2022;6;2023-02-08;sf;;al-ahly;realmadridcf;1;4;;;;Prince Moulay Abdellah Stadium;Rabat
+2022;7;2023-02-11;p3;;al-ahly;crflamengo;2;4;;;;Ibn Batouta Stadium;Tangier{{refn|group=note|The match for third place
+2023;1;2023-12-22;final;;manchestercityfc;fluminensefc;4;0;;;;King Abdullah Sports City Stadium;Jeddah
+2023;2;2023-12-12;barrage;;alittihadclubjeddah;aucklandcityfc;3;0;;;;King Abdullah Sports City Stadium;Jeddah
+2023;3;2023-12-15;r2;;clubleon;urawareddiamonds;0;1;;;;Prince Abdullah Al-Faisal Sports City Stadium;Jeddah
+2023;4;2023-12-15;r2;;al-ahly;alittihadclubjeddah;3;1;;;;King Abdullah Sports City Stadium;Jeddah
+2023;5;2023-12-18;sf;;fluminensefc;al-ahly;2;0;;;;King Abdullah Sports City Stadium;Jeddah
+2023;6;2023-12-19;sf;;urawareddiamonds;manchestercityfc;0;3;;;;King Abdullah Sports City Stadium;Jeddah
+2023;7;2023-12-22;p3;;urawareddiamonds;al-ahly;2;4;;;;Prince Abdullah Al-Faisal Sports City Stadium;Jeddah
+2025;1;2025-06-14;poules;A;al-ahly;intermiamicf;0;0;;;;Hard Rock Stadium;Miami Gardens
+2025;2;2025-06-15;poules;A;sepalmeiras;fcporto;0;0;;;;MetLife Stadium;East Rutherford
+2025;3;2025-06-19;poules;A;sepalmeiras;al-ahly;2;0;;;;MetLife Stadium;East Rutherford
+2025;4;2025-06-19;poules;A;intermiamicf;fcporto;2;1;;;;Mercedes-Benz Stadium;Atlanta
+2025;5;2025-06-23;poules;A;intermiamicf;sepalmeiras;2;2;;;;Hard Rock Stadium;Miami Gardens
+2025;6;2025-06-23;poules;A;fcporto;al-ahly;4;4;;;;MetLife Stadium;East Rutherford
+2025;7;2025-06-15;poules;B;parissaintgermainfc;atleticomadrid;4;0;;;;Rose Bowl;Pasadena
+2025;8;2025-06-15;poules;B;botafogofr;seattlesoundersfc;2;1;;;;Lumen Field;Seattle
+2025;9;2025-06-19;poules;B;seattlesoundersfc;atleticomadrid;1;3;;;;Lumen Field;Seattle
+2025;10;2025-06-19;poules;B;parissaintgermainfc;botafogofr;0;1;;;;Rose Bowl;Pasadena
+2025;11;2025-06-23;poules;B;seattlesoundersfc;parissaintgermainfc;0;2;;;;Lumen Field;Seattle
+2025;12;2025-06-23;poules;B;atleticomadrid;botafogofr;1;0;;;;Rose Bowl;Pasadena
+2025;13;2025-06-15;poules;C;fcbayernmunich;aucklandcityfc;10;0;;;;TQL Stadium;Cincinnati
+2025;14;2025-06-16;poules;C;bocajuniors;slbenfica;2;2;;;;Hard Rock Stadium;Miami Gardens
+2025;15;2025-06-20;poules;C;slbenfica;aucklandcityfc;6;0;;;;Inter&Co Stadium;Orlando
+2025;16;2025-06-20;poules;C;fcbayernmunich;bocajuniors;2;1;;;;Hard Rock Stadium;Miami Gardens
+2025;17;2025-06-24;poules;C;aucklandcityfc;bocajuniors;1;1;;;;Geodis Park;Nashville
+2025;18;2025-06-24;poules;C;slbenfica;fcbayernmunich;1;0;;;;Bank of America Stadium;Charlotte
+2025;19;2025-06-16;poules;D;chelseafc;losangelesfc;2;0;;;;Mercedes-Benz Stadium;Atlanta
+2025;20;2025-06-16;poules;D;crflamengo;esperance-tunis;2;0;;;;Lincoln Financial Field;Philadelphia
+2025;21;2025-06-20;poules;D;crflamengo;chelseafc;3;1;;;;Lincoln Financial Field;Philadelphia
+2025;22;2025-06-20;poules;D;losangelesfc;esperance-tunis;0;1;;;;Geodis Park;Nashville
+2025;23;2025-06-24;poules;D;losangelesfc;crflamengo;1;1;;;;Camping World Stadium;Orlando
+2025;24;2025-06-24;poules;D;esperance-tunis;chelseafc;0;3;;;;Lincoln Financial Field;Philadelphia
+2025;25;2025-06-17;poules;E;clubatleticoriverplate;urawareddiamonds;3;1;;;;Lumen Field;Seattle
+2025;26;2025-06-17;poules;E;cfmonterrey;intermilan;1;1;;;;Rose Bowl;Pasadena
+2025;27;2025-06-21;poules;E;intermilan;urawareddiamonds;2;1;;;;Lumen Field;Seattle
+2025;28;2025-06-21;poules;E;clubatleticoriverplate;cfmonterrey;0;0;;;;Rose Bowl;Pasadena
+2025;29;2025-06-25;poules;E;intermilan;clubatleticoriverplate;2;0;;;;Lumen Field;Seattle
+2025;30;2025-06-25;poules;E;urawareddiamonds;cfmonterrey;0;4;;;;Rose Bowl;Pasadena
+2025;31;2025-06-17;poules;F;fluminensefc;borussiadortmund;0;0;;;;MetLife Stadium;East Rutherford
+2025;32;2025-06-17;poules;F;ulsanhyundaifc;mamelodi-sundowns;0;1;;;;Inter&Co Stadium;Orlando
+2025;33;2025-06-21;poules;F;mamelodi-sundowns;borussiadortmund;3;4;;;;TQL Stadium;Cincinnati
+2025;34;2025-06-21;poules;F;fluminensefc;ulsanhyundaifc;4;2;;;;MetLife Stadium;East Rutherford
+2025;35;2025-06-25;poules;F;borussiadortmund;ulsanhyundaifc;1;0;;;;TQL Stadium;Cincinnati
+2025;36;2025-06-25;poules;F;mamelodi-sundowns;fluminensefc;0;0;;;;Hard Rock Stadium;Miami Gardens
+2025;37;2025-06-18;poules;G;manchestercityfc;wydad-ac;2;0;;;;Lincoln Financial Field;Philadelphia
+2025;38;2025-06-18;poules;G;alainfc;juventusfc;0;5;;;;Audi Field;Washington
+2025;39;2025-06-22;poules;G;juventusfc;wydad-ac;4;1;;;;Lincoln Financial Field;Philadelphia
+2025;40;2025-06-22;poules;G;manchestercityfc;alainfc;6;0;;;;Mercedes-Benz Stadium;Atlanta
+2025;41;2025-06-26;poules;G;juventusfc;manchestercityfc;2;5;;;;Camping World Stadium;Orlando
+2025;42;2025-06-26;poules;G;wydad-ac;alainfc;1;2;;;;Audi Field;Washington
+2025;43;2025-06-18;poules;H;realmadridcf;alhilalsfc;1;1;;;;Hard Rock Stadium;Miami Gardens
+2025;44;2025-06-18;poules;H;cfpachuca;fcredbullsalzburg;1;2;;;;TQL Stadium;Cincinnati
+2025;45;2025-06-22;poules;H;realmadridcf;cfpachuca;3;1;;;;Bank of America Stadium;Charlotte
+2025;46;2025-06-22;poules;H;fcredbullsalzburg;alhilalsfc;0;0;;;;Audi Field;Washington
+2025;47;2025-06-26;poules;H;alhilalsfc;cfpachuca;2;0;;;;Geodis Park;Nashville
+2025;48;2025-06-26;poules;H;fcredbullsalzburg;realmadridcf;0;3;;;;Lincoln Financial Field;Philadelphia
+2025;49;2025-07-13;final;;chelseafc;parissaintgermainfc;3;0;;;;MetLife Stadium;East Rutherford
+2025;50;2025-06-28;r16;;sepalmeiras;botafogofr;1;0;1;;;Lincoln Financial Field;Philadelphia
+2025;51;2025-06-28;r16;;slbenfica;chelseafc;1;4;1;;;Bank of America Stadium;Charlotte
+2025;52;2025-06-29;r16;;parissaintgermainfc;intermiamicf;4;0;;;;Mercedes-Benz Stadium;Atlanta
+2025;53;2025-06-29;r16;;crflamengo;fcbayernmunich;2;4;;;;Hard Rock Stadium;Miami Gardens
+2025;54;2025-06-30;r16;;intermilan;fluminensefc;0;2;;;;Bank of America Stadium;Charlotte
+2025;55;2025-06-30;r16;;manchestercityfc;alhilalsfc;3;4;1;;;Camping World Stadium;Orlando
+2025;56;2025-07-01;r16;;realmadridcf;juventusfc;1;0;;;;Hard Rock Stadium;Miami Gardens
+2025;57;2025-07-01;r16;;borussiadortmund;cfmonterrey;2;1;;;;Mercedes-Benz Stadium;Atlanta
+2025;58;2025-07-04;qf;;fluminensefc;alhilalsfc;2;1;;;;Camping World Stadium;Orlando
+2025;59;2025-07-04;qf;;sepalmeiras;chelseafc;1;2;;;;Lincoln Financial Field;Philadelphia
+2025;60;2025-07-05;qf;;parissaintgermainfc;fcbayernmunich;2;0;;;;Mercedes-Benz Stadium;Atlanta
+2025;61;2025-07-05;qf;;realmadridcf;borussiadortmund;3;2;;;;MetLife Stadium;East Rutherford
+2025;62;2025-07-08;sf;;fluminensefc;chelseafc;0;2;;;;MetLife Stadium;East Rutherford
+2025;63;2025-07-09;sf;;parissaintgermainfc;realmadridcf;4;0;;;;MetLife Stadium;East Rutherford
